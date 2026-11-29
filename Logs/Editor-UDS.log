@@ -6,4 +6,6 @@ Initialising UDS system complete:
   - Command buffer size: 8192
   - Hashmap size: 4194304
   - Service connected: false
+[Warning] Evict-before-extend: reclaimed cold content for 15471772-byte alloc
+[Warning] Evict-before-extend: reclaimed cold content for 161552500-byte alloc
 Shut down UDS service system complete

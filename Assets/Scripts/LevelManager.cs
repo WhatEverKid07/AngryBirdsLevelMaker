@@ -1,7 +1,9 @@
 using DG.Tweening;
+using System.Collections;
 using System.Collections.Generic;
 using System.Drawing;
 using System.IO;
+using TMPro;
 using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -49,6 +51,9 @@ public class LevelManager : MonoBehaviour
     private ObjectMovRot objectMovRot;
     [SerializeField] private GameObject playGame;
     [SerializeField] private GameObject buildGame;
+    [SerializeField] private GameObject pauseMenuButton;
+    [SerializeField] private TMP_Text warningText;
+    [SerializeField] private GameObject ItemMenu;
 
     [SerializeField] private bool normalLevel = false;
     [SerializeField] private bool startMenu= false;
@@ -90,47 +95,6 @@ public class LevelManager : MonoBehaviour
         }
         Debug.Log("Normal level start.");
     }
-
-    //public void PlaceBirdInLocation(int prefabIndex)
-    //{
-    //    if (prefabIndex < 0 || prefabIndex >= placeablePrefabs.Length) return;
-
-    //    for (int i = 0; i < birdPlaceLocation.Length; i++)
-    //    {
-    //        //Vector3 spawnPos = birdPlaceLocation[i].transform.position;
-
-    //        Transform slot = birdPlaceLocation[i].transform;
-
-
-    //        if (slot.childCount == 0)
-    //        {
-    //            Vector3 spawnPos = slot.position;
-
-    //            GameObject obj = Instantiate(placeablePrefabs[prefabIndex], spawnPos, Quaternion.identity);
-    //            obj.transform.localScale = Vector3.one * 0.25f;
-
-    //            obj.transform.SetParent(slot);
-
-    //            placedObjects.Add(obj);
-    //            GetPlacedObjScripts();
-
-    //            var mov = obj.GetComponent<ObjectMovRot>();
-    //            mov.isPlacing = false;
-    //            mov.canMove = false;
-
-    //            var bird = obj.GetComponent<Bird>();
-    //            if (bird != null)
-    //            {
-    //                bird.birdOrder = birdOrder;
-    //                bird.slotIndex = i;
-    //                birdOrder++;
-    //            }
-
-    //            // IMPORTANT: stop after placing ONE bird
-    //            break;
-    //        }
-    //    }
-    //}
 
     public void PlaceBirdInLocation(int prefabIndex)
     {
@@ -321,6 +285,7 @@ public class LevelManager : MonoBehaviour
         File.WriteAllText(filePath, json);
 
         Debug.Log("Saved level objects to: " + filePath);
+        StartCoroutine(ShowWarningText("Level saved successfully!"));
     }
 
 
@@ -588,10 +553,10 @@ public class LevelManager : MonoBehaviour
 
     public void PlayGame()
     {
-        if (GameObject.FindGameObjectsWithTag("Pig").Length == 0 ||
-    GameObject.FindGameObjectsWithTag("Bird").Length == 0)
+        if (GameObject.FindGameObjectsWithTag("Pig").Length == 0 || GameObject.FindGameObjectsWithTag("Bird").Length == 0)
         {
             Debug.LogWarning("Cannot start game: missing Pig or Bird in scene.");
+            StartCoroutine(ShowWarningText("Cannot start game: missing Pig or Bird in scene."));
             return;
         }
 
@@ -600,6 +565,8 @@ public class LevelManager : MonoBehaviour
         slingShot.SlingShot_Activate();
         playGame.SetActive(false);
         buildGame.SetActive(true);
+        pauseMenuButton.SetActive(false);
+        ItemMenu.SetActive(false);
         foreach (BrickManager brickScript in brickManagerScripts)
         {
             //brickScript.SetLocation();
@@ -638,6 +605,8 @@ public class LevelManager : MonoBehaviour
         DOTween.KillAll(true); // <- important: TRUE forces completion kill
         playGame.SetActive(true);
         buildGame.SetActive(false);
+        pauseMenuButton.SetActive(true);
+        ItemMenu.SetActive(true);
         LoadLevelLocally();
         gameManager.GameManager_Reset();
         slingShot.SlingShot_Reset();
@@ -656,5 +625,13 @@ public class LevelManager : MonoBehaviour
         }
         Debug.LogWarning("Prefab not found for: " + name);
         return null;
+    }
+
+    IEnumerator ShowWarningText(string message)
+    {
+        warningText.text = message;
+        warningText.gameObject.SetActive(true);
+        yield return new WaitForSeconds(4f);
+        warningText.gameObject.SetActive(false);
     }
 }

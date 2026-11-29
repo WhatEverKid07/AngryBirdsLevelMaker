@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\eugen\\Documents\\GitHub\\AngryBirdsLevelMaker\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\eugen\\documents\\github\\angrybirdslevelmaker\\assets\\scripts\\camerafixaspectratio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\camerafixaspectratio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\eugen\\documents\\github\\angrybirdslevelmaker\\assets\\scripts\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\eugen\\Documents\\GitHub\\AngryBirdsLevelMaker\\Library\\PackageCache\\com.unity.purchasing@215c35b51cf4\\Editor\\Importer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.unity.purchasing@215c35b51cf4\\Editor\\Importer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\eugen\\Documents\\GitHub\\AngryBirdsLevelMaker\\Assets\\Scripts\\LevelManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\LevelManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -23,27 +23,27 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "CameraFixAspectRatio.cs",
-              "DocumentMoniker": "C:\\Users\\eugen\\Documents\\GitHub\\AngryBirdsLevelMaker\\Assets\\Scripts\\CameraFixAspectRatio.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\CameraFixAspectRatio.cs",
-              "ToolTip": "C:\\Users\\eugen\\Documents\\GitHub\\AngryBirdsLevelMaker\\Assets\\Scripts\\CameraFixAspectRatio.cs",
-              "RelativeToolTip": "Assets\\Scripts\\CameraFixAspectRatio.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Title": "GameManager.cs",
+              "DocumentMoniker": "C:\\Users\\eugen\\Documents\\GitHub\\AngryBirdsLevelMaker\\Assets\\Scripts\\GameManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\GameManager.cs",
+              "ToolTip": "C:\\Users\\eugen\\Documents\\GitHub\\AngryBirdsLevelMaker\\Assets\\Scripts\\GameManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\GameManager.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAYwDcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-20T19:48:09.371Z",
+              "WhenOpened": "2026-11-18T19:11:52.112Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "Importer.cs",
-              "DocumentMoniker": "C:\\Users\\eugen\\Documents\\GitHub\\AngryBirdsLevelMaker\\Library\\PackageCache\\com.unity.purchasing@215c35b51cf4\\Editor\\Importer.cs",
-              "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.purchasing@215c35b51cf4\\Editor\\Importer.cs",
-              "ToolTip": "C:\\Users\\eugen\\Documents\\GitHub\\AngryBirdsLevelMaker\\Library\\PackageCache\\com.unity.purchasing@215c35b51cf4\\Editor\\Importer.cs",
-              "RelativeToolTip": "Library\\PackageCache\\com.unity.purchasing@215c35b51cf4\\Editor\\Importer.cs",
-              "ViewState": "AgIAAEgAAAAAAAAAAAAmwGIAAABqAAAAAAAAAA==",
+              "Title": "LevelManager.cs",
+              "DocumentMoniker": "C:\\Users\\eugen\\Documents\\GitHub\\AngryBirdsLevelMaker\\Assets\\Scripts\\LevelManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\LevelManager.cs",
+              "ToolTip": "C:\\Users\\eugen\\Documents\\GitHub\\AngryBirdsLevelMaker\\Assets\\Scripts\\LevelManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\LevelManager.cs",
+              "ViewState": "AgIAAEkCAAAAAAAAAAAWwGACAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-27T21:49:47.258Z",
+              "WhenOpened": "2026-11-18T18:04:58.877Z",
               "EditorCaption": ""
             }
           ]

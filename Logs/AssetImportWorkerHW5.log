@@ -1,0 +1,1551 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-eugen" at "2026-11-18T18:42:03.1224493Z"
+Built from '6000.6/staging' branch; Version is '6000.6.7f1 (b22767f04f04) revision 11675495'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 10  (10.0.19045) 64bit Core' Language: 'en' Physical Memory: 31861 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-11-18T18:42:03Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 33800, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.0.20005_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              9335cbd7fd8243099c57faf81c022495
+  Correlation Id:          f076a7f12750e4fc4a9ac2300eda4dd1
+  External correlation Id: 5173688453381832992
+  Machine Id:              8d7we1bbcQZGHIyYoPxuhPDiZiw=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-eugen" (connect: 0.00s, validation: 0.00s, handshake: 0.08s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-eugen-notifications" at "2026-11-18T18:42:03.2036709Z"
+[Licensing::Module] Licensing Background thread has ended after 0.08s
+
+COMMAND LINE ARGUMENTS:
+V:\Unity\6000.6.7f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorkerHW5
+-projectPath
+C:/Users/eugen/Documents/GitHub/AngryBirdsLevelMaker
+-logFile
+Logs/AssetImportWorkerHW5.log
+-srvPort
+49558
+-parentPid
+29768
+-analyticsCloudUserId
+20066490582261
+-analyticsLocalProjectId
+78545557e633ff748938e067b48a7069
+-editorAnalyticsEnabled
+1
+-cbmEditorLicense
+8043d6b64ba3c8e562b4019bb2af871da8c40eb6
+-cbmMachineId
+8d7we1bbcQZGHIyYoPxuhPDiZiw=
+-licensingIpc
+LicenseClient-eugen
+-noDiagnosticSwitchPersistentStore
+-job-worker-count
+11
+-background-job-worker-count
+8
+-asset-garbage-collectors
+1
+-force-d3d12
+-name
+AssetImport
+Successfully changed project path to: C:/Users/eugen/Documents/GitHub/AngryBirdsLevelMaker
+C:/Users/eugen/Documents/GitHub/AngryBirdsLevelMaker
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [40912]  Target information:
+
+Player connection [40912]  * "[IP] 192.168.56.1 [Port] 0 [Flags] 2 [Guid] 4105983418 [EditorId] 4105983418 [Version] 1048832 [Id] WindowsEditor(7,NASA9) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [40912]  * "[IP] 192.168.1.125 [Port] 0 [Flags] 2 [Guid] 4105983418 [EditorId] 4105983418 [Version] 1048832 [Id] WindowsEditor(7,NASA9) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [40912] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [40912] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 11
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: d3d3d5f67f0d46ca4d5fd129c1995d4c
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: true
+  - Service working directory: Library/DataStore/
+Refreshing native plugins compatible for Editor in 35.61 ms, found 5 plugins.
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.7f1 (b22767f04f04)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path V:/Unity/6000.6.7f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/eugen/Documents/GitHub/AngryBirdsLevelMaker/Assets
+Forcing GfxDevice: Direct3D 12
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        AMD Radeon RX 7900 GRE (ID=0x744c)
+    Vendor:          ATI
+    VRAM:            16368 MB
+    App VRAM Budget: 15553 MB
+    Driver:          32.0.21030.2001
+Initialize mono
+Mono path[0] = 'V:/Unity/6000.6.7f1/Editor/Data/Managed'
+Mono path[1] = 'V:/Unity/6000.6.7f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'V:/Unity/6000.6.7f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'V:/Unity/6000.6.7f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56800
+CodeReloadManager initialized
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: V:/Unity/6000.6.7f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: V:/Unity/6000.6.7f1/Editor/Data/PlaybackEngines/MacStandaloneSupport/UnityEditor.OSXStandalone.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 20067668545545-whateverkid07-UnityProStuXXXX
+  Product: Unity Student
+  Type: Assigned
+  Expiration: 2027-10-23T08:58:20Z
+Register platform support module: V:/Unity/6000.6.7f1/Editor/Data/PlaybackEngines/VisionOSPlayer/UnityEditor.VisionOS.Extensions.dll
+Register platform support module: V:/Unity/6000.6.7f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+Register platform support module: V:/Unity/6000.6.7f1/Editor/Data/PlaybackEngines/MetroSupport/UnityEditor.UWP.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+Register platform support module: V:/Unity/6000.6.7f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Register platform support module: V:/Unity/6000.6.7f1/Editor/Data/PlaybackEngines/iOSSupport/UnityEditor.iOS.Extensions.dll
+Register platform support module: V:/Unity/6000.6.7f1/Editor/Data/PlaybackEngines/AppleTVSupport/UnityEditor.AppleTV.Extensions.dll
+Register platform support module: V:/Unity/6000.6.7f1/Editor/Data/PlaybackEngines/LinuxStandaloneSupport/UnityEditor.LinuxStandalone.Extensions.dll
+Registered in 0.008457 seconds.
+Native extension for LinuxStandalone target not found
+[usbmuxd] Start listen thread
+[usbmuxd] Listen thread started
+[usbmuxd] Send listen message
+[usbmuxd] Start listen thread
+[usbmuxd] Listen thread started
+[usbmuxd] Send listen message
+Native extension for AppleTV target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Failed to load: V:/Unity/6000.6.7f1/Editor/Data/PlaybackEngines/VisionOSPlayer\x64\UnityEditor.VisionOS.Native.dll
+Native extension for VisionOS target not found
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.531 seconds
+Domain Reload Profiling: 1011ms
+	BeginReloadAssembly (114ms)
+	RebuildCommonClasses (4ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (65ms)
+	LoadAllAssembliesAndSetupDomain (283ms)
+		LoadAssemblies (115ms)
+		TypeCache.Refresh (192ms)
+			TypeCache.ScanAssembly (179ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (531ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (48ms)
+			BeforeProcessingInitializeOnLoad (88ms)
+			ProcessInitializeOnLoadAttributes (78ms)
+			ProcessInitializeOnLoadMethodAttributes (229ms)
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Initializing Unity extensions:
+[Licensing::Client] Successfully resolved entitlement details
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Begin MonoManager ReloadAssembly
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.Scripting.ScriptCompilation.PrecompiledAssemblyProviderBase:GetAllPrecompiledAssembliesInternal ()
+UnityEditor.Scripting.ScriptCompilation.PrecompiledAssemblyProvider:GetAllPrecompiledAssemblies ()
+UnityEditor.AssemblyValidation:CheckAssemblyReferences (string[],UnityEditor.AssemblyValidation/Error[],Mono.Cecil.AssemblyDefinition[])
+UnityEditor.AssemblyValidation:ValidateAssemblyDefinitions (string[],Mono.Cecil.AssemblyDefinition[])
+UnityEditor.AssemblyValidation:ValidateAssemblies (string[],bool)
+
+[C:\build\output\unity\unity\Runtime\Serialize\TransferFunctions\TextDOMTransferReadBase.h line 180]
+
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.Scripting.ScriptCompilation.PrecompiledAssemblyProviderBase:GetAllPrecompiledAssembliesInternal ()
+UnityEditor.Scripting.ScriptCompilation.PrecompiledAssemblyProvider:GetAllPrecompiledAssemblies ()
+UnityEditor.AssemblyValidation:CheckAssemblyReferences (string[],UnityEditor.AssemblyValidation/Error[],Mono.Cecil.AssemblyDefinition[])
+UnityEditor.AssemblyValidation:ValidateAssemblyDefinitions (string[],Mono.Cecil.AssemblyDefinition[])
+UnityEditor.AssemblyValidation:ValidateAssemblies (string[],bool)
+
+[C:\build\output\unity\unity\Runtime\Serialize\TransferFunctions\TextDOMTransferReadBase.h line 180]
+
+Symbol file LoadedFromMemory is not a mono symbol file
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Refreshing native plugins compatible for Editor in 32.74 ms, found 5 plugins.
+Native extension for LinuxStandalone target not found
+Native extension for AppleTV target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Failed to load: V:/Unity/6000.6.7f1/Editor/Data/PlaybackEngines/VisionOSPlayer\x64\UnityEditor.VisionOS.Native.dll
+Native extension for VisionOS target not found
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.667 seconds
+Domain Reload Profiling: 3166ms
+	BeginReloadAssembly (199ms)
+		DisableScriptedObjects (8ms)
+		CreateAndSetChildDomain (34ms)
+	RebuildCommonClasses (7ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (96ms)
+	LoadAllAssembliesAndSetupDomain (1183ms)
+		LoadAssemblies (725ms)
+		TypeCache.Refresh (202ms)
+			TypeCache.ScanAssembly (182ms)
+		AnalyzeDomain (100ms)
+			BuildScriptInfoCaches (93ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (1667ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (18ms)
+			BeforeProcessingInitializeOnLoad (110ms)
+			ProcessInitializeOnLoadAttributes (1027ms)
+			ProcessInitializeOnLoadMethodAttributes (326ms)
+			AfterProcessingInitializeOnLoad (5ms)
+		AwakeInstancesAfterBackupRestoration (8ms)
+AcceleratorClientConnectionCallback - disconnected - :0
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Refreshing native plugins compatible for Editor in 26.03 ms, found 5 plugins.
+Unloading 25 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 9977 unused Assets / (8.6 MB). Loaded Objects now: 11001.
+Memory consumption went from 447.3 MB to 438.7 MB.
+Total: 28.200300 ms (FindLiveObjects: 1.866200 ms CreateObjectMapping: 0.472700 ms MarkObjects: 23.662800 ms  DeleteObjects: 2.029500 ms)
+
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 31.58 ms, found 5 plugins.
+Unloading 25 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 25 unused Assets / (3.0 MB). Loaded Objects now: 11001.
+Memory consumption went from 435.4 MB to 432.3 MB.
+Total: 27.174300 ms (FindLiveObjects: 1.229400 ms CreateObjectMapping: 0.551400 ms MarkObjects: 24.569500 ms  DeleteObjects: 0.629700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2097156 -> 2359300
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-18T18:49:26.6910431Z
+  Time since last request: 29509.31452839999838 seconds.
+  importAddress: GUID: fac099e6d6643ea44bfb37fb4a24153e - Path: Assets/Sprites/Menu/episodes.png - Importer: PreviewImporter
+Importing 'GUID: fac099e6d6643ea44bfb37fb4a24153e - Path: Assets/Sprites/Menu/episodes.png - Importer: PreviewImporter' with importer (PreviewImporter)
+d3d12: upload buffer was too small for the requested resource! Size: 16777216. Requested: 63225856.
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Imported 'GUID: fac099e6d6643ea44bfb37fb4a24153e' -> (Import Result ID: '23004e3e6b6119b6e0a2ce69da18064f') in 0.121 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=89b35b38c37dd2ddfcf82ac2f3457444 DependenciesID=8eb03776ac87c29823b82239e62a8424 StaticDependenciesID=fe169a721231c208d0499f820263fadd 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 8
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[Licensing::Client] Successfully resolved entitlement details
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Begin MonoManager ReloadAssembly
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.Scripting.ScriptCompilation.PrecompiledAssemblyProviderBase:GetAllPrecompiledAssembliesInternal ()
+UnityEditor.Scripting.ScriptCompilation.PrecompiledAssemblyProvider:GetAllPrecompiledAssemblies ()
+UnityEditor.AssemblyValidation:CheckAssemblyReferences (string[],UnityEditor.AssemblyValidation/Error[],Mono.Cecil.AssemblyDefinition[])
+UnityEditor.AssemblyValidation:ValidateAssemblyDefinitions (string[],Mono.Cecil.AssemblyDefinition[])
+UnityEditor.AssemblyValidation:ValidateAssemblies (string[],bool)
+
+[C:\build\output\unity\unity\Runtime\Serialize\TransferFunctions\TextDOMTransferReadBase.h line 180]
+
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.Scripting.ScriptCompilation.PrecompiledAssemblyProviderBase:GetAllPrecompiledAssembliesInternal ()
+UnityEditor.Scripting.ScriptCompilation.PrecompiledAssemblyProvider:GetAllPrecompiledAssemblies ()
+UnityEditor.AssemblyValidation:CheckAssemblyReferences (string[],UnityEditor.AssemblyValidation/Error[],Mono.Cecil.AssemblyDefinition[])
+UnityEditor.AssemblyValidation:ValidateAssemblyDefinitions (string[],Mono.Cecil.AssemblyDefinition[])
+UnityEditor.AssemblyValidation:ValidateAssemblies (string[],bool)
+
+[C:\build\output\unity\unity\Runtime\Serialize\TransferFunctions\TextDOMTransferReadBase.h line 180]
+
+Symbol file LoadedFromMemory is not a mono symbol file
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Refreshing native plugins compatible for Editor in 28.62 ms, found 5 plugins.
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Native extension for LinuxStandalone target not found
+Native extension for AppleTV target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Failed to load: V:/Unity/6000.6.7f1/Editor/Data/PlaybackEngines/VisionOSPlayer\x64\UnityEditor.VisionOS.Native.dll
+Native extension for VisionOS target not found
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.541 seconds
+Domain Reload Profiling: 2855ms
+	BeginReloadAssembly (252ms)
+		DisableScriptedObjects (13ms)
+		CreateAndSetChildDomain (76ms)
+	RebuildCommonClasses (8ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (110ms)
+	LoadAllAssembliesAndSetupDomain (931ms)
+		LoadAssemblies (734ms)
+		TypeCache.Refresh (7ms)
+		AnalyzeDomain (9ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (1541ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (17ms)
+			BeforeProcessingInitializeOnLoad (105ms)
+			ProcessInitializeOnLoadAttributes (975ms)
+			ProcessInitializeOnLoadMethodAttributes (212ms)
+			AfterProcessingInitializeOnLoad (3ms)
+		AwakeInstancesAfterBackupRestoration (19ms)
+Refreshing native plugins compatible for Editor in 26.12 ms, found 5 plugins.
+Unloading 25 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 9975 unused Assets / (7.6 MB). Loaded Objects now: 11021.
+Memory consumption went from 439.5 MB to 431.9 MB.
+Total: 25.514000 ms (FindLiveObjects: 1.333800 ms CreateObjectMapping: 0.347800 ms MarkObjects: 21.493400 ms  DeleteObjects: 2.173800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2097156 -> 2359300
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-18T19:01:07.9746547Z
+  Time since last request: 701.14899200000002 seconds.
+  importAddress: GUID: f017ec5a51de180468ee72a1790feba9 - Path: Assets/Sprites/c1.png - Importer: PreviewImporter
+Importing 'GUID: f017ec5a51de180468ee72a1790feba9 - Path: Assets/Sprites/c1.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f017ec5a51de180468ee72a1790feba9' -> (Import Result ID: 'd92a4a0e44ccd0008a82a66e57753a0a') in 0.033 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=58afc19e33916f277354ffbb9648a57a DependenciesID=904491af13b900eb2ff32ba6ee37273c StaticDependenciesID=326362a7d44f574007854a2595d585b4 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-18T19:01:08.0214725Z
+  Time since last request: 0.0005073 seconds.
+  importAddress: GUID: a6709ddfbd0661540a894b33dcbf3b6d - Path: Assets/Sprites/c4.png - Importer: PreviewImporter
+Importing 'GUID: a6709ddfbd0661540a894b33dcbf3b6d - Path: Assets/Sprites/c4.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: a6709ddfbd0661540a894b33dcbf3b6d' -> (Import Result ID: '9306413a79584e1d65c1ee3d4d9b392c') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1c0c768bd481e6caf637b012c643514d DependenciesID=f8d663bab69dc148e9d593d90a75a5bf StaticDependenciesID=33012d5ebe7632958c4699f8e1aebb4d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-18T19:01:08.0374137Z
+  Time since last request: 0.0004561 seconds.
+  importAddress: GUID: d248d42d5b585cd48b0fda8263e48941 - Path: Assets/Sprites/c3.png - Importer: PreviewImporter
+Importing 'GUID: d248d42d5b585cd48b0fda8263e48941 - Path: Assets/Sprites/c3.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: d248d42d5b585cd48b0fda8263e48941' -> (Import Result ID: 'ee381a72a2feddbb25f73d510ea06cca') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bc5c475f4e55f3e78573197872cacdbb DependenciesID=9814dcaba7b7f5594ab4fa1845ca3d82 StaticDependenciesID=1b34904b38bcc13f9027c4fbba7541f5 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-18T19:01:11.496862Z
+  Time since last request: 3.4449879 seconds.
+  importAddress: GUID: 921865c6e66dd0d4a821ab4f96dd4fd8 - Path: Assets/Scenes/CustomLevelTemplate.unity - Importer: PreviewImporter
+Importing 'GUID: 921865c6e66dd0d4a821ab4f96dd4fd8 - Path: Assets/Scenes/CustomLevelTemplate.unity - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 921865c6e66dd0d4a821ab4f96dd4fd8' -> (Import Result ID: '8cd0878be564b678ddf6d5e7659658a9') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=39ec0b085112065cd78f66ae8b870fc4 DependenciesID=2cfcf00ac4c0648affe72ad1a209e7d7 StaticDependenciesID=5b46cd5512312d9fc87ddbfdafe7f781 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 28.19 ms, found 5 plugins.
+Unloading 25 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 25 unused Assets / (3.2 MB). Loaded Objects now: 11022.
+Memory consumption went from 431.1 MB to 427.9 MB.
+Total: 24.670500 ms (FindLiveObjects: 1.062100 ms CreateObjectMapping: 0.367700 ms MarkObjects: 22.240200 ms  DeleteObjects: 0.780300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2097156 -> 2359300
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 29.26 ms, found 5 plugins.
+Unloading 25 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 25 unused Assets / (3.0 MB). Loaded Objects now: 11022.
+Memory consumption went from 434.3 MB to 431.2 MB.
+Total: 28.787800 ms (FindLiveObjects: 1.100800 ms CreateObjectMapping: 0.497700 ms MarkObjects: 26.038000 ms  DeleteObjects: 0.833800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2097156 -> 2359300
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[Licensing::Client] Successfully resolved entitlement details
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Begin MonoManager ReloadAssembly
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.Scripting.ScriptCompilation.PrecompiledAssemblyProviderBase:GetAllPrecompiledAssembliesInternal ()
+UnityEditor.Scripting.ScriptCompilation.PrecompiledAssemblyProvider:GetAllPrecompiledAssemblies ()
+UnityEditor.AssemblyValidation:CheckAssemblyReferences (string[],UnityEditor.AssemblyValidation/Error[],Mono.Cecil.AssemblyDefinition[])
+UnityEditor.AssemblyValidation:ValidateAssemblyDefinitions (string[],Mono.Cecil.AssemblyDefinition[])
+UnityEditor.AssemblyValidation:ValidateAssemblies (string[],bool)
+
+[C:\build\output\unity\unity\Runtime\Serialize\TransferFunctions\TextDOMTransferReadBase.h line 180]
+
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.Scripting.ScriptCompilation.PrecompiledAssemblyProviderBase:GetAllPrecompiledAssembliesInternal ()
+UnityEditor.Scripting.ScriptCompilation.PrecompiledAssemblyProvider:GetAllPrecompiledAssemblies ()
+UnityEditor.AssemblyValidation:CheckAssemblyReferences (string[],UnityEditor.AssemblyValidation/Error[],Mono.Cecil.AssemblyDefinition[])
+UnityEditor.AssemblyValidation:ValidateAssemblyDefinitions (string[],Mono.Cecil.AssemblyDefinition[])
+UnityEditor.AssemblyValidation:ValidateAssemblies (string[],bool)
+
+[C:\build\output\unity\unity\Runtime\Serialize\TransferFunctions\TextDOMTransferReadBase.h line 180]
+
+Symbol file LoadedFromMemory is not a mono symbol file
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Refreshing native plugins compatible for Editor in 27.80 ms, found 5 plugins.
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Native extension for LinuxStandalone target not found
+Native extension for AppleTV target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Failed to load: V:/Unity/6000.6.7f1/Editor/Data/PlaybackEngines/VisionOSPlayer\x64\UnityEditor.VisionOS.Native.dll
+Native extension for VisionOS target not found
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.575 seconds
+Domain Reload Profiling: 2787ms
+	BeginReloadAssembly (255ms)
+		DisableScriptedObjects (14ms)
+		CreateAndSetChildDomain (82ms)
+	RebuildCommonClasses (8ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (95ms)
+	LoadAllAssembliesAndSetupDomain (840ms)
+		LoadAssemblies (667ms)
+		TypeCache.Refresh (7ms)
+		AnalyzeDomain (9ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (1576ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (17ms)
+			BeforeProcessingInitializeOnLoad (100ms)
+			ProcessInitializeOnLoadAttributes (1002ms)
+			ProcessInitializeOnLoadMethodAttributes (231ms)
+		AwakeInstancesAfterBackupRestoration (19ms)
+Refreshing native plugins compatible for Editor in 23.61 ms, found 5 plugins.
+Unloading 25 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 9975 unused Assets / (6.9 MB). Loaded Objects now: 11026.
+Memory consumption went from 452.7 MB to 445.9 MB.
+Total: 24.888000 ms (FindLiveObjects: 1.311800 ms CreateObjectMapping: 0.723200 ms MarkObjects: 20.824200 ms  DeleteObjects: 1.862900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2097156 -> 2359300
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Refreshing native plugins compatible for Editor in 31.76 ms, found 5 plugins.
+Unloading 25 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 9893 unused Assets / (7.0 MB). Loaded Objects now: 11026.
+Memory consumption went from 454.8 MB to 447.7 MB.
+Total: 25.142600 ms (FindLiveObjects: 1.340100 ms CreateObjectMapping: 0.830500 ms MarkObjects: 20.928300 ms  DeleteObjects: 1.878200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2097156 -> 2359300
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[Licensing::Client] Successfully resolved entitlement details
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Begin MonoManager ReloadAssembly
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.Scripting.ScriptCompilation.PrecompiledAssemblyProviderBase:GetAllPrecompiledAssembliesInternal ()
+UnityEditor.Scripting.ScriptCompilation.PrecompiledAssemblyProvider:GetAllPrecompiledAssemblies ()
+UnityEditor.AssemblyValidation:CheckAssemblyReferences (string[],UnityEditor.AssemblyValidation/Error[],Mono.Cecil.AssemblyDefinition[])
+UnityEditor.AssemblyValidation:ValidateAssemblyDefinitions (string[],Mono.Cecil.AssemblyDefinition[])
+UnityEditor.AssemblyValidation:ValidateAssemblies (string[],bool)
+
+[C:\build\output\unity\unity\Runtime\Serialize\TransferFunctions\TextDOMTransferReadBase.h line 180]
+
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.Scripting.ScriptCompilation.PrecompiledAssemblyProviderBase:GetAllPrecompiledAssembliesInternal ()
+UnityEditor.Scripting.ScriptCompilation.PrecompiledAssemblyProvider:GetAllPrecompiledAssemblies ()
+UnityEditor.AssemblyValidation:CheckAssemblyReferences (string[],UnityEditor.AssemblyValidation/Error[],Mono.Cecil.AssemblyDefinition[])
+UnityEditor.AssemblyValidation:ValidateAssemblyDefinitions (string[],Mono.Cecil.AssemblyDefinition[])
+UnityEditor.AssemblyValidation:ValidateAssemblies (string[],bool)
+
+[C:\build\output\unity\unity\Runtime\Serialize\TransferFunctions\TextDOMTransferReadBase.h line 180]
+
+Symbol file LoadedFromMemory is not a mono symbol file
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Refreshing native plugins compatible for Editor in 23.19 ms, found 5 plugins.
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Native extension for LinuxStandalone target not found
+Native extension for AppleTV target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Failed to load: V:/Unity/6000.6.7f1/Editor/Data/PlaybackEngines/VisionOSPlayer\x64\UnityEditor.VisionOS.Native.dll
+Native extension for VisionOS target not found
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.339 seconds
+Domain Reload Profiling: 2801ms
+	BeginReloadAssembly (256ms)
+		DisableScriptedObjects (15ms)
+		CreateAndSetChildDomain (81ms)
+	RebuildCommonClasses (8ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (101ms)
+	LoadAllAssembliesAndSetupDomain (1083ms)
+		LoadAssemblies (686ms)
+		TypeCache.Refresh (13ms)
+		AnalyzeDomain (223ms)
+			BuildScriptInfoCaches (216ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (1340ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (18ms)
+			BeforeProcessingInitializeOnLoad (96ms)
+			ProcessInitializeOnLoadAttributes (814ms)
+			ProcessInitializeOnLoadMethodAttributes (194ms)
+		AwakeInstancesAfterBackupRestoration (17ms)
+Refreshing native plugins compatible for Editor in 23.33 ms, found 5 plugins.
+Unloading 25 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 9975 unused Assets / (7.4 MB). Loaded Objects now: 11030.
+Memory consumption went from 478.2 MB to 470.9 MB.
+Total: 22.226300 ms (FindLiveObjects: 1.324800 ms CreateObjectMapping: 0.465200 ms MarkObjects: 18.448000 ms  DeleteObjects: 1.822300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2097156 -> 2359300
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Refreshing native plugins compatible for Editor in 26.07 ms, found 5 plugins.
+Unloading 25 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 9893 unused Assets / (7.5 MB). Loaded Objects now: 11030.
+Memory consumption went from 480.2 MB to 472.8 MB.
+Total: 27.581500 ms (FindLiveObjects: 1.401600 ms CreateObjectMapping: 0.837200 ms MarkObjects: 22.761000 ms  DeleteObjects: 2.413700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2097156 -> 2359300
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Begin MonoManager ReloadAssembly
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.Scripting.ScriptCompilation.PrecompiledAssemblyProviderBase:GetAllPrecompiledAssembliesInternal ()
+UnityEditor.Scripting.ScriptCompilation.PrecompiledAssemblyProvider:GetAllPrecompiledAssemblies ()
+UnityEditor.AssemblyValidation:CheckAssemblyReferences (string[],UnityEditor.AssemblyValidation/Error[],Mono.Cecil.AssemblyDefinition[])
+UnityEditor.AssemblyValidation:ValidateAssemblyDefinitions (string[],Mono.Cecil.AssemblyDefinition[])
+UnityEditor.AssemblyValidation:ValidateAssemblies (string[],bool)
+
+[C:\build\output\unity\unity\Runtime\Serialize\TransferFunctions\TextDOMTransferReadBase.h line 180]
+
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.Scripting.ScriptCompilation.PrecompiledAssemblyProviderBase:GetAllPrecompiledAssembliesInternal ()
+UnityEditor.Scripting.ScriptCompilation.PrecompiledAssemblyProvider:GetAllPrecompiledAssemblies ()
+UnityEditor.AssemblyValidation:CheckAssemblyReferences (string[],UnityEditor.AssemblyValidation/Error[],Mono.Cecil.AssemblyDefinition[])
+UnityEditor.AssemblyValidation:ValidateAssemblyDefinitions (string[],Mono.Cecil.AssemblyDefinition[])
+UnityEditor.AssemblyValidation:ValidateAssemblies (string[],bool)
+
+[C:\build\output\unity\unity\Runtime\Serialize\TransferFunctions\TextDOMTransferReadBase.h line 180]
+
+Symbol file LoadedFromMemory is not a mono symbol file
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Refreshing native plugins compatible for Editor in 31.00 ms, found 5 plugins.
+Native extension for LinuxStandalone target not found
+Native extension for AppleTV target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Failed to load: V:/Unity/6000.6.7f1/Editor/Data/PlaybackEngines/VisionOSPlayer\x64\UnityEditor.VisionOS.Native.dll
+Native extension for VisionOS target not found
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.363 seconds
+Domain Reload Profiling: 2867ms
+	BeginReloadAssembly (275ms)
+		DisableScriptedObjects (14ms)
+		CreateAndSetChildDomain (84ms)
+	RebuildCommonClasses (9ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (102ms)
+	LoadAllAssembliesAndSetupDomain (1105ms)
+		LoadAssemblies (713ms)
+		TypeCache.Refresh (13ms)
+		AnalyzeDomain (231ms)
+			BuildScriptInfoCaches (224ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (1364ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (17ms)
+			BeforeProcessingInitializeOnLoad (92ms)
+			ProcessInitializeOnLoadAttributes (863ms)
+			ProcessInitializeOnLoadMethodAttributes (177ms)
+		AwakeInstancesAfterBackupRestoration (18ms)
+Refreshing native plugins compatible for Editor in 21.52 ms, found 5 plugins.
+Unloading 25 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 9975 unused Assets / (6.9 MB). Loaded Objects now: 11034.
+Memory consumption went from 491.3 MB to 484.5 MB.
+Total: 25.348700 ms (FindLiveObjects: 1.447300 ms CreateObjectMapping: 0.766500 ms MarkObjects: 20.394100 ms  DeleteObjects: 2.551100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2097156 -> 2359300
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Refreshing native plugins compatible for Editor in 24.79 ms, found 5 plugins.
+Unloading 25 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 9893 unused Assets / (6.8 MB). Loaded Objects now: 11034.
+Memory consumption went from 493.3 MB to 486.6 MB.
+Total: 25.345900 ms (FindLiveObjects: 1.495300 ms CreateObjectMapping: 0.926800 ms MarkObjects: 20.590500 ms  DeleteObjects: 2.164900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2097156 -> 2359300
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Begin MonoManager ReloadAssembly
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.Scripting.ScriptCompilation.PrecompiledAssemblyProviderBase:GetAllPrecompiledAssembliesInternal ()
+UnityEditor.Scripting.ScriptCompilation.PrecompiledAssemblyProvider:GetAllPrecompiledAssemblies ()
+UnityEditor.AssemblyValidation:CheckAssemblyReferences (string[],UnityEditor.AssemblyValidation/Error[],Mono.Cecil.AssemblyDefinition[])
+UnityEditor.AssemblyValidation:ValidateAssemblyDefinitions (string[],Mono.Cecil.AssemblyDefinition[])
+UnityEditor.AssemblyValidation:ValidateAssemblies (string[],bool)
+
+[C:\build\output\unity\unity\Runtime\Serialize\TransferFunctions\TextDOMTransferReadBase.h line 180]
+
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.Scripting.ScriptCompilation.PrecompiledAssemblyProviderBase:GetAllPrecompiledAssembliesInternal ()
+UnityEditor.Scripting.ScriptCompilation.PrecompiledAssemblyProvider:GetAllPrecompiledAssemblies ()
+UnityEditor.AssemblyValidation:CheckAssemblyReferences (string[],UnityEditor.AssemblyValidation/Error[],Mono.Cecil.AssemblyDefinition[])
+UnityEditor.AssemblyValidation:ValidateAssemblyDefinitions (string[],Mono.Cecil.AssemblyDefinition[])
+UnityEditor.AssemblyValidation:ValidateAssemblies (string[],bool)
+
+[C:\build\output\unity\unity\Runtime\Serialize\TransferFunctions\TextDOMTransferReadBase.h line 180]
+
+Symbol file LoadedFromMemory is not a mono symbol file
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Refreshing native plugins compatible for Editor in 25.53 ms, found 5 plugins.
+Native extension for LinuxStandalone target not found
+Native extension for AppleTV target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Failed to load: V:/Unity/6000.6.7f1/Editor/Data/PlaybackEngines/VisionOSPlayer\x64\UnityEditor.VisionOS.Native.dll
+Native extension for VisionOS target not found
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.427 seconds
+Domain Reload Profiling: 2886ms
+	BeginReloadAssembly (264ms)
+		DisableScriptedObjects (14ms)
+		CreateAndSetChildDomain (83ms)
+	RebuildCommonClasses (8ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (98ms)
+	LoadAllAssembliesAndSetupDomain (1074ms)
+		LoadAssemblies (696ms)
+		TypeCache.Refresh (12ms)
+		AnalyzeDomain (213ms)
+			BuildScriptInfoCaches (206ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (1428ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (17ms)
+			BeforeProcessingInitializeOnLoad (99ms)
+			ProcessInitializeOnLoadAttributes (883ms)
+			ProcessInitializeOnLoadMethodAttributes (207ms)
+			AfterProcessingInitializeOnLoad (3ms)
+		AwakeInstancesAfterBackupRestoration (21ms)
+Refreshing native plugins compatible for Editor in 22.33 ms, found 5 plugins.
+Unloading 25 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 9975 unused Assets / (7.2 MB). Loaded Objects now: 11038.
+Memory consumption went from 502.6 MB to 495.4 MB.
+Total: 23.257000 ms (FindLiveObjects: 1.344800 ms CreateObjectMapping: 0.648400 ms MarkObjects: 19.287000 ms  DeleteObjects: 1.808100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2097156 -> 2359300
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Begin MonoManager ReloadAssembly
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.Scripting.ScriptCompilation.PrecompiledAssemblyProviderBase:GetAllPrecompiledAssembliesInternal ()
+UnityEditor.Scripting.ScriptCompilation.PrecompiledAssemblyProvider:GetAllPrecompiledAssemblies ()
+UnityEditor.AssemblyValidation:CheckAssemblyReferences (string[],UnityEditor.AssemblyValidation/Error[],Mono.Cecil.AssemblyDefinition[])
+UnityEditor.AssemblyValidation:ValidateAssemblyDefinitions (string[],Mono.Cecil.AssemblyDefinition[])
+UnityEditor.AssemblyValidation:ValidateAssemblies (string[],bool)
+
+[C:\build\output\unity\unity\Runtime\Serialize\TransferFunctions\TextDOMTransferReadBase.h line 180]
+
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.Scripting.ScriptCompilation.PrecompiledAssemblyProviderBase:GetAllPrecompiledAssembliesInternal ()
+UnityEditor.Scripting.ScriptCompilation.PrecompiledAssemblyProvider:GetAllPrecompiledAssemblies ()
+UnityEditor.AssemblyValidation:CheckAssemblyReferences (string[],UnityEditor.AssemblyValidation/Error[],Mono.Cecil.AssemblyDefinition[])
+UnityEditor.AssemblyValidation:ValidateAssemblyDefinitions (string[],Mono.Cecil.AssemblyDefinition[])
+UnityEditor.AssemblyValidation:ValidateAssemblies (string[],bool)
+
+[C:\build\output\unity\unity\Runtime\Serialize\TransferFunctions\TextDOMTransferReadBase.h line 180]
+
+Symbol file LoadedFromMemory is not a mono symbol file
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Refreshing native plugins compatible for Editor in 24.37 ms, found 5 plugins.
+Native extension for LinuxStandalone target not found
+Native extension for AppleTV target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Failed to load: V:/Unity/6000.6.7f1/Editor/Data/PlaybackEngines/VisionOSPlayer\x64\UnityEditor.VisionOS.Native.dll
+Native extension for VisionOS target not found
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.546 seconds
+Domain Reload Profiling: 2811ms
+	BeginReloadAssembly (272ms)
+		DisableScriptedObjects (13ms)
+		CreateAndSetChildDomain (88ms)
+	RebuildCommonClasses (8ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (109ms)
+	LoadAllAssembliesAndSetupDomain (861ms)
+		LoadAssemblies (688ms)
+		TypeCache.Refresh (7ms)
+		AnalyzeDomain (9ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (1547ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (17ms)
+			BeforeProcessingInitializeOnLoad (92ms)
+			ProcessInitializeOnLoadAttributes (983ms)
+			ProcessInitializeOnLoadMethodAttributes (231ms)
+			AfterProcessingInitializeOnLoad (3ms)
+		AwakeInstancesAfterBackupRestoration (18ms)
+Refreshing native plugins compatible for Editor in 27.57 ms, found 5 plugins.
+Unloading 25 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 9975 unused Assets / (9.2 MB). Loaded Objects now: 11042.
+Memory consumption went from 507.1 MB to 497.9 MB.
+Total: 26.241000 ms (FindLiveObjects: 1.583600 ms CreateObjectMapping: 0.823900 ms MarkObjects: 20.938400 ms  DeleteObjects: 2.711800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2097156 -> 2359300
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 26.21 ms, found 5 plugins.
+Unloading 25 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 25 unused Assets / (3.1 MB). Loaded Objects now: 11042.
+Memory consumption went from 501.9 MB to 498.8 MB.
+Total: 24.475300 ms (FindLiveObjects: 1.109800 ms CreateObjectMapping: 0.460200 ms MarkObjects: 22.004400 ms  DeleteObjects: 0.709500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2097156 -> 2359300
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[Licensing::Client] Successfully resolved entitlement details
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Begin MonoManager ReloadAssembly
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.Scripting.ScriptCompilation.PrecompiledAssemblyProviderBase:GetAllPrecompiledAssembliesInternal ()
+UnityEditor.Scripting.ScriptCompilation.PrecompiledAssemblyProvider:GetAllPrecompiledAssemblies ()
+UnityEditor.AssemblyValidation:CheckAssemblyReferences (string[],UnityEditor.AssemblyValidation/Error[],Mono.Cecil.AssemblyDefinition[])
+UnityEditor.AssemblyValidation:ValidateAssemblyDefinitions (string[],Mono.Cecil.AssemblyDefinition[])
+UnityEditor.AssemblyValidation:ValidateAssemblies (string[],bool)
+
+[C:\build\output\unity\unity\Runtime\Serialize\TransferFunctions\TextDOMTransferReadBase.h line 180]
+
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.Scripting.ScriptCompilation.PrecompiledAssemblyProviderBase:GetAllPrecompiledAssembliesInternal ()
+UnityEditor.Scripting.ScriptCompilation.PrecompiledAssemblyProvider:GetAllPrecompiledAssemblies ()
+UnityEditor.AssemblyValidation:CheckAssemblyReferences (string[],UnityEditor.AssemblyValidation/Error[],Mono.Cecil.AssemblyDefinition[])
+UnityEditor.AssemblyValidation:ValidateAssemblyDefinitions (string[],Mono.Cecil.AssemblyDefinition[])
+UnityEditor.AssemblyValidation:ValidateAssemblies (string[],bool)
+
+[C:\build\output\unity\unity\Runtime\Serialize\TransferFunctions\TextDOMTransferReadBase.h line 180]
+
+Symbol file LoadedFromMemory is not a mono symbol file
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Serialized file "Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "Assets/Plugins/Demigiant/DOTween/DOTween.dll.meta" contains a PluginImporter object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Refreshing native plugins compatible for Editor in 24.98 ms, found 5 plugins.
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Native extension for LinuxStandalone target not found
+Native extension for AppleTV target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Failed to load: V:/Unity/6000.6.7f1/Editor/Data/PlaybackEngines/VisionOSPlayer\x64\UnityEditor.VisionOS.Native.dll
+Native extension for VisionOS target not found
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.625 seconds
+Domain Reload Profiling: 2912ms
+	BeginReloadAssembly (252ms)
+		DisableScriptedObjects (13ms)
+		CreateAndSetChildDomain (83ms)
+	RebuildCommonClasses (8ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (97ms)
+	LoadAllAssembliesAndSetupDomain (915ms)
+		LoadAssemblies (725ms)
+		TypeCache.Refresh (7ms)
+		AnalyzeDomain (10ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (1625ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (20ms)
+			BeforeProcessingInitializeOnLoad (121ms)
+			ProcessInitializeOnLoadAttributes (1003ms)
+			ProcessInitializeOnLoadMethodAttributes (237ms)
+			AfterProcessingInitializeOnLoad (3ms)
+		AwakeInstancesAfterBackupRestoration (19ms)
+Refreshing native plugins compatible for Editor in 24.01 ms, found 5 plugins.
+Unloading 25 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 9975 unused Assets / (8.1 MB). Loaded Objects now: 11046.
+Memory consumption went from 0.50 GB to 505.6 MB.
+Total: 25.353800 ms (FindLiveObjects: 1.421800 ms CreateObjectMapping: 0.725600 ms MarkObjects: 20.897300 ms  DeleteObjects: 2.142200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2097156 -> 2359300
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-18T19:15:31.6762621Z
+  Time since last request: 860.16785809999999 seconds.
+  importAddress: GUID: be02b670316e86940bd7e795b560bf9a - Path: Assets/Sprites - Importer: PreviewImporter
+Importing 'GUID: be02b670316e86940bd7e795b560bf9a - Path: Assets/Sprites - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: be02b670316e86940bd7e795b560bf9a' -> (Import Result ID: '231b95388d8c690a61cb07a005edac31') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b64cb281bfa5e7b43cccedd20b16e12e DependenciesID=f7c29ca43c7258cfd5f34605a98b925b StaticDependenciesID=eeca311cd2fbad911c12f8712be1e58c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-18T19:15:33.286144Z
+  Time since last request: 1.5936114 seconds.
+  importAddress: GUID: a908f39b9651ccc449227e35c121d0cf - Path: Assets/Sprites/Background - Importer: PreviewImporter
+Importing 'GUID: a908f39b9651ccc449227e35c121d0cf - Path: Assets/Sprites/Background - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: a908f39b9651ccc449227e35c121d0cf' -> (Import Result ID: '6b2ce369756c3713b329a7f1a08573b9') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=842e42d5a90906cd9ef1f91d3dd43928 DependenciesID=bf5e5ce784abe57f525d9163e8f0d88f StaticDependenciesID=ed8348803494caba3230e005c5ac9a41 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-18T19:15:33.3765164Z
+  Time since last request: 0.0704055 seconds.
+  importAddress: GUID: b5044df9bdc7a82419c65017ec938ba7 - Path: Assets/Sprites/Background/1.png - Importer: PreviewImporter
+Importing 'GUID: b5044df9bdc7a82419c65017ec938ba7 - Path: Assets/Sprites/Background/1.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b5044df9bdc7a82419c65017ec938ba7' -> (Import Result ID: '659fcbddaae5df26be9e4ab2c09380c2') in 0.067 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8a731454a9092ba5d15567ebe8c56e70 DependenciesID=481d5907d5327b35cefc70909c3b46c1 StaticDependenciesID=e052f7bc88e5b5546b0dafeebb49262c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-18T19:15:33.4561583Z
+  Time since last request: 0.0006157 seconds.
+  importAddress: GUID: 523b61f9355a5cc4a93b749514af1b3e - Path: Assets/Sprites/Background/INGAME_GROUNDS_1.png - Importer: PreviewImporter
+Importing 'GUID: 523b61f9355a5cc4a93b749514af1b3e - Path: Assets/Sprites/Background/INGAME_GROUNDS_1.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 523b61f9355a5cc4a93b749514af1b3e' -> (Import Result ID: '050fe5955d9ae8a73d49e34dc82528ad') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=821b9e7c495e8fa59b96a2095cddb6ab DependenciesID=d2921be3514575b885c9854c59449f20 StaticDependenciesID=48a1edb89db3362a69af085aa0f8ff8a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-18T19:15:33.4798143Z
+  Time since last request: 0.0005227 seconds.
+  importAddress: GUID: 88866ee1f0f5cdb4ea70947c2e5ab36b - Path: Assets/Sprites/Background/INGAME_PARALLAX_1.png - Importer: PreviewImporter
+Importing 'GUID: 88866ee1f0f5cdb4ea70947c2e5ab36b - Path: Assets/Sprites/Background/INGAME_PARALLAX_1.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 88866ee1f0f5cdb4ea70947c2e5ab36b' -> (Import Result ID: '33130952ea47dd8c72b2432174d8dbee') in 0.015 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0c2b878638ab47dacb2f9fb889fac1dc DependenciesID=0fc447ad4e780a8c59bf54644afe4d8f StaticDependenciesID=4739b86ade78c54588173bc0edd9c0a5 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 5
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-18T19:15:33.5053048Z
+  Time since last request: 0.0004709 seconds.
+  importAddress: GUID: 6df49c3cc089dfd47b619e11378feace - Path: Assets/Sprites/Background/Untitled.png - Importer: PreviewImporter
+Importing 'GUID: 6df49c3cc089dfd47b619e11378feace - Path: Assets/Sprites/Background/Untitled.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 6df49c3cc089dfd47b619e11378feace' -> (Import Result ID: '2a7c0a54cd9d84f297f90719066e526b') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=154952b598c50bb965f9c7000512692e DependenciesID=01b3c6e53dae0b454b587faed0405ef5 StaticDependenciesID=bc8ce416a6b8681c5bda8de106de9a3e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-18T19:15:45.4077312Z
+  Time since last request: 11.8820402 seconds.
+  importAddress: GUID: 76c209bde9c4d454e8de71c9c9f30cbf - Path: Assets/Sprites/Background/Themes - Importer: PreviewImporter
+Importing 'GUID: 76c209bde9c4d454e8de71c9c9f30cbf - Path: Assets/Sprites/Background/Themes - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 76c209bde9c4d454e8de71c9c9f30cbf' -> (Import Result ID: 'd655d602c0233fa1570e1adf2c4eb605') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1084b7b36aa97b4637ee6573dcfe39d9 DependenciesID=b468cd821b9523c006bba3c2c3b8cc5b StaticDependenciesID=0691f2ba31716d262061576ae61d0b28 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-18T19:15:45.4979832Z
+  Time since last request: 0.0794514 seconds.
+  importAddress: GUID: 484b1793d3c93424a99a2a6ec0b606c0 - Path: Assets/Sprites/Background/Themes/THEME_01_PARALLAX_1_1.png - Importer: PreviewImporter
+Importing 'GUID: 484b1793d3c93424a99a2a6ec0b606c0 - Path: Assets/Sprites/Background/Themes/THEME_01_PARALLAX_1_1.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 484b1793d3c93424a99a2a6ec0b606c0' -> (Import Result ID: 'bf670cf1413b1f8309de42c6ae88c148') in 0.061 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e6ef3691e1e2b17e05b1f45a8a862836 DependenciesID=d0054a350817bcd34229ffed9dfdaa0b StaticDependenciesID=984ed8fcb93a29d67dca1c8c763a1768 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 19
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-18T19:15:45.5687617Z
+  Time since last request: 0.0003516 seconds.
+  importAddress: GUID: 972bd2e359d93774491ff742bf7a53d2 - Path: Assets/Sprites/Background/Themes/THEME_20_LAUNCHPAD_ROCK_1.png - Importer: PreviewImporter
+Importing 'GUID: 972bd2e359d93774491ff742bf7a53d2 - Path: Assets/Sprites/Background/Themes/THEME_20_LAUNCHPAD_ROCK_1.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 972bd2e359d93774491ff742bf7a53d2' -> (Import Result ID: '44fd17e8e2d1d1528f98605bec0c192b') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=47a16255a27e77a58f9ce42619699b89 DependenciesID=6c318dc00585ac7736d8a0d397dcaee1 StaticDependenciesID=fc5edc420e2441f58406a03ca884b7f2 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-18T19:15:45.5908704Z
+  Time since last request: 0.0002166 seconds.
+  importAddress: GUID: 75f6e1fcd0dd7e44bbca6ad3c2984988 - Path: Assets/Sprites/Background/Themes/THEME_08_THEME_8_1.png - Importer: PreviewImporter
+Importing 'GUID: 75f6e1fcd0dd7e44bbca6ad3c2984988 - Path: Assets/Sprites/Background/Themes/THEME_08_THEME_8_1.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 75f6e1fcd0dd7e44bbca6ad3c2984988' -> (Import Result ID: '4dff289c341a6624f2768ccacbcddc1a') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1675dcb60e85cda51056a2aeda659591 DependenciesID=b43f32b6bccf6d16d41c3f243d4f5ba1 StaticDependenciesID=d4a01ed6305cdae57ed00c58811ea63a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-18T19:15:45.6132694Z
+  Time since last request: 0.0004084 seconds.
+  importAddress: GUID: 0ef6c9ff69ba20d428fb6ea88c833697 - Path: Assets/Sprites/Background/Themes/THEME_17_PARALLAX_1_17_1.png - Importer: PreviewImporter
+Importing 'GUID: 0ef6c9ff69ba20d428fb6ea88c833697 - Path: Assets/Sprites/Background/Themes/THEME_17_PARALLAX_1_17_1.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 0ef6c9ff69ba20d428fb6ea88c833697' -> (Import Result ID: '12bdbdd5e7e0078cb29c75645cc49f17') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6e67d17d0526a7fe20991ff5d843d6b8 DependenciesID=7bcd5e1193de5408c801c52d5bf886b5 StaticDependenciesID=714da098db58ecff150f6b3702609734 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-18T19:15:45.6383815Z
+  Time since last request: 0.0003915 seconds.
+  importAddress: GUID: 076d67605b9126142a1e37cacd772c8f - Path: Assets/Sprites/Background/Themes/THEME_11_PARALLAX_BIRTHDAY_1.png - Importer: PreviewImporter
+Importing 'GUID: 076d67605b9126142a1e37cacd772c8f - Path: Assets/Sprites/Background/Themes/THEME_11_PARALLAX_BIRTHDAY_1.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 076d67605b9126142a1e37cacd772c8f' -> (Import Result ID: 'bee9ef01fcf7eb895754eac07c97fea0') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ec53669ae685a082cb97226919e00f76 DependenciesID=76b98046b6dc872ed5604b9a0c096562 StaticDependenciesID=fbf67be43f973cc3383cb2fa5bfc02de 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-18T19:15:45.6570118Z
+  Time since last request: 0.0002629 seconds.
+  importAddress: GUID: d05c6a82956ad6a4a8dfdece40550296 - Path: Assets/Sprites/Background/Themes/THEME_04_PARALLAX_4_1.png - Importer: PreviewImporter
+Importing 'GUID: d05c6a82956ad6a4a8dfdece40550296 - Path: Assets/Sprites/Background/Themes/THEME_04_PARALLAX_4_1.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: d05c6a82956ad6a4a8dfdece40550296' -> (Import Result ID: '2e2933f41f9cc9cd8ba60e1913616898') in 0.037 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=438cd080a229d96462d05edfb8640446 DependenciesID=7400ad8facf56da993a89391bd5fbf6e StaticDependenciesID=4fe13a3f39501c7f1e679911a318d668 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-18T19:15:45.7045506Z
+  Time since last request: 0.0004415 seconds.
+  importAddress: GUID: 6e343c34c743687419c63d6f370322ed - Path: Assets/Sprites/Background/Themes/THEME_06_THEME_6_1.png - Importer: PreviewImporter
+Importing 'GUID: 6e343c34c743687419c63d6f370322ed - Path: Assets/Sprites/Background/Themes/THEME_06_THEME_6_1.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 6e343c34c743687419c63d6f370322ed' -> (Import Result ID: 'b74612929e8d37343b79b136e7b8234e') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=644e67928e83885dfb2a92a88e204862 DependenciesID=b95aa569936b61211006cd7be111b94c StaticDependenciesID=3e485a9eee486999a5d8d2b193482a38 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-18T19:15:45.7258138Z
+  Time since last request: 0.0005217 seconds.
+  importAddress: GUID: 929396c8c7f49a04f921499d00f00db7 - Path: Assets/Sprites/Background/Themes/THEME_21_PARALLAX_1_22_1.png - Importer: PreviewImporter
+Importing 'GUID: 929396c8c7f49a04f921499d00f00db7 - Path: Assets/Sprites/Background/Themes/THEME_21_PARALLAX_1_22_1.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 929396c8c7f49a04f921499d00f00db7' -> (Import Result ID: '4b8ed82d9e690343ff5ff1ae5fd43f48') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7ea8c759308c6511970b247da083fe11 DependenciesID=4677730c659dc87795b7c521d8da6807 StaticDependenciesID=5778e995dc9a46b4fb69bf259f5c9392 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-18T19:15:45.7457647Z
+  Time since last request: 0.0005177 seconds.
+  importAddress: GUID: 0a60a7259ed43af4799ac3aef6b9ad01 - Path: Assets/Sprites/Background/Themes/THEME_17_THEME_17_1.png - Importer: PreviewImporter
+Importing 'GUID: 0a60a7259ed43af4799ac3aef6b9ad01 - Path: Assets/Sprites/Background/Themes/THEME_17_THEME_17_1.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 0a60a7259ed43af4799ac3aef6b9ad01' -> (Import Result ID: '9d481c65a9b65a3790b4313b6e8b2ac4') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1737a14d19f25ddf6a34f60ca9584c40 DependenciesID=35330ac213c72502405983c6e1f668e9 StaticDependenciesID=0dee88d305d2e3675c051b818df79427 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-18T19:15:45.7682656Z
+  Time since last request: 0.000315 seconds.
+  importAddress: GUID: 06a46d39660a13f4883fc5348cd621b2 - Path: Assets/Sprites/Background/Themes/THEME_20_PARALLAX_2_20_1.png - Importer: PreviewImporter
+Importing 'GUID: 06a46d39660a13f4883fc5348cd621b2 - Path: Assets/Sprites/Background/Themes/THEME_20_PARALLAX_2_20_1.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 06a46d39660a13f4883fc5348cd621b2' -> (Import Result ID: 'ec659f0b01d74faa7291377e7f5bab26') in 0.017 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d3acdc44b328642c278b8c18bbe9c10e DependenciesID=a185a818333af1608c5894604d70c699 StaticDependenciesID=2e98c8db5998c0ff5d632e693b150489 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-18T19:15:45.7950213Z
+  Time since last request: 0.0004949 seconds.
+  importAddress: GUID: 24cfa69e0906fad48aa8bcd99d146527 - Path: Assets/Sprites/Background/Themes/THEME_08_PARALLAX_8_1.png - Importer: PreviewImporter
+Importing 'GUID: 24cfa69e0906fad48aa8bcd99d146527 - Path: Assets/Sprites/Background/Themes/THEME_08_PARALLAX_8_1.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 24cfa69e0906fad48aa8bcd99d146527' -> (Import Result ID: '03056dbb2ae85e80e963778fa79cc6a8') in 0.082 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f37d38da75631b4e02b6900b75528286 DependenciesID=36b482b9da271b7fc183a616978612a0 StaticDependenciesID=adc1a6bdd1061153049c807a50cece09 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 24
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-18T19:15:45.8883995Z
+  Time since last request: 0.0003468 seconds.
+  importAddress: GUID: 9b6c64d12f1a71f4785101d8626a54db - Path: Assets/Sprites/Background/Themes/THEME_10_THEME_10_1.png - Importer: PreviewImporter
+Importing 'GUID: 9b6c64d12f1a71f4785101d8626a54db - Path: Assets/Sprites/Background/Themes/THEME_10_THEME_10_1.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 9b6c64d12f1a71f4785101d8626a54db' -> (Import Result ID: 'd7fc908e8179155a1dc17cfda6371582') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c91c0b78880d4325f7ab57063e940e4f DependenciesID=4ef0adedff8d4a36fa8724c92637d68d StaticDependenciesID=72aebf72a5ab279654b466fc9c1ed600 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-18T19:15:45.9071389Z
+  Time since last request: 0.0005346 seconds.
+  importAddress: GUID: d52c59405ef71a24da1f81b027eee0a6 - Path: Assets/Sprites/Background/Themes/THEME_23_PU_SCHOOL_PARALLAX_1.png - Importer: PreviewImporter
+Importing 'GUID: d52c59405ef71a24da1f81b027eee0a6 - Path: Assets/Sprites/Background/Themes/THEME_23_PU_SCHOOL_PARALLAX_1.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: d52c59405ef71a24da1f81b027eee0a6' -> (Import Result ID: 'd90fe7ad487c5cbdd20c147496c7097c') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b18974f78ae533c1a80086057bf807b6 DependenciesID=16bb4ba50d77919a7cb017ac16b53379 StaticDependenciesID=a9e95ddf8d74b65edf1a2ceaf286f4ab 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-18T19:15:45.9261717Z
+  Time since last request: 0.0005598 seconds.
+  importAddress: GUID: 8cb626c4e7f65ab4ba9d4dbcfbfefa6a - Path: Assets/Sprites/Background/Themes/THEME_16_PARALLAX_2_16_1.png - Importer: PreviewImporter
+Importing 'GUID: 8cb626c4e7f65ab4ba9d4dbcfbfefa6a - Path: Assets/Sprites/Background/Themes/THEME_16_PARALLAX_2_16_1.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8cb626c4e7f65ab4ba9d4dbcfbfefa6a' -> (Import Result ID: '4791433ed1e4e12f4ee7555c3224cdb8') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=01513e8b39902730d1de3ebb7b94d987 DependenciesID=ec0fff139bbbb49dec3f6526c4bc1d3c StaticDependenciesID=0653aa3162afdc2ad1e74fe51031f336 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-18T19:15:45.9468453Z
+  Time since last request: 0.0006978 seconds.
+  importAddress: GUID: 8ec5c4acefba63e4a9a98b32876750f2 - Path: Assets/Sprites/Background/Themes/THEME_13_PARALLAX2_13_1.png - Importer: PreviewImporter
+Importing 'GUID: 8ec5c4acefba63e4a9a98b32876750f2 - Path: Assets/Sprites/Background/Themes/THEME_13_PARALLAX2_13_1.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8ec5c4acefba63e4a9a98b32876750f2' -> (Import Result ID: 'aa5c83be1fc443cd6187907b7c109833') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6a2f0e9e0fe21f81dff20117e2f70649 DependenciesID=9c761d1cacd1feb44246abe002063feb StaticDependenciesID=8894b863e8f168202bcfeddc19525180 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-18T19:15:45.9667653Z
+  Time since last request: 0.0006234 seconds.
+  importAddress: GUID: bd8bfdf370e9ec647890272f7b9f2f84 - Path: Assets/Sprites/Background/Themes/THEME_06_PARALLAX_6_1.png - Importer: PreviewImporter
+Importing 'GUID: bd8bfdf370e9ec647890272f7b9f2f84 - Path: Assets/Sprites/Background/Themes/THEME_06_PARALLAX_6_1.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: bd8bfdf370e9ec647890272f7b9f2f84' -> (Import Result ID: 'a66d89330da5e8392d55586a387215c3') in 0.134 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f0d2e8ebac712d47f0b4aff7ecf6faa2 DependenciesID=20bc6e27798c80dff542fc22eb245493 StaticDependenciesID=8ed5b628adceb0d583522d204d03d57c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 41
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-18T19:15:46.1124484Z
+  Time since last request: 0.0005342 seconds.
+  importAddress: GUID: c221ce97f57acc7428be58158980d571 - Path: Assets/Sprites/Background/Themes/THEME_15_PARALLAX_2_15_1.png - Importer: PreviewImporter
+Importing 'GUID: c221ce97f57acc7428be58158980d571 - Path: Assets/Sprites/Background/Themes/THEME_15_PARALLAX_2_15_1.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: c221ce97f57acc7428be58158980d571' -> (Import Result ID: '361b93efbaff1ff492d39dcdbb87d817') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f7a4e00410f66862b001b5ae01cfc92b DependenciesID=5e3a86be9e3c1d51edd010c3b65dd7fa StaticDependenciesID=9f0e31b1e57973266a75b39220e50bac 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-18T19:15:46.1364296Z
+  Time since last request: 0.0005156 seconds.
+  importAddress: GUID: 48299162bfdbca34387e444a2fa94464 - Path: Assets/Sprites/Background/Themes/THEME_20_PARALLAX_5_20_1.png - Importer: PreviewImporter
+Importing 'GUID: 48299162bfdbca34387e444a2fa94464 - Path: Assets/Sprites/Background/Themes/THEME_20_PARALLAX_5_20_1.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 48299162bfdbca34387e444a2fa94464' -> (Import Result ID: '4696e5b6078f83e69113e5351066baf6') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a07d00423fc8cffb610e8d0eea7b1f78 DependenciesID=3f3359d97714567569106b3e9c17740c StaticDependenciesID=9d2763a8f9c7b0cbe99e730fa858577b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-18T19:15:46.160782Z
+  Time since last request: 0.0009894 seconds.
+  importAddress: GUID: e48c6ec5c566ec54082a9f04cf962fa5 - Path: Assets/Sprites/Background/Themes/THEME_DINO_1.png - Importer: PreviewImporter
+Importing 'GUID: e48c6ec5c566ec54082a9f04cf962fa5 - Path: Assets/Sprites/Background/Themes/THEME_DINO_1.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: e48c6ec5c566ec54082a9f04cf962fa5' -> (Import Result ID: '77998dadb2ca88b82522c123df4aaa91') in 0.017 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f21d2c90511db405ae51093557f365da DependenciesID=b4a942420cecfa2b137a427e35507aff StaticDependenciesID=4541f81fb569ed843e88ca2bd6ef58bb 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-18T19:15:59.9412385Z
+  Time since last request: 13.7526627 seconds.
+  importAddress: GUID: 64e7beba87efd474eac5f4ce2e8a8b8a - Path: Assets/Sprites/Background/Themes/Prefabs/Theme_1.prefab - Importer: PreviewImporter
+Importing 'GUID: 64e7beba87efd474eac5f4ce2e8a8b8a - Path: Assets/Sprites/Background/Themes/Prefabs/Theme_1.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+d3d12: upload buffer was too small for the requested resource! Size: 63963136. Requested: 162129920.
+Imported 'GUID: 64e7beba87efd474eac5f4ce2e8a8b8a' -> (Import Result ID: '097702b93a4dea7c69af843994a25e87') in 0.461 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b8bb7c7f70baa04d41c44f6b1e66dac1 DependenciesID=cc2573e25d2d7cd6840e861a3dce731f StaticDependenciesID=44a42dabe341200f97133866e4ff28f7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 61
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-18T19:16:00.4139452Z
+  Time since last request: 0.0000593 seconds.
+  importAddress: GUID: 0ba09aaef2666464da581d389bc001de - Path: Assets/Sprites/Background/Themes/Prefabs/Theme_5.prefab - Importer: PreviewImporter
+Importing 'GUID: 0ba09aaef2666464da581d389bc001de - Path: Assets/Sprites/Background/Themes/Prefabs/Theme_5.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 0ba09aaef2666464da581d389bc001de' -> (Import Result ID: '1804462da81ae7e239f474a75151fdda') in 0.088 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2198778c99d607d105885a40f9fa6bec DependenciesID=e2acdd5ef656cc48d85920cd4a4b4478 StaticDependenciesID=68c83431ceda8639b465df5122ddc353 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 60
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 29.45 ms, found 5 plugins.
+Unloading 25 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 25 unused Assets / (3.1 MB). Loaded Objects now: 11348.
+Memory consumption went from 478.7 MB to 475.6 MB.
+Total: 29.110500 ms (FindLiveObjects: 1.491100 ms CreateObjectMapping: 0.342500 ms MarkObjects: 26.379800 ms  DeleteObjects: 0.721800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2097156 -> 2359300
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-18T19:16:09.2937175Z
+  Time since last request: 8.7724349 seconds.
+  importAddress: GUID: 64e7beba87efd474eac5f4ce2e8a8b8a - Path: Assets/Sprites/Background/Themes/Prefabs/Theme_1.prefab - Importer: PreviewImporter
+Importing 'GUID: 64e7beba87efd474eac5f4ce2e8a8b8a - Path: Assets/Sprites/Background/Themes/Prefabs/Theme_1.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 64e7beba87efd474eac5f4ce2e8a8b8a' -> (Import Result ID: '9abcd04d56440d7e45daf272f5feb584') in 0.077 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b8bb7c7f70baa04d41c44f6b1e66dac1 DependenciesID=578ea32b5090dcab0c67f993517d6885 StaticDependenciesID=6d9f4f42328bc363bde17c73f5c90753 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 61
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 41.64 ms, found 5 plugins.
+Unloading 25 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 25 unused Assets / (3.0 MB). Loaded Objects now: 11348.
+Memory consumption went from 478.7 MB to 475.6 MB.
+Total: 31.529800 ms (FindLiveObjects: 1.471300 ms CreateObjectMapping: 0.752400 ms MarkObjects: 28.205600 ms  DeleteObjects: 0.845100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2097156 -> 2359300
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 30.32 ms, found 5 plugins.
+Unloading 25 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 25 unused Assets / (3.1 MB). Loaded Objects now: 11348.
+Memory consumption went from 481.9 MB to 478.8 MB.
+Total: 23.389600 ms (FindLiveObjects: 1.164700 ms CreateObjectMapping: 0.432100 ms MarkObjects: 21.039300 ms  DeleteObjects: 0.583200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2097156 -> 2359300
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-18T19:18:36.1893269Z
+  Time since last request: 146.80724219999999 seconds.
+  importAddress: GUID: a7f2457c1820dd346ae3ec8095e40bde - Path: Assets/Prefabs/Buildings/tnt.prefab - Importer: PreviewImporter
+Importing 'GUID: a7f2457c1820dd346ae3ec8095e40bde - Path: Assets/Prefabs/Buildings/tnt.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: a7f2457c1820dd346ae3ec8095e40bde' -> (Import Result ID: '6b8ccc7e2f99cef4bc998429d74fd172') in 0.077 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d5a21a4aaabb6f377bd0a1eae9146a53 DependenciesID=62dd0804661d86852f17175db80cec30 StaticDependenciesID=58e1616d9d000bf34786da4223a035b7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 52
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-18T19:18:36.2790799Z
+  Time since last request: 0.0000196 seconds.
+  importAddress: GUID: 2e8797628984dbf43baf51514f8465b5 - Path: Assets/Prefabs/Buildings/rockTR1.prefab - Importer: PreviewImporter
+Importing 'GUID: 2e8797628984dbf43baf51514f8465b5 - Path: Assets/Prefabs/Buildings/rockTR1.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 2e8797628984dbf43baf51514f8465b5' -> (Import Result ID: '643608dfb0cc7797936bcd8ab70320fb') in 0.039 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=839dfea8e212ff06224a6e181fe014df DependenciesID=9ea4d8cd0f722da4658c252f0f65d306 StaticDependenciesID=f7c96344e6aa7a5b55be6a4b03dfca3d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 46
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-18T19:18:36.331391Z
+  Time since last request: 0.0003478 seconds.
+  importAddress: GUID: b06f0e6c1dfa4356ac918da1bb32c603 - Path: Assets/TextMesh Pro/Examples & Extras/Prefabs/Text Popup.prefab - Importer: PreviewImporter
+Importing 'GUID: b06f0e6c1dfa4356ac918da1bb32c603 - Path: Assets/TextMesh Pro/Examples & Extras/Prefabs/Text Popup.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b06f0e6c1dfa4356ac918da1bb32c603' -> (Import Result ID: 'bb55a1fbcda484aed6ad3efb773ade4b') in 0.018 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=431d917516538b83d40550beb506d45b DependenciesID=a2938c6d2e1dcef5c23dedac25949b73 StaticDependenciesID=01b331c8bdb0876b7625f27b8676fd48 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 21
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-18T19:18:36.3615259Z
+  Time since last request: 0.0002938 seconds.
+  importAddress: GUID: f4842786c3bc2a94b9444f8cba941a7f - Path: Assets/Prefabs/Buildings/woodL2.prefab - Importer: PreviewImporter
+Importing 'GUID: f4842786c3bc2a94b9444f8cba941a7f - Path: Assets/Prefabs/Buildings/woodL2.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f4842786c3bc2a94b9444f8cba941a7f' -> (Import Result ID: '3e01c523a1d51b665237d82c196b625c') in 0.054 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1d46a556d7a828a4a2cc4db01e004338 DependenciesID=84a30f34c4ef0db0ca0c12d06f56b073 StaticDependenciesID=caa65edd22dcd63d213cbe3598606539 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 47
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-18T19:18:36.4295173Z
+  Time since last request: 0.0000668 seconds.
+  importAddress: GUID: a53e5f5138a13364297f1dac0d6e8ac4 - Path: Assets/Prefabs/Birds/terence.prefab - Importer: PreviewImporter
+Importing 'GUID: a53e5f5138a13364297f1dac0d6e8ac4 - Path: Assets/Prefabs/Birds/terence.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: a53e5f5138a13364297f1dac0d6e8ac4' -> (Import Result ID: '2b494c6c730302af388e0ae44832ceea') in 0.038 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=48a7ec03e967bae0d7ee76c577c53364 DependenciesID=929df75610d2bd3491427cc67546cb91 StaticDependenciesID=e5a90bc668517e7c37a2172efdff7726 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 31
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-18T19:18:36.4821312Z
+  Time since last request: 0.0003032 seconds.
+  importAddress: GUID: fdad9d952ae84cafb74c63f2e694d042 - Path: Assets/TextMesh Pro/Examples & Extras/Prefabs/TextMeshPro - Prefab 2.prefab - Importer: PreviewImporter
+Importing 'GUID: fdad9d952ae84cafb74c63f2e694d042 - Path: Assets/TextMesh Pro/Examples & Extras/Prefabs/TextMeshPro - Prefab 2.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: fdad9d952ae84cafb74c63f2e694d042' -> (Import Result ID: '2b9bbd275552439580f2dca0d447a8ab') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6ebf088f7916f5764f6fce3b979e2837 DependenciesID=46d653bd63f3685114ebd54382908815 StaticDependenciesID=eae7ecec708857c3af532d7f7fd2fac1 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 16
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-18T19:18:36.5056041Z
+  Time since last request: 0.0003908 seconds.
+  importAddress: GUID: aa45e72aae3eb7b40a74732b7f6283e4 - Path: Assets/Sprites/Background/Themes/Prefabs/Theme_6.prefab - Importer: PreviewImporter
+Importing 'GUID: aa45e72aae3eb7b40a74732b7f6283e4 - Path: Assets/Sprites/Background/Themes/Prefabs/Theme_6.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: aa45e72aae3eb7b40a74732b7f6283e4' -> (Import Result ID: '47e5d0352d84864962510f45b811fc1b') in 0.098 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4c43e40390254cf919999b589f0ff728 DependenciesID=63733c7ab59afdd435c771bc5af845bf StaticDependenciesID=569ef4a45a6426877db47dec7710c88e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 57
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-18T19:18:36.6146794Z
+  Time since last request: 0.0005385 seconds.
+  importAddress: GUID: f9ed2c7f9566f2c48a81ffe2f1cebc23 - Path: Assets/Prefabs/Buildings/woodSQ1.prefab - Importer: PreviewImporter
+Importing 'GUID: f9ed2c7f9566f2c48a81ffe2f1cebc23 - Path: Assets/Prefabs/Buildings/woodSQ1.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f9ed2c7f9566f2c48a81ffe2f1cebc23' -> (Import Result ID: 'f7e7c2483aa94c27189f3af4a4783b38') in 0.034 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a4485eff347f65fe15198e0afada481b DependenciesID=b488ba1ad18a59f15f46bfa30ec8baa0 StaticDependenciesID=0792b5e0c2a5ff045f410e22215507b5 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 47
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-18T19:18:36.6611052Z
+  Time since last request: 0.0000211 seconds.
+  importAddress: GUID: fec4ad4849ebebe4c8588df7dc252da4 - Path: Assets/Prefabs/Buildings/rockTR2.prefab - Importer: PreviewImporter
+Importing 'GUID: fec4ad4849ebebe4c8588df7dc252da4 - Path: Assets/Prefabs/Buildings/rockTR2.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: fec4ad4849ebebe4c8588df7dc252da4' -> (Import Result ID: '2e885d9c404f3f738a50202fd914dc8d') in 0.031 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=04a2ce01f9fdf9c9bdb81f8640ed20c1 DependenciesID=cfec4c666acb801bc474f0ddae1cbce2 StaticDependenciesID=107a8c542e0534b24e1f31c5f962d1db 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 46
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-18T19:18:36.7060303Z
+  Time since last request: 0.0001301 seconds.
+  importAddress: GUID: cc5161010ac91c549b8d34aa6c0a96c8 - Path: Assets/Prefabs/Buildings/woodM1.prefab - Importer: PreviewImporter
+Importing 'GUID: cc5161010ac91c549b8d34aa6c0a96c8 - Path: Assets/Prefabs/Buildings/woodM1.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: cc5161010ac91c549b8d34aa6c0a96c8' -> (Import Result ID: '35ce54948aead7b1950233a1f7b21457') in 0.043 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e3bacff0dffc5af98773fd24f07c918e DependenciesID=8cc32c237df24fef300e620bd0e80839 StaticDependenciesID=ad7538ea32675fe465945da62555e1be 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 47
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AcceleratorClientConnectionCallback - disconnected - :0
+AssetImportWorker is now disconnected from the server
+Process exiting
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0

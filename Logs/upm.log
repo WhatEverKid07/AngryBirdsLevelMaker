@@ -1,216 +1,868 @@
-[2026-10-27T21:46:27.778Z][INFO] Command-line: V:\\Unity\\6000.6.7f1\\Editor\\Data\\Resources\\PackageManager\\Server\\UnityPackageManager.exe server -s 37684 --ipc-path Unity-Upm-37684 -l 2 --log-file C:\\Users\\eugen\\Documents\\GitHub\\AngryBirdsLevelMaker/Logs/upm.log
-[2026-10-27T21:46:27.814Z][INFO] IPC server started (IPC path=Unity-Upm-37684).
-[2026-10-27T21:46:27.814Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-37684.
-[2026-10-27T21:46:35.847Z][INFO] project:list-packages <-- Request received
+[2026-11-18T17:53:33.484Z][INFO] Command-line: V:\\Unity\\6000.6.7f1\\Editor\\Data\\Resources\\PackageManager\\Server\\UnityPackageManager.exe server -s 29768 --ipc-path Unity-Upm-29768 -l 2 --log-file C:\\Users\\eugen\\Documents\\GitHub\\AngryBirdsLevelMaker/Logs/upm.log
+[2026-11-18T17:53:33.515Z][INFO] IPC server started (IPC path=Unity-Upm-29768).
+[2026-11-18T17:53:33.515Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-29768.
+[2026-11-18T17:53:35.921Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-10-27T21:46:35.872Z][INFO] project:list-packages <-- Request received
+[2026-11-18T17:53:35.945Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-10-27T21:46:36.199Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ECONNRESET). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
-[2026-10-27T21:46:36.213Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-10-27T21:46:36.228Z][INFO] project:list-packages --> 200 (381 ms)
-[2026-10-27T21:46:39.691Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-10-27T21:46:39.709Z][INFO] project:list-packages --> 200 (3838 ms)
-[2026-10-27T21:46:40.428Z][INFO] project:list-packages <-- Request received
+[2026-11-18T17:53:36.367Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T17:53:36.373Z][INFO] project:list-packages --> 200 (453 ms)
+[2026-11-18T17:53:37.160Z][INFO] Downloading package [com.unity.package-manager.metadata-6000.6@0.0.105] from registry 'https://packages.unity.com'
+[2026-11-18T17:53:37.500Z][INFO] Finished downloading package [com.unity.package-manager.metadata-6000.6@0.0.105] from registry 'https://packages.unity.com' (size: 11.5 kB, time: 339ms)
+[2026-11-18T17:53:39.671Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T17:53:39.686Z][INFO] project:list-packages --> 200 (3742 ms)
+[2026-11-18T17:53:40.092Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-10-27T21:46:40.441Z][INFO] config:project:get-registries <-- Request received
+[2026-11-18T17:53:40.104Z][INFO] config:project:get-registries <-- Request received
 params: {}
-[2026-10-27T21:46:40.446Z][INFO] config:project:get-registries --> 200 (5 ms)
-[2026-10-27T21:46:40.478Z][INFO] project:update-dependencies <-- Request received
+[2026-11-18T17:53:40.108Z][INFO] config:project:get-registries --> 200 (4 ms)
+[2026-11-18T17:53:40.419Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T17:53:40.430Z][INFO] project:list-packages --> 200 (338 ms)
+[2026-11-18T17:53:46.532Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-10-27T21:46:40.501Z][INFO] project:update-dependencies --> 200 (23 ms)
-[2026-10-27T21:46:40.527Z][INFO] project:resolve-packages <-- Request received
+[2026-11-18T17:53:46.567Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-10-27T21:46:40.641Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-10-27T21:46:40.652Z][INFO] project:list-packages --> 200 (224 ms)
-[2026-10-27T21:46:40.711Z][INFO] Downloading package [com.unity.package-manager.metadata-6000.6@0.0.97] from registry 'https://packages.unity.com'
-[2026-10-27T21:46:41.033Z][INFO] Finished downloading package [com.unity.package-manager.metadata-6000.6@0.0.97] from registry 'https://packages.unity.com' (size: 11.5 kB, time: 321ms)
-[2026-10-27T21:46:47.008Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-10-27T21:46:47.029Z][WARN] Requested version [2.8.4] for package [com.unity.splines] overridden by minimum version [2.9.1].
-[2026-10-27T21:46:47.029Z][WARN] Requested version [1.0.4] for package [com.unity.services.analytics] overridden by minimum version [6.3.0].
-[2026-10-27T21:46:47.029Z][WARN] Requested version [1.1.2] for package [com.unity.services.deployment.api] overridden by minimum version [1.1.3].
-[2026-10-27T21:46:47.029Z][WARN] Requested version [1.0.3] for package [com.unity.settings-manager] overridden by minimum version [2.1.1].
-[2026-10-27T21:46:47.030Z][INFO] project:resolve-packages --> 200 (6503 ms)
-[2026-10-27T21:47:25.085Z][INFO] project:list-packages <-- Request received
+[2026-11-18T17:53:46.877Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T17:53:46.882Z][INFO] project:list-packages --> 200 (350 ms)
+[2026-11-18T17:53:46.907Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-10-27T21:47:25.133Z][INFO] project:list-packages <-- Request received
+[2026-11-18T17:53:46.946Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T17:53:46.951Z][INFO] project:list-packages --> 200 (384 ms)
+[2026-11-18T17:53:47.057Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-10-27T21:47:25.491Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-10-27T21:47:25.531Z][INFO] project:list-packages <-- Request received
+[2026-11-18T17:53:47.155Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T17:53:47.161Z][INFO] project:list-packages --> 200 (254 ms)
+[2026-11-18T17:53:47.292Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T17:53:47.295Z][INFO] project:list-packages --> 200 (238 ms)
+[2026-11-18T17:53:47.543Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-10-27T21:47:25.546Z][INFO] project:list-packages --> 200 (461 ms)
-[2026-10-27T21:47:25.586Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-10-27T21:47:25.601Z][INFO] project:list-packages --> 200 (468 ms)
-[2026-10-27T21:47:25.605Z][INFO] project:list-packages <-- Request received
+[2026-11-18T17:53:47.738Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T17:53:47.742Z][INFO] project:list-packages --> 200 (199 ms)
+[2026-11-18T17:53:47.879Z][INFO] config:project:get-registries <-- Request received
 params: {}
-[2026-10-27T21:47:25.874Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-10-27T21:47:25.900Z][INFO] project:list-packages --> 200 (369 ms)
-[2026-10-27T21:47:25.928Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-10-27T21:47:25.930Z][INFO] project:list-packages --> 200 (325 ms)
-[2026-10-27T21:47:26.137Z][INFO] project:list-packages <-- Request received
+[2026-11-18T17:53:47.883Z][INFO] config:project:get-registries --> 200 (4 ms)
+[2026-11-18T17:53:54.059Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-10-27T21:47:26.479Z][INFO] config:project:get-registries <-- Request received
-params: {}
-[2026-10-27T21:47:26.485Z][INFO] config:project:get-registries --> 200 (6 ms)
-[2026-10-27T21:47:27.504Z][INFO] packages:get-packageinfo <-- Request received
+[2026-11-18T17:53:54.175Z][INFO] packages:get-packageinfo <-- Request received
 params: {
   "packageId": "com.unity.collab-proxy"
 }
-[2026-10-27T21:47:27.537Z][INFO] packages:get-packageinfo --> 200 (33 ms)
-[2026-10-27T21:47:28.911Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-10-27T21:47:28.914Z][INFO] project:list-packages --> 200 (2777 ms)
-[2026-10-27T21:47:32.609Z][INFO] project:list-packages <-- Request received
+[2026-11-18T17:53:54.205Z][INFO] packages:get-packageinfo --> 200 (30 ms)
+[2026-11-18T17:53:54.285Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T17:53:54.296Z][INFO] project:list-packages --> 200 (237 ms)
+[2026-11-18T17:53:57.005Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-10-27T21:47:32.836Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-10-27T21:47:32.843Z][INFO] project:list-packages --> 200 (234 ms)
-[2026-10-27T21:47:33.067Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-10-27T21:47:33.081Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-10-27T21:47:33.403Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-10-27T21:47:33.408Z][INFO] project:list-packages --> 200 (341 ms)
-[2026-10-27T21:47:33.445Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-10-27T21:47:33.455Z][INFO] project:list-packages --> 200 (374 ms)
-[2026-10-27T21:47:33.779Z][INFO] packages:get-packageinfo <-- Request received
+[2026-11-18T17:53:57.190Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T17:53:57.202Z][INFO] project:list-packages --> 200 (197 ms)
+[2026-11-18T17:54:09.790Z][INFO] packages:get-packageinfo <-- Request received
 params: {
   "packageId": "com.unity.collab-proxy"
 }
-[2026-10-27T21:47:33.807Z][INFO] packages:get-packageinfo --> 200 (28 ms)
-[2026-10-27T21:47:35.072Z][INFO] packages:get-packageinfo <-- Request received
-params: {
-  "packageId": "com.unity.services.multiplayer"
-}
-[2026-10-27T21:47:35.082Z][INFO] packages:get-packageinfo <-- Request received
-params: {
-  "packageId": "com.unity.netcode.gameobjects"
-}
-[2026-10-27T21:47:35.098Z][INFO] packages:get-packageinfo <-- Request received
-params: {
-  "packageId": "com.unity.multiplayer.playmode"
-}
-[2026-10-27T21:47:35.111Z][INFO] packages:get-packageinfo <-- Request received
-params: {
-  "packageId": "com.unity.transport"
-}
-[2026-10-27T21:47:35.125Z][INFO] packages:get-packageinfo <-- Request received
-params: {
-  "packageId": "com.unity.multiplayer.tools"
-}
-[2026-10-27T21:47:35.140Z][INFO] packages:get-packageinfo --> 200 (42 ms)
-[2026-10-27T21:47:35.140Z][INFO] packages:get-packageinfo --> 200 (29 ms)
-[2026-10-27T21:47:35.266Z][INFO] packages:get-packageinfo --> 200 (195 ms)
-[2026-10-27T21:47:35.287Z][INFO] packages:get-packageinfo --> 200 (205 ms)
-[2026-10-27T21:47:35.299Z][INFO] packages:get-packageinfo --> 200 (174 ms)
-[2026-10-27T21:47:50.494Z][INFO] packages:get-packageinfo <-- Request received
-params: {
-  "packageId": "com.unity.services.multiplayer"
-}
-[2026-10-27T21:47:50.509Z][INFO] packages:get-packageinfo <-- Request received
-params: {
-  "packageId": "com.unity.netcode.gameobjects"
-}
-[2026-10-27T21:47:50.522Z][INFO] packages:get-packageinfo --> 200 (28 ms)
-[2026-10-27T21:47:50.523Z][INFO] packages:get-packageinfo <-- Request received
-params: {
-  "packageId": "com.unity.multiplayer.playmode"
-}
-[2026-10-27T21:47:50.538Z][INFO] packages:get-packageinfo <-- Request received
-params: {
-  "packageId": "com.unity.transport"
-}
-[2026-10-27T21:47:50.548Z][INFO] packages:get-packageinfo --> 200 (25 ms)
-[2026-10-27T21:47:50.554Z][INFO] packages:get-packageinfo --> 200 (45 ms)
-[2026-10-27T21:47:50.554Z][INFO] packages:get-packageinfo <-- Request received
-params: {
-  "packageId": "com.unity.multiplayer.tools"
-}
-[2026-10-27T21:47:50.563Z][INFO] packages:get-packageinfo --> 200 (25 ms)
-[2026-10-27T21:47:50.571Z][INFO] packages:get-packageinfo --> 200 (17 ms)
-[2026-10-27T21:50:04.320Z][INFO] project:list-packages <-- Request received
+[2026-11-18T17:54:10.150Z][INFO] packages:get-packageinfo --> 200 (360 ms)
+[2026-11-18T17:54:39.586Z][INFO] packages:get-all-packageinfo <-- Request received
 params: {}
-[2026-10-27T21:50:04.370Z][INFO] packages:get-all-packageinfo <-- Request received
+[2026-11-18T17:54:39.597Z][INFO] packages:get-all-packageinfo <-- Request received
 params: {}
-[2026-10-27T21:50:04.382Z][INFO] packages:get-all-packageinfo <-- Request received
+[2026-11-18T17:54:39.607Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-10-27T21:50:04.395Z][INFO] project:list-packages <-- Request received
+[2026-11-18T17:54:39.621Z][INFO] packages:get-all-packageinfo <-- Request received
 params: {}
-[2026-10-27T21:50:04.406Z][INFO] packages:get-all-packageinfo <-- Request received
+[2026-11-18T17:54:39.642Z][INFO] packages:get-all-packageinfo <-- Request received
 params: {}
-[2026-10-27T21:50:04.416Z][INFO] packages:get-all-packageinfo <-- Request received
+[2026-11-18T17:54:39.655Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-10-27T21:50:04.446Z][INFO] project:list-packages <-- Request received
+[2026-11-18T17:54:39.676Z][INFO] packages:get-all-packageinfo <-- Request received
 params: {}
-[2026-10-27T21:50:04.991Z][INFO] packages:get-all-packageinfo --> 200 (609 ms)
-[2026-10-27T21:50:05.342Z][INFO] packages:get-all-packageinfo --> 200 (926 ms)
-[2026-10-27T21:50:05.886Z][INFO] packages:get-packageinfo <-- Request received
+[2026-11-18T17:54:39.695Z][INFO] packages:get-all-packageinfo <-- Request received
+params: {}
+[2026-11-18T17:54:39.695Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T17:54:39.707Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T17:54:40.528Z][INFO] packages:get-all-packageinfo --> 200 (931 ms)
+[2026-11-18T17:54:41.099Z][INFO] packages:get-all-packageinfo --> 200 (1457 ms)
+[2026-11-18T17:54:41.237Z][INFO] packages:get-all-packageinfo --> 200 (1542 ms)
+[2026-11-18T17:54:41.723Z][INFO] packages:get-packageinfo <-- Request received
 params: {
   "packageId": "com.unity.addressables@2.11.2"
 }
-[2026-10-27T21:50:05.896Z][INFO] packages:get-packageinfo <-- Request received
+[2026-11-18T17:54:41.737Z][INFO] packages:get-packageinfo <-- Request received
 params: {
   "packageId": "com.unity.ads.ios-support@1.0.1"
 }
-[2026-10-27T21:50:05.906Z][INFO] packages:get-packageinfo <-- Request received
-params: {
-  "packageId": "com.unity.project-auditor-rules@1.0.3"
-}
-[2026-10-27T21:50:05.922Z][INFO] packages:get-packageinfo <-- Request received
-params: {
-  "packageId": "com.unity.scriptablebuildpipeline@3.0.3"
-}
-[2026-10-27T21:50:05.936Z][INFO] packages:get-packageinfo <-- Request received
-params: {
-  "packageId": "com.unity.services.moderation@1.0.2"
-}
-[2026-10-27T21:50:05.985Z][INFO] packages:get-packageinfo --> 200 (89 ms)
-[2026-10-27T21:50:05.987Z][INFO] packages:get-packageinfo --> 200 (51 ms)
-[2026-10-27T21:50:06.113Z][INFO] packages:get-packageinfo --> 200 (227 ms)
-[2026-10-27T21:50:06.219Z][INFO] packages:get-packageinfo --> 200 (313 ms)
-[2026-10-27T21:50:06.361Z][INFO] packages:get-packageinfo --> 200 (439 ms)
-[2026-10-27T21:50:06.844Z][INFO] packages:get-all-packageinfo --> 200 (2474 ms)
-[2026-10-27T21:50:06.848Z][INFO] packages:get-all-packageinfo --> 200 (2442 ms)
-[2026-10-27T21:50:07.060Z][INFO] packages:get-packageinfo <-- Request received
+[2026-11-18T17:54:41.752Z][INFO] packages:get-packageinfo <-- Request received
 params: {
   "packageId": "com.unity.memoryprofiler@1.1.12"
 }
-[2026-10-27T21:50:07.070Z][INFO] packages:get-packageinfo <-- Request received
+[2026-11-18T17:54:41.766Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.project-auditor-rules@1.0.3"
+}
+[2026-11-18T17:54:41.780Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.scriptablebuildpipeline@3.0.3"
+}
+[2026-11-18T17:54:41.790Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.services.moderation@1.0.2"
+}
+[2026-11-18T17:54:41.806Z][INFO] packages:get-packageinfo <-- Request received
 params: {
   "packageId": "com.unity.xr.androidxr-openxr@1.4.2"
 }
-[2026-10-27T21:50:07.080Z][INFO] packages:get-packageinfo <-- Request received
+[2026-11-18T17:54:41.820Z][INFO] packages:get-packageinfo <-- Request received
 params: {
   "packageId": "com.unity.xr.arcore@6.6.2"
 }
-[2026-10-27T21:50:07.091Z][INFO] packages:get-packageinfo <-- Request received
+[2026-11-18T17:54:41.832Z][INFO] packages:get-packageinfo <-- Request received
 params: {
   "packageId": "com.unity.xr.arfoundation@6.6.2"
 }
-[2026-10-27T21:50:07.102Z][INFO] packages:get-packageinfo <-- Request received
+[2026-11-18T17:54:41.842Z][INFO] packages:get-packageinfo <-- Request received
 params: {
   "packageId": "com.unity.xr.arkit@6.6.2"
 }
-[2026-10-27T21:50:07.116Z][INFO] packages:get-packageinfo <-- Request received
+[2026-11-18T17:54:41.852Z][INFO] packages:get-packageinfo <-- Request received
 params: {
   "packageId": "com.unity.xr.hands@1.9.0"
 }
-[2026-10-27T21:50:07.127Z][INFO] packages:get-packageinfo <-- Request received
+[2026-11-18T17:54:41.866Z][INFO] packages:get-packageinfo <-- Request received
 params: {
   "packageId": "com.unity.xr.interaction.toolkit@3.6.1"
 }
-[2026-10-27T21:50:07.142Z][INFO] packages:get-packageinfo <-- Request received
+[2026-11-18T17:54:41.882Z][INFO] packages:get-packageinfo <-- Request received
 params: {
   "packageId": "com.unity.xr.openxr@1.18.0"
 }
-[2026-10-27T21:50:07.154Z][INFO] packages:get-packageinfo --> 200 (94 ms)
-[2026-10-27T21:50:07.155Z][INFO] packages:get-packageinfo --> 200 (85 ms)
-[2026-10-27T21:50:07.181Z][INFO] packages:get-packageinfo --> 200 (101 ms)
-[2026-10-27T21:50:07.189Z][INFO] packages:get-packageinfo --> 200 (87 ms)
-[2026-10-27T21:50:07.191Z][INFO] packages:get-packageinfo --> 200 (100 ms)
-[2026-10-27T21:50:07.197Z][INFO] packages:get-packageinfo --> 200 (81 ms)
-[2026-10-27T21:50:07.199Z][INFO] packages:get-packageinfo --> 200 (72 ms)
-[2026-10-27T21:50:07.201Z][INFO] packages:get-packageinfo --> 200 (58 ms)
-[2026-10-27T21:50:07.691Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-10-27T21:50:07.692Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-10-27T21:50:07.694Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-10-27T21:50:07.701Z][INFO] project:list-packages --> 200 (3306 ms)
-[2026-10-27T21:50:07.703Z][INFO] project:list-packages --> 200 (3383 ms)
-[2026-10-27T21:50:07.704Z][INFO] project:list-packages --> 200 (3258 ms)
+[2026-11-18T17:54:42.264Z][INFO] packages:get-packageinfo --> 200 (474 ms)
+[2026-11-18T17:54:42.270Z][INFO] packages:get-packageinfo --> 200 (504 ms)
+[2026-11-18T17:54:42.273Z][INFO] packages:get-packageinfo --> 200 (521 ms)
+[2026-11-18T17:54:42.273Z][INFO] packages:get-packageinfo --> 200 (536 ms)
+[2026-11-18T17:54:42.274Z][INFO] packages:get-packageinfo --> 200 (469 ms)
+[2026-11-18T17:54:42.274Z][INFO] packages:get-packageinfo --> 200 (422 ms)
+[2026-11-18T17:54:42.276Z][INFO] packages:get-packageinfo --> 200 (495 ms)
+[2026-11-18T17:54:42.278Z][INFO] packages:get-packageinfo --> 200 (555 ms)
+[2026-11-18T17:54:42.280Z][INFO] packages:get-packageinfo --> 200 (438 ms)
+[2026-11-18T17:54:42.282Z][INFO] packages:get-packageinfo --> 200 (416 ms)
+[2026-11-18T17:54:42.283Z][INFO] packages:get-packageinfo --> 200 (401 ms)
+[2026-11-18T17:54:42.299Z][INFO] packages:get-packageinfo --> 200 (479 ms)
+[2026-11-18T17:54:42.316Z][INFO] packages:get-packageinfo --> 200 (484 ms)
+[2026-11-18T17:54:42.328Z][INFO] packages:get-all-packageinfo --> 200 (2707 ms)
+[2026-11-18T17:54:42.332Z][INFO] packages:get-all-packageinfo --> 200 (2746 ms)
+[2026-11-18T17:54:42.337Z][INFO] packages:get-all-packageinfo --> 200 (2662 ms)
+[2026-11-18T17:54:42.627Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.formats.alembic@2.4.7"
+}
+[2026-11-18T17:54:42.641Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.mobile.android-logcat@1.4.7"
+}
+[2026-11-18T17:54:42.653Z][INFO] packages:get-packageinfo --> 200 (26 ms)
+[2026-11-18T17:54:42.656Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.polyspatial.extensions@3.3.1"
+}
+[2026-11-18T17:54:42.666Z][INFO] packages:get-packageinfo --> 200 (25 ms)
+[2026-11-18T17:54:42.671Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.polyspatial.visionos@3.3.1"
+}
+[2026-11-18T17:54:42.684Z][INFO] packages:get-packageinfo --> 200 (28 ms)
+[2026-11-18T17:54:42.685Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.services.friends@1.3.0"
+}
+[2026-11-18T17:54:42.699Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.services.multiplayer@2.4.1"
+}
+[2026-11-18T17:54:42.705Z][INFO] packages:get-packageinfo --> 200 (34 ms)
+[2026-11-18T17:54:42.709Z][INFO] packages:get-packageinfo --> 200 (24 ms)
+[2026-11-18T17:54:42.713Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.xr.visionos@3.3.1"
+}
+[2026-11-18T17:54:42.725Z][INFO] packages:get-packageinfo --> 200 (26 ms)
+[2026-11-18T17:54:42.734Z][INFO] packages:get-packageinfo --> 200 (21 ms)
+[2026-11-18T17:54:43.341Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T17:54:43.344Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T17:54:43.348Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T17:54:43.348Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T17:54:43.357Z][INFO] project:list-packages --> 200 (3662 ms)
+[2026-11-18T17:54:43.358Z][INFO] project:list-packages --> 200 (3751 ms)
+[2026-11-18T17:54:43.359Z][INFO] project:list-packages --> 200 (3704 ms)
+[2026-11-18T17:54:43.360Z][INFO] project:list-packages --> 200 (3653 ms)
+[2026-11-18T17:54:59.077Z][INFO] project:add-remove-dependencies <-- Request received
+params: {}
+[2026-11-18T17:55:15.974Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T17:55:16.479Z][INFO] project:add-remove-dependencies --> 200 (17402 ms)
+[2026-11-18T17:55:16.551Z][INFO] project:add-remove-dependencies <-- Request received
+params: {}
+[2026-11-18T17:55:16.997Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T17:55:17.018Z][INFO] project:add-remove-dependencies --> 200 (467 ms)
+[2026-11-18T17:55:17.629Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T17:55:17.639Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T17:55:17.706Z][INFO] project:resolve-packages <-- Request received
+params: {}
+[2026-11-18T17:55:17.994Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T17:55:18.006Z][INFO] project:list-packages --> 200 (377 ms)
+[2026-11-18T17:55:18.009Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T17:55:18.015Z][INFO] project:list-packages --> 200 (376 ms)
+[2026-11-18T17:55:18.099Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T17:55:18.114Z][WARN] Requested version [2.8.4] for package [com.unity.splines] overridden by minimum version [2.9.1].
+[2026-11-18T17:55:18.114Z][WARN] Requested version [1.0.4] for package [com.unity.services.analytics] overridden by minimum version [6.3.0].
+[2026-11-18T17:55:18.114Z][WARN] Requested version [1.1.2] for package [com.unity.services.deployment.api] overridden by minimum version [1.1.3].
+[2026-11-18T17:55:18.114Z][WARN] Requested version [1.0.3] for package [com.unity.settings-manager] overridden by minimum version [2.1.1].
+[2026-11-18T17:55:18.116Z][INFO] project:resolve-packages --> 200 (410 ms)
+[2026-11-18T17:55:18.209Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-18T17:55:18.217Z][INFO] config:project:get-registries --> 200 (8 ms)
+[2026-11-18T17:55:18.224Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T17:55:18.684Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T17:55:18.693Z][INFO] project:list-packages --> 200 (469 ms)
+[2026-11-18T17:55:42.643Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T17:55:42.672Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T17:55:42.947Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T17:55:42.976Z][INFO] project:list-packages --> 200 (333 ms)
+[2026-11-18T17:55:42.995Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T17:55:42.996Z][INFO] project:list-packages --> 200 (324 ms)
+[2026-11-18T17:55:43.043Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T17:55:43.062Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T17:55:43.198Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T17:55:43.394Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T17:55:43.417Z][INFO] project:list-packages --> 200 (374 ms)
+[2026-11-18T17:55:43.435Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T17:55:43.438Z][INFO] project:list-packages --> 200 (376 ms)
+[2026-11-18T17:55:43.483Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-18T17:55:43.487Z][INFO] config:project:get-registries --> 200 (4 ms)
+[2026-11-18T17:55:43.700Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T17:55:43.701Z][INFO] project:list-packages --> 200 (503 ms)
+[2026-11-18T17:55:43.822Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-11-18T17:55:43.846Z][INFO] packages:get-packageinfo --> 200 (24 ms)
+[2026-11-18T17:56:11.116Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T17:56:11.317Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T17:56:11.323Z][INFO] project:list-packages --> 200 (207 ms)
+[2026-11-18T17:56:11.816Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-11-18T17:56:12.140Z][INFO] packages:get-packageinfo --> 200 (324 ms)
+[2026-11-18T18:00:41.126Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:00:41.346Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:00:41.351Z][INFO] project:list-packages --> 200 (225 ms)
+[2026-11-18T18:00:41.500Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:00:41.510Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:00:41.676Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:00:41.852Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:00:41.852Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:00:41.855Z][INFO] project:list-packages --> 200 (355 ms)
+[2026-11-18T18:00:41.856Z][INFO] project:list-packages --> 200 (346 ms)
+[2026-11-18T18:00:41.991Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-18T18:00:41.995Z][INFO] config:project:get-registries --> 200 (4 ms)
+[2026-11-18T18:00:42.117Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-11-18T18:00:42.143Z][INFO] packages:get-packageinfo --> 200 (26 ms)
+[2026-11-18T18:00:44.122Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:00:44.124Z][INFO] project:list-packages --> 200 (2448 ms)
+[2026-11-18T18:00:48.789Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-11-18T18:00:48.811Z][INFO] packages:get-packageinfo --> 200 (22 ms)
+[2026-11-18T18:04:11.153Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:04:11.348Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:04:11.353Z][INFO] project:list-packages --> 200 (200 ms)
+[2026-11-18T18:04:11.701Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:04:11.732Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:04:11.912Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:04:12.029Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:04:12.031Z][INFO] project:list-packages --> 200 (330 ms)
+[2026-11-18T18:04:12.072Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:04:12.075Z][INFO] project:list-packages --> 200 (343 ms)
+[2026-11-18T18:04:12.227Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-18T18:04:12.232Z][INFO] config:project:get-registries --> 200 (5 ms)
+[2026-11-18T18:04:12.382Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-11-18T18:04:12.410Z][INFO] packages:get-packageinfo --> 200 (28 ms)
+[2026-11-18T18:04:14.630Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:04:14.633Z][INFO] project:list-packages --> 200 (2722 ms)
+[2026-11-18T18:08:26.631Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:08:26.822Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:08:26.825Z][INFO] project:list-packages --> 200 (194 ms)
+[2026-11-18T18:08:27.156Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:08:27.199Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:08:27.417Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:08:27.451Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:08:27.456Z][INFO] project:list-packages --> 200 (300 ms)
+[2026-11-18T18:08:27.500Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:08:27.506Z][INFO] project:list-packages --> 200 (307 ms)
+[2026-11-18T18:08:27.701Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-18T18:08:27.706Z][INFO] config:project:get-registries --> 200 (5 ms)
+[2026-11-18T18:08:27.854Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-11-18T18:08:27.962Z][INFO] packages:get-packageinfo --> 200 (108 ms)
+[2026-11-18T18:08:30.338Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:08:30.340Z][INFO] project:list-packages --> 200 (2924 ms)
+[2026-11-18T18:09:02.494Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:09:02.667Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:09:02.671Z][INFO] project:list-packages --> 200 (177 ms)
+[2026-11-18T18:09:03.045Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:09:03.065Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:09:03.264Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:09:03.349Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:09:03.352Z][INFO] project:list-packages --> 200 (307 ms)
+[2026-11-18T18:09:03.366Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:09:03.371Z][INFO] project:list-packages --> 200 (306 ms)
+[2026-11-18T18:09:03.553Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-18T18:09:03.557Z][INFO] config:project:get-registries --> 200 (4 ms)
+[2026-11-18T18:09:03.706Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-11-18T18:09:03.728Z][INFO] packages:get-packageinfo --> 200 (22 ms)
+[2026-11-18T18:09:05.826Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:09:05.828Z][INFO] project:list-packages --> 200 (2564 ms)
+[2026-11-18T18:10:19.666Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:10:19.853Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:10:19.856Z][INFO] project:list-packages --> 200 (190 ms)
+[2026-11-18T18:10:20.257Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:10:20.293Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:10:20.524Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:10:20.571Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:10:20.575Z][INFO] project:list-packages --> 200 (318 ms)
+[2026-11-18T18:10:20.608Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:10:20.612Z][INFO] project:list-packages --> 200 (319 ms)
+[2026-11-18T18:10:20.811Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-18T18:10:20.815Z][INFO] config:project:get-registries --> 200 (4 ms)
+[2026-11-18T18:10:20.961Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-11-18T18:10:20.984Z][INFO] packages:get-packageinfo --> 200 (23 ms)
+[2026-11-18T18:10:23.114Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:10:23.116Z][INFO] project:list-packages --> 200 (2592 ms)
+[2026-11-18T18:11:57.433Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:11:57.612Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:11:57.614Z][INFO] project:list-packages --> 200 (181 ms)
+[2026-11-18T18:11:57.996Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:11:58.026Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:11:58.243Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:11:58.286Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:11:58.306Z][INFO] project:list-packages --> 200 (310 ms)
+[2026-11-18T18:11:58.323Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:11:58.326Z][INFO] project:list-packages --> 200 (300 ms)
+[2026-11-18T18:11:58.535Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-18T18:11:58.539Z][INFO] config:project:get-registries --> 200 (4 ms)
+[2026-11-18T18:11:58.675Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-11-18T18:11:58.708Z][INFO] packages:get-packageinfo --> 200 (33 ms)
+[2026-11-18T18:12:01.208Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:12:01.212Z][INFO] project:list-packages --> 200 (2969 ms)
+[2026-11-18T18:12:27.041Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:12:27.212Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:12:27.215Z][INFO] project:list-packages --> 200 (174 ms)
+[2026-11-18T18:12:27.632Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:12:27.652Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:12:27.877Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:12:27.951Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:12:27.965Z][INFO] project:list-packages --> 200 (333 ms)
+[2026-11-18T18:12:27.989Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:12:27.996Z][INFO] project:list-packages --> 200 (344 ms)
+[2026-11-18T18:12:28.122Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:12:28.124Z][INFO] project:list-packages --> 200 (247 ms)
+[2026-11-18T18:12:28.171Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-18T18:12:28.175Z][INFO] config:project:get-registries --> 200 (4 ms)
+[2026-11-18T18:12:28.322Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-11-18T18:12:28.344Z][INFO] packages:get-packageinfo --> 200 (22 ms)
+[2026-11-18T18:12:42.013Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:12:42.194Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:12:42.197Z][INFO] project:list-packages --> 200 (184 ms)
+[2026-11-18T18:12:42.590Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:12:42.625Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:12:42.843Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:12:42.889Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:12:42.892Z][INFO] project:list-packages --> 200 (302 ms)
+[2026-11-18T18:12:42.931Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:12:42.934Z][INFO] project:list-packages --> 200 (308 ms)
+[2026-11-18T18:12:43.126Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-18T18:12:43.131Z][INFO] config:project:get-registries --> 200 (5 ms)
+[2026-11-18T18:12:43.286Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-11-18T18:12:43.625Z][INFO] packages:get-packageinfo --> 200 (339 ms)
+[2026-11-18T18:12:45.910Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:12:45.917Z][INFO] project:list-packages --> 200 (3074 ms)
+[2026-11-18T18:12:53.118Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:12:53.306Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:12:53.309Z][INFO] project:list-packages --> 200 (191 ms)
+[2026-11-18T18:12:53.687Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:12:53.708Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:12:53.931Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:12:53.978Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:12:53.992Z][INFO] project:list-packages --> 200 (305 ms)
+[2026-11-18T18:12:54.044Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:12:54.050Z][INFO] project:list-packages --> 200 (342 ms)
+[2026-11-18T18:12:54.164Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:12:54.168Z][INFO] project:list-packages --> 200 (237 ms)
+[2026-11-18T18:12:54.225Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-18T18:12:54.228Z][INFO] config:project:get-registries --> 200 (4 ms)
+[2026-11-18T18:12:54.376Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-11-18T18:12:54.398Z][INFO] packages:get-packageinfo --> 200 (22 ms)
+[2026-11-18T18:15:32.609Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:15:32.822Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:15:32.824Z][INFO] project:list-packages --> 200 (215 ms)
+[2026-11-18T18:15:33.160Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:15:33.185Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:15:33.403Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:15:33.495Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:15:33.497Z][INFO] project:list-packages --> 200 (337 ms)
+[2026-11-18T18:15:33.540Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:15:33.542Z][INFO] project:list-packages --> 200 (357 ms)
+[2026-11-18T18:15:33.689Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-18T18:15:33.714Z][INFO] config:project:get-registries --> 200 (26 ms)
+[2026-11-18T18:15:33.841Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-11-18T18:15:33.953Z][INFO] packages:get-packageinfo --> 200 (112 ms)
+[2026-11-18T18:15:35.932Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-11-18T18:15:35.954Z][INFO] packages:get-packageinfo --> 200 (22 ms)
+[2026-11-18T18:15:36.044Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:15:36.049Z][INFO] project:list-packages --> 200 (2645 ms)
+[2026-11-18T18:15:39.091Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:15:39.267Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:15:39.269Z][INFO] project:list-packages --> 200 (178 ms)
+[2026-11-18T18:15:39.611Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:15:39.642Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:15:39.865Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:15:39.911Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:15:39.946Z][INFO] project:list-packages --> 200 (335 ms)
+[2026-11-18T18:15:39.982Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:15:39.987Z][INFO] project:list-packages --> 200 (345 ms)
+[2026-11-18T18:15:40.103Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:15:40.105Z][INFO] project:list-packages --> 200 (240 ms)
+[2026-11-18T18:15:40.185Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-18T18:15:40.189Z][INFO] config:project:get-registries --> 200 (4 ms)
+[2026-11-18T18:15:40.340Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-11-18T18:15:40.362Z][INFO] packages:get-packageinfo --> 200 (22 ms)
+[2026-11-18T18:15:43.403Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-11-18T18:15:43.427Z][INFO] packages:get-packageinfo --> 200 (24 ms)
+[2026-11-18T18:16:17.572Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:16:17.760Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:16:17.767Z][INFO] project:list-packages --> 200 (195 ms)
+[2026-11-18T18:16:18.121Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:16:18.156Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:16:18.377Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:16:18.401Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:16:18.405Z][INFO] project:list-packages --> 200 (284 ms)
+[2026-11-18T18:16:18.448Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:16:18.450Z][INFO] project:list-packages --> 200 (294 ms)
+[2026-11-18T18:16:18.666Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-18T18:16:18.670Z][INFO] config:project:get-registries --> 200 (4 ms)
+[2026-11-18T18:16:18.819Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-11-18T18:16:19.214Z][INFO] packages:get-packageinfo --> 200 (395 ms)
+[2026-11-18T18:16:20.641Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-11-18T18:16:20.666Z][INFO] packages:get-packageinfo --> 200 (25 ms)
+[2026-11-18T18:16:21.454Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:16:21.456Z][INFO] project:list-packages --> 200 (3079 ms)
+[2026-11-18T18:16:31.001Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:16:31.170Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:16:31.176Z][INFO] project:list-packages --> 200 (175 ms)
+[2026-11-18T18:16:31.539Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:16:31.568Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:16:31.784Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:16:31.834Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:16:31.862Z][INFO] project:list-packages --> 200 (323 ms)
+[2026-11-18T18:16:31.891Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:16:31.899Z][INFO] project:list-packages --> 200 (331 ms)
+[2026-11-18T18:16:32.015Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:16:32.017Z][INFO] project:list-packages --> 200 (233 ms)
+[2026-11-18T18:16:32.115Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-18T18:16:32.119Z][INFO] config:project:get-registries --> 200 (4 ms)
+[2026-11-18T18:16:32.275Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-11-18T18:16:32.295Z][INFO] packages:get-packageinfo --> 200 (20 ms)
+[2026-11-18T18:16:35.031Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-11-18T18:16:35.054Z][INFO] packages:get-packageinfo --> 200 (23 ms)
+[2026-11-18T18:16:55.087Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:16:55.256Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:16:55.259Z][INFO] project:list-packages --> 200 (171 ms)
+[2026-11-18T18:16:55.647Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:16:55.675Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:16:55.896Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:16:55.937Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:16:55.959Z][INFO] project:list-packages --> 200 (312 ms)
+[2026-11-18T18:16:55.980Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:16:55.982Z][INFO] project:list-packages --> 200 (307 ms)
+[2026-11-18T18:16:56.198Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-18T18:16:56.202Z][INFO] config:project:get-registries --> 200 (4 ms)
+[2026-11-18T18:16:56.337Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-11-18T18:16:56.401Z][INFO] packages:get-packageinfo --> 200 (64 ms)
+[2026-11-18T18:16:58.893Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:16:58.895Z][INFO] project:list-packages --> 200 (2999 ms)
+[2026-11-18T18:17:03.303Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:17:03.474Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:17:03.476Z][INFO] project:list-packages --> 200 (173 ms)
+[2026-11-18T18:17:03.849Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:17:03.874Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:17:04.065Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:17:04.181Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:17:04.191Z][INFO] project:list-packages --> 200 (342 ms)
+[2026-11-18T18:17:04.210Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:17:04.213Z][INFO] project:list-packages --> 200 (339 ms)
+[2026-11-18T18:17:04.322Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:17:04.324Z][INFO] project:list-packages --> 200 (259 ms)
+[2026-11-18T18:17:04.397Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-18T18:17:04.400Z][INFO] config:project:get-registries --> 200 (3 ms)
+[2026-11-18T18:17:04.547Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-11-18T18:17:04.567Z][INFO] packages:get-packageinfo --> 200 (20 ms)
+[2026-11-18T18:17:07.335Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-11-18T18:17:07.357Z][INFO] packages:get-packageinfo --> 200 (22 ms)
+[2026-11-18T18:35:22.930Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:35:23.127Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:35:23.130Z][INFO] project:list-packages --> 200 (200 ms)
+[2026-11-18T18:35:23.461Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:35:23.483Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:35:23.724Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T18:35:23.778Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:35:23.783Z][INFO] project:list-packages --> 200 (322 ms)
+[2026-11-18T18:35:23.803Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:35:23.806Z][INFO] project:list-packages --> 200 (324 ms)
+[2026-11-18T18:35:24.018Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-18T18:35:24.021Z][INFO] config:project:get-registries --> 200 (3 ms)
+[2026-11-18T18:35:24.175Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-11-18T18:35:24.196Z][INFO] packages:get-packageinfo --> 200 (21 ms)
+[2026-11-18T18:35:26.748Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T18:35:26.755Z][INFO] project:list-packages --> 200 (3032 ms)
+[2026-11-18T19:00:47.695Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T19:00:47.879Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T19:00:47.882Z][INFO] project:list-packages --> 200 (187 ms)
+[2026-11-18T19:00:48.295Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T19:00:48.321Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T19:00:48.523Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T19:00:48.591Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T19:00:48.614Z][INFO] project:list-packages --> 200 (319 ms)
+[2026-11-18T19:00:48.637Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T19:00:48.638Z][INFO] project:list-packages --> 200 (317 ms)
+[2026-11-18T19:00:48.890Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-18T19:00:48.894Z][INFO] config:project:get-registries --> 200 (5 ms)
+[2026-11-18T19:00:49.033Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-11-18T19:00:49.056Z][INFO] packages:get-packageinfo --> 200 (23 ms)
+[2026-11-18T19:00:51.492Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T19:00:51.495Z][INFO] project:list-packages --> 200 (2972 ms)
+[2026-11-18T19:03:07.143Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T19:03:07.318Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T19:03:07.324Z][INFO] project:list-packages --> 200 (181 ms)
+[2026-11-18T19:03:07.698Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T19:03:07.713Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T19:03:07.898Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T19:03:08.004Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T19:03:08.023Z][INFO] project:list-packages --> 200 (325 ms)
+[2026-11-18T19:03:08.043Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T19:03:08.045Z][INFO] project:list-packages --> 200 (332 ms)
+[2026-11-18T19:03:08.255Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-18T19:03:08.259Z][INFO] config:project:get-registries --> 200 (4 ms)
+[2026-11-18T19:03:08.402Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-11-18T19:03:08.424Z][INFO] packages:get-packageinfo --> 200 (22 ms)
+[2026-11-18T19:03:10.595Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T19:03:10.600Z][INFO] project:list-packages --> 200 (2702 ms)
+[2026-11-18T19:03:11.710Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-11-18T19:03:11.735Z][INFO] packages:get-packageinfo --> 200 (25 ms)
+[2026-11-18T19:04:11.887Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T19:04:12.073Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T19:04:12.076Z][INFO] project:list-packages --> 200 (190 ms)
+[2026-11-18T19:04:12.455Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T19:04:12.510Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T19:04:12.718Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T19:04:12.740Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T19:04:12.745Z][INFO] project:list-packages --> 200 (289 ms)
+[2026-11-18T19:04:12.805Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T19:04:12.807Z][INFO] project:list-packages --> 200 (297 ms)
+[2026-11-18T19:04:13.015Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-18T19:04:13.019Z][INFO] config:project:get-registries --> 200 (4 ms)
+[2026-11-18T19:04:13.173Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-11-18T19:04:13.237Z][INFO] packages:get-packageinfo --> 200 (64 ms)
+[2026-11-18T19:04:15.415Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T19:04:15.418Z][INFO] project:list-packages --> 200 (2700 ms)
+[2026-11-18T19:04:46.537Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T19:04:46.710Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T19:04:46.716Z][INFO] project:list-packages --> 200 (179 ms)
+[2026-11-18T19:04:47.137Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T19:04:47.168Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T19:04:47.352Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T19:04:47.424Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T19:04:47.450Z][INFO] project:list-packages --> 200 (312 ms)
+[2026-11-18T19:04:47.467Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T19:04:47.469Z][INFO] project:list-packages --> 200 (301 ms)
+[2026-11-18T19:04:47.667Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-18T19:04:47.671Z][INFO] config:project:get-registries --> 200 (4 ms)
+[2026-11-18T19:04:47.820Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-11-18T19:04:47.852Z][INFO] packages:get-packageinfo --> 200 (32 ms)
+[2026-11-18T19:04:50.433Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T19:04:50.435Z][INFO] project:list-packages --> 200 (3083 ms)
+[2026-11-18T19:04:58.753Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T19:04:58.939Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T19:04:58.944Z][INFO] project:list-packages --> 200 (192 ms)
+[2026-11-18T19:04:59.358Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T19:04:59.385Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T19:04:59.578Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T19:04:59.682Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T19:04:59.703Z][INFO] project:list-packages --> 200 (345 ms)
+[2026-11-18T19:04:59.722Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T19:04:59.726Z][INFO] project:list-packages --> 200 (341 ms)
+[2026-11-18T19:04:59.835Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T19:04:59.837Z][INFO] project:list-packages --> 200 (259 ms)
+[2026-11-18T19:04:59.913Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-18T19:04:59.917Z][INFO] config:project:get-registries --> 200 (4 ms)
+[2026-11-18T19:05:00.073Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-11-18T19:05:00.094Z][INFO] packages:get-packageinfo --> 200 (21 ms)
+[2026-11-18T19:05:02.225Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-11-18T19:05:02.247Z][INFO] packages:get-packageinfo --> 200 (22 ms)
+[2026-11-18T19:05:10.170Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T19:05:10.351Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T19:05:10.354Z][INFO] project:list-packages --> 200 (184 ms)
+[2026-11-18T19:05:10.739Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T19:05:10.776Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T19:05:10.947Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T19:05:11.066Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T19:05:11.070Z][INFO] project:list-packages --> 200 (331 ms)
+[2026-11-18T19:05:11.126Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T19:05:11.129Z][INFO] project:list-packages --> 200 (353 ms)
+[2026-11-18T19:05:11.227Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T19:05:11.229Z][INFO] project:list-packages --> 200 (282 ms)
+[2026-11-18T19:05:11.297Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-18T19:05:11.301Z][INFO] config:project:get-registries --> 200 (4 ms)
+[2026-11-18T19:05:11.450Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-11-18T19:05:11.470Z][INFO] packages:get-packageinfo --> 200 (20 ms)
+[2026-11-18T19:05:15.097Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-11-18T19:05:15.120Z][INFO] packages:get-packageinfo --> 200 (23 ms)
+[2026-11-18T19:06:12.493Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T19:06:12.908Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T19:06:15.058Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T19:06:15.061Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T19:06:15.068Z][INFO] project:list-packages --> 200 (2575 ms)
+[2026-11-18T19:06:15.069Z][INFO] project:list-packages --> 200 (2161 ms)
+[2026-11-18T19:11:25.894Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T19:11:26.085Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T19:11:26.087Z][INFO] project:list-packages --> 200 (193 ms)
+[2026-11-18T19:11:26.459Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T19:11:26.492Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T19:11:26.659Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-18T19:11:26.736Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T19:11:26.738Z][INFO] project:list-packages --> 200 (279 ms)
+[2026-11-18T19:11:26.774Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T19:11:26.777Z][INFO] project:list-packages --> 200 (285 ms)
+[2026-11-18T19:11:27.009Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-18T19:11:27.012Z][INFO] config:project:get-registries --> 200 (3 ms)
+[2026-11-18T19:11:27.158Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-11-18T19:11:27.179Z][INFO] packages:get-packageinfo --> 200 (21 ms)
+[2026-11-18T19:11:29.177Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
+[2026-11-18T19:11:29.185Z][INFO] project:list-packages --> 200 (2526 ms)
