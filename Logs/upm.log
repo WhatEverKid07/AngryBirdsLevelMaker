@@ -1,868 +1,797 @@
-[2026-11-18T17:53:33.484Z][INFO] Command-line: V:\\Unity\\6000.6.7f1\\Editor\\Data\\Resources\\PackageManager\\Server\\UnityPackageManager.exe server -s 29768 --ipc-path Unity-Upm-29768 -l 2 --log-file C:\\Users\\eugen\\Documents\\GitHub\\AngryBirdsLevelMaker/Logs/upm.log
-[2026-11-18T17:53:33.515Z][INFO] IPC server started (IPC path=Unity-Upm-29768).
-[2026-11-18T17:53:33.515Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-29768.
-[2026-11-18T17:53:35.921Z][INFO] project:list-packages <-- Request received
+[2026-11-30T10:41:23.080Z][INFO] Command-line: 'C:\\Program Files\\Unity\\Hub\\Editor\\6000.6.7f1\\Editor\\Data\\Resources\\PackageManager\\Server\\UnityPackageManager.exe' server -s 30100 --ipc-path Unity-Upm-30100 -l 2 --log-file 'C:\\Users\\98718025\\OneDrive - Ravensbourne\\Documents\\GitHub\\AngryBirdsLevelMaker/Logs/upm.log'
+[2026-11-30T10:41:23.129Z][INFO] IPC server started (IPC path=Unity-Upm-30100).
+[2026-11-30T10:41:23.130Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-30100.
+[2026-11-30T10:41:28.315Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T17:53:35.945Z][INFO] project:list-packages <-- Request received
+[2026-11-30T10:41:30.014Z][INFO] project:list-packages --> 200 (1699 ms)
+[2026-11-30T10:41:30.459Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T17:53:36.367Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T17:53:36.373Z][INFO] project:list-packages --> 200 (453 ms)
-[2026-11-18T17:53:37.160Z][INFO] Downloading package [com.unity.package-manager.metadata-6000.6@0.0.105] from registry 'https://packages.unity.com'
-[2026-11-18T17:53:37.500Z][INFO] Finished downloading package [com.unity.package-manager.metadata-6000.6@0.0.105] from registry 'https://packages.unity.com' (size: 11.5 kB, time: 339ms)
-[2026-11-18T17:53:39.671Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T17:53:39.686Z][INFO] project:list-packages --> 200 (3742 ms)
-[2026-11-18T17:53:40.092Z][INFO] project:list-packages <-- Request received
+[2026-11-30T10:41:30.472Z][INFO] config:project:get-registries <-- Request received
 params: {}
-[2026-11-18T17:53:40.104Z][INFO] config:project:get-registries <-- Request received
+[2026-11-30T10:41:30.487Z][INFO] config:project:get-registries --> 200 (15 ms)
+[2026-11-30T10:41:30.529Z][INFO] project:resolve-packages <-- Request received
 params: {}
-[2026-11-18T17:53:40.108Z][INFO] config:project:get-registries --> 200 (4 ms)
-[2026-11-18T17:53:40.419Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T17:53:40.430Z][INFO] project:list-packages --> 200 (338 ms)
-[2026-11-18T17:53:46.532Z][INFO] project:list-packages <-- Request received
+[2026-11-30T10:41:30.605Z][INFO] project:list-packages --> 200 (146 ms)
+[2026-11-30T10:41:30.738Z][INFO] Downloading package [com.unity.package-manager.metadata-6000.6@0.0.107] from registry 'https://packages.unity.com'
+[2026-11-30T10:41:31.287Z][INFO] Finished downloading package [com.unity.package-manager.metadata-6000.6@0.0.107] from registry 'https://packages.unity.com' (size: 11.5 kB, time: 547ms)
+[2026-11-30T10:41:34.646Z][INFO] Downloading package [com.unity.analytics@3.8.2] from registry 'https://packages.unity.com'
+[2026-11-30T10:41:34.648Z][INFO] Downloading package [com.unity.ide.vscode@1.2.5] from registry 'https://packages.unity.com'
+[2026-11-30T10:41:34.648Z][INFO] Downloading package [com.unity.purchasing@5.4.4] from registry 'https://packages.unity.com'
+[2026-11-30T10:41:34.649Z][INFO] Downloading package [com.unity.services.deployment@1.7.2] from registry 'https://packages.unity.com'
+[2026-11-30T10:41:34.650Z][INFO] Downloading package [com.unity.services.core@1.18.0] from registry 'https://packages.unity.com'
+[2026-11-30T10:41:34.651Z][INFO] Downloading package [com.unity.services.analytics@6.3.0] from registry 'https://packages.unity.com'
+[2026-11-30T10:41:34.651Z][INFO] Downloading package [com.unity.services.deployment.api@1.1.3] from registry 'https://packages.unity.com'
+[2026-11-30T10:41:34.936Z][INFO] Finished downloading package [com.unity.services.deployment.api@1.1.3] from registry 'https://packages.unity.com' (size: 27.1 kB, time: 285ms)
+[2026-11-30T10:41:34.938Z][INFO] Finished downloading package [com.unity.ide.vscode@1.2.5] from registry 'https://packages.unity.com' (size: 17.6 kB, time: 290ms)
+[2026-11-30T10:41:34.973Z][INFO] Finished downloading package [com.unity.services.deployment@1.7.2] from registry 'https://packages.unity.com' (size: 215 kB, time: 324ms)
+[2026-11-30T10:41:34.980Z][INFO] Finished downloading package [com.unity.services.analytics@6.3.0] from registry 'https://packages.unity.com' (size: 100 kB, time: 328ms)
+[2026-11-30T10:41:35.017Z][INFO] Finished downloading package [com.unity.services.core@1.18.0] from registry 'https://packages.unity.com' (size: 267 kB, time: 367ms)
+[2026-11-30T10:41:35.027Z][INFO] Finished downloading package [com.unity.analytics@3.8.2] from registry 'https://packages.unity.com' (size: 120 kB, time: 381ms)
+[2026-11-30T10:41:35.230Z][INFO] Finished downloading package [com.unity.purchasing@5.4.4] from registry 'https://packages.unity.com' (size: 2.05 MB, time: 582ms)
+[2026-11-30T10:42:02.356Z][WARN] Requested version [2.8.4] for package [com.unity.splines] overridden by minimum version [2.9.1].
+[2026-11-30T10:42:02.356Z][WARN] Requested version [1.0.4] for package [com.unity.services.analytics] overridden by minimum version [6.3.0].
+[2026-11-30T10:42:02.356Z][WARN] Requested version [1.1.2] for package [com.unity.services.deployment.api] overridden by minimum version [1.1.3].
+[2026-11-30T10:42:02.356Z][WARN] Requested version [1.0.3] for package [com.unity.settings-manager] overridden by minimum version [2.1.1].
+[2026-11-30T10:42:02.358Z][INFO] project:resolve-packages --> 200 (31828 ms)
+[2026-11-30T10:42:11.794Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T17:53:46.567Z][INFO] project:list-packages <-- Request received
+[2026-11-30T10:42:12.009Z][INFO] project:list-packages --> 200 (215 ms)
+[2026-11-30T10:42:12.113Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T17:53:46.877Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T17:53:46.882Z][INFO] project:list-packages --> 200 (350 ms)
-[2026-11-18T17:53:46.907Z][INFO] project:list-packages <-- Request received
+[2026-11-30T10:42:12.294Z][INFO] project:list-packages --> 200 (181 ms)
+[2026-11-30T10:42:12.366Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T17:53:46.946Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T17:53:46.951Z][INFO] project:list-packages --> 200 (384 ms)
-[2026-11-18T17:53:47.057Z][INFO] project:list-packages <-- Request received
+[2026-11-30T10:42:12.534Z][INFO] project:list-packages --> 200 (168 ms)
+[2026-11-30T10:42:12.978Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T17:53:47.155Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T17:53:47.161Z][INFO] project:list-packages --> 200 (254 ms)
-[2026-11-18T17:53:47.292Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T17:53:47.295Z][INFO] project:list-packages --> 200 (238 ms)
-[2026-11-18T17:53:47.543Z][INFO] project:list-packages <-- Request received
+[2026-11-30T10:42:13.142Z][INFO] project:list-packages --> 200 (164 ms)
+[2026-11-30T10:42:13.297Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T17:53:47.738Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T17:53:47.742Z][INFO] project:list-packages --> 200 (199 ms)
-[2026-11-18T17:53:47.879Z][INFO] config:project:get-registries <-- Request received
+[2026-11-30T10:42:13.456Z][INFO] project:list-packages --> 200 (159 ms)
+[2026-11-30T10:42:13.557Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T17:53:47.883Z][INFO] config:project:get-registries --> 200 (4 ms)
-[2026-11-18T17:53:54.059Z][INFO] project:list-packages <-- Request received
+[2026-11-30T10:42:13.716Z][INFO] project:list-packages --> 200 (159 ms)
+[2026-11-30T10:42:13.799Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T17:53:54.175Z][INFO] packages:get-packageinfo <-- Request received
+[2026-11-30T10:42:13.958Z][INFO] project:list-packages --> 200 (159 ms)
+[2026-11-30T10:42:14.049Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T10:42:14.211Z][INFO] project:list-packages --> 200 (162 ms)
+[2026-11-30T10:42:14.305Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T10:42:14.463Z][INFO] project:list-packages --> 200 (159 ms)
+[2026-11-30T10:42:14.558Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T10:42:14.714Z][INFO] project:list-packages --> 200 (156 ms)
+[2026-11-30T10:42:14.791Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T10:42:14.951Z][INFO] project:list-packages --> 200 (160 ms)
+[2026-11-30T10:42:15.045Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T10:42:15.199Z][INFO] project:list-packages --> 200 (154 ms)
+[2026-11-30T10:42:15.295Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T10:42:15.452Z][INFO] project:list-packages --> 200 (157 ms)
+[2026-11-30T10:42:15.534Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T10:42:15.686Z][INFO] project:list-packages --> 200 (152 ms)
+[2026-11-30T10:42:15.785Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T10:42:15.936Z][INFO] project:list-packages --> 200 (151 ms)
+[2026-11-30T10:42:16.039Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T10:42:16.195Z][INFO] project:list-packages --> 200 (156 ms)
+[2026-11-30T10:42:16.296Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T10:42:16.450Z][INFO] project:list-packages --> 200 (154 ms)
+[2026-11-30T10:42:16.537Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T10:42:16.691Z][INFO] project:list-packages --> 200 (154 ms)
+[2026-11-30T10:42:16.784Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T10:42:16.939Z][INFO] project:list-packages --> 200 (155 ms)
+[2026-11-30T10:42:17.034Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T10:42:17.199Z][INFO] project:list-packages --> 200 (165 ms)
+[2026-11-30T10:42:17.266Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T10:42:17.419Z][INFO] project:list-packages --> 200 (154 ms)
+[2026-11-30T10:42:17.513Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T10:42:17.672Z][INFO] project:list-packages --> 200 (159 ms)
+[2026-11-30T10:42:17.775Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T10:42:17.932Z][INFO] project:list-packages --> 200 (157 ms)
+[2026-11-30T10:42:18.013Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T10:42:18.169Z][INFO] project:list-packages --> 200 (156 ms)
+[2026-11-30T10:42:18.262Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T10:42:18.418Z][INFO] project:list-packages --> 200 (156 ms)
+[2026-11-30T10:43:23.907Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T10:43:23.995Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T10:43:24.365Z][INFO] project:list-packages --> 200 (458 ms)
+[2026-11-30T10:43:24.459Z][INFO] project:list-packages --> 200 (464 ms)
+[2026-11-30T10:43:25.032Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T10:43:25.148Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T10:43:25.337Z][INFO] project:list-packages --> 200 (305 ms)
+[2026-11-30T10:43:25.452Z][INFO] project:list-packages --> 200 (303 ms)
+[2026-11-30T10:43:25.661Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T10:43:26.051Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-30T10:43:26.058Z][INFO] config:project:get-registries --> 200 (8 ms)
+[2026-11-30T10:43:28.353Z][INFO] project:list-packages --> 200 (2692 ms)
+[2026-11-30T10:44:10.767Z][INFO] packages:get-packageinfo <-- Request received
 params: {
   "packageId": "com.unity.collab-proxy"
 }
-[2026-11-18T17:53:54.205Z][INFO] packages:get-packageinfo --> 200 (30 ms)
-[2026-11-18T17:53:54.285Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T17:53:54.296Z][INFO] project:list-packages --> 200 (237 ms)
-[2026-11-18T17:53:57.005Z][INFO] project:list-packages <-- Request received
+[2026-11-30T10:44:11.214Z][INFO] packages:get-packageinfo --> 200 (447 ms)
+[2026-11-30T10:44:24.152Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T17:53:57.190Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T17:53:57.202Z][INFO] project:list-packages --> 200 (197 ms)
-[2026-11-18T17:54:09.790Z][INFO] packages:get-packageinfo <-- Request received
+[2026-11-30T10:44:24.330Z][INFO] project:list-packages --> 200 (178 ms)
+[2026-11-30T10:44:24.586Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T10:44:24.761Z][INFO] project:list-packages --> 200 (175 ms)
+[2026-11-30T10:44:25.174Z][INFO] packages:get-packageinfo <-- Request received
 params: {
   "packageId": "com.unity.collab-proxy"
 }
-[2026-11-18T17:54:10.150Z][INFO] packages:get-packageinfo --> 200 (360 ms)
-[2026-11-18T17:54:39.586Z][INFO] packages:get-all-packageinfo <-- Request received
-params: {}
-[2026-11-18T17:54:39.597Z][INFO] packages:get-all-packageinfo <-- Request received
-params: {}
-[2026-11-18T17:54:39.607Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T17:54:39.621Z][INFO] packages:get-all-packageinfo <-- Request received
-params: {}
-[2026-11-18T17:54:39.642Z][INFO] packages:get-all-packageinfo <-- Request received
-params: {}
-[2026-11-18T17:54:39.655Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T17:54:39.676Z][INFO] packages:get-all-packageinfo <-- Request received
-params: {}
-[2026-11-18T17:54:39.695Z][INFO] packages:get-all-packageinfo <-- Request received
-params: {}
-[2026-11-18T17:54:39.695Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T17:54:39.707Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T17:54:40.528Z][INFO] packages:get-all-packageinfo --> 200 (931 ms)
-[2026-11-18T17:54:41.099Z][INFO] packages:get-all-packageinfo --> 200 (1457 ms)
-[2026-11-18T17:54:41.237Z][INFO] packages:get-all-packageinfo --> 200 (1542 ms)
-[2026-11-18T17:54:41.723Z][INFO] packages:get-packageinfo <-- Request received
+[2026-11-30T10:44:25.192Z][INFO] packages:get-packageinfo --> 200 (18 ms)
+[2026-11-30T10:45:41.901Z][INFO] project:add-dependency <-- Request received
 params: {
-  "packageId": "com.unity.addressables@2.11.2"
+  "packageId": "com.unity.microsoft.gdk"
 }
-[2026-11-18T17:54:41.737Z][INFO] packages:get-packageinfo <-- Request received
+[2026-11-30T10:45:41.915Z][INFO] project:add-dependency <-- Request received
 params: {
-  "packageId": "com.unity.ads.ios-support@1.0.1"
+  "packageId": "com.unity.microsoft.gdk.tools"
 }
-[2026-11-18T17:54:41.752Z][INFO] packages:get-packageinfo <-- Request received
+[2026-11-30T10:45:42.623Z][INFO] packages:get-packageinfo <-- Request received
 params: {
-  "packageId": "com.unity.memoryprofiler@1.1.12"
+  "packageId": "com.unity.services.multiplayer"
 }
-[2026-11-18T17:54:41.766Z][INFO] packages:get-packageinfo <-- Request received
+[2026-11-30T10:45:42.638Z][INFO] packages:get-packageinfo <-- Request received
 params: {
-  "packageId": "com.unity.project-auditor-rules@1.0.3"
+  "packageId": "com.unity.netcode.gameobjects"
 }
-[2026-11-18T17:54:41.780Z][INFO] packages:get-packageinfo <-- Request received
+[2026-11-30T10:45:42.652Z][INFO] packages:get-packageinfo <-- Request received
 params: {
-  "packageId": "com.unity.scriptablebuildpipeline@3.0.3"
+  "packageId": "com.unity.multiplayer.playmode"
 }
-[2026-11-18T17:54:41.790Z][INFO] packages:get-packageinfo <-- Request received
+[2026-11-30T10:45:42.669Z][INFO] packages:get-packageinfo <-- Request received
 params: {
-  "packageId": "com.unity.services.moderation@1.0.2"
+  "packageId": "com.unity.transport"
 }
-[2026-11-18T17:54:41.806Z][INFO] packages:get-packageinfo <-- Request received
+[2026-11-30T10:45:42.685Z][INFO] packages:get-packageinfo <-- Request received
 params: {
-  "packageId": "com.unity.xr.androidxr-openxr@1.4.2"
+  "packageId": "com.unity.multiplayer.tools"
 }
-[2026-11-18T17:54:41.820Z][INFO] packages:get-packageinfo <-- Request received
-params: {
-  "packageId": "com.unity.xr.arcore@6.6.2"
-}
-[2026-11-18T17:54:41.832Z][INFO] packages:get-packageinfo <-- Request received
-params: {
-  "packageId": "com.unity.xr.arfoundation@6.6.2"
-}
-[2026-11-18T17:54:41.842Z][INFO] packages:get-packageinfo <-- Request received
-params: {
-  "packageId": "com.unity.xr.arkit@6.6.2"
-}
-[2026-11-18T17:54:41.852Z][INFO] packages:get-packageinfo <-- Request received
-params: {
-  "packageId": "com.unity.xr.hands@1.9.0"
-}
-[2026-11-18T17:54:41.866Z][INFO] packages:get-packageinfo <-- Request received
-params: {
-  "packageId": "com.unity.xr.interaction.toolkit@3.6.1"
-}
-[2026-11-18T17:54:41.882Z][INFO] packages:get-packageinfo <-- Request received
-params: {
-  "packageId": "com.unity.xr.openxr@1.18.0"
-}
-[2026-11-18T17:54:42.264Z][INFO] packages:get-packageinfo --> 200 (474 ms)
-[2026-11-18T17:54:42.270Z][INFO] packages:get-packageinfo --> 200 (504 ms)
-[2026-11-18T17:54:42.273Z][INFO] packages:get-packageinfo --> 200 (521 ms)
-[2026-11-18T17:54:42.273Z][INFO] packages:get-packageinfo --> 200 (536 ms)
-[2026-11-18T17:54:42.274Z][INFO] packages:get-packageinfo --> 200 (469 ms)
-[2026-11-18T17:54:42.274Z][INFO] packages:get-packageinfo --> 200 (422 ms)
-[2026-11-18T17:54:42.276Z][INFO] packages:get-packageinfo --> 200 (495 ms)
-[2026-11-18T17:54:42.278Z][INFO] packages:get-packageinfo --> 200 (555 ms)
-[2026-11-18T17:54:42.280Z][INFO] packages:get-packageinfo --> 200 (438 ms)
-[2026-11-18T17:54:42.282Z][INFO] packages:get-packageinfo --> 200 (416 ms)
-[2026-11-18T17:54:42.283Z][INFO] packages:get-packageinfo --> 200 (401 ms)
-[2026-11-18T17:54:42.299Z][INFO] packages:get-packageinfo --> 200 (479 ms)
-[2026-11-18T17:54:42.316Z][INFO] packages:get-packageinfo --> 200 (484 ms)
-[2026-11-18T17:54:42.328Z][INFO] packages:get-all-packageinfo --> 200 (2707 ms)
-[2026-11-18T17:54:42.332Z][INFO] packages:get-all-packageinfo --> 200 (2746 ms)
-[2026-11-18T17:54:42.337Z][INFO] packages:get-all-packageinfo --> 200 (2662 ms)
-[2026-11-18T17:54:42.627Z][INFO] packages:get-packageinfo <-- Request received
-params: {
-  "packageId": "com.unity.formats.alembic@2.4.7"
-}
-[2026-11-18T17:54:42.641Z][INFO] packages:get-packageinfo <-- Request received
-params: {
-  "packageId": "com.unity.mobile.android-logcat@1.4.7"
-}
-[2026-11-18T17:54:42.653Z][INFO] packages:get-packageinfo --> 200 (26 ms)
-[2026-11-18T17:54:42.656Z][INFO] packages:get-packageinfo <-- Request received
-params: {
-  "packageId": "com.unity.polyspatial.extensions@3.3.1"
-}
-[2026-11-18T17:54:42.666Z][INFO] packages:get-packageinfo --> 200 (25 ms)
-[2026-11-18T17:54:42.671Z][INFO] packages:get-packageinfo <-- Request received
-params: {
-  "packageId": "com.unity.polyspatial.visionos@3.3.1"
-}
-[2026-11-18T17:54:42.684Z][INFO] packages:get-packageinfo --> 200 (28 ms)
-[2026-11-18T17:54:42.685Z][INFO] packages:get-packageinfo <-- Request received
-params: {
-  "packageId": "com.unity.services.friends@1.3.0"
-}
-[2026-11-18T17:54:42.699Z][INFO] packages:get-packageinfo <-- Request received
-params: {
-  "packageId": "com.unity.services.multiplayer@2.4.1"
-}
-[2026-11-18T17:54:42.705Z][INFO] packages:get-packageinfo --> 200 (34 ms)
-[2026-11-18T17:54:42.709Z][INFO] packages:get-packageinfo --> 200 (24 ms)
-[2026-11-18T17:54:42.713Z][INFO] packages:get-packageinfo <-- Request received
-params: {
-  "packageId": "com.unity.xr.visionos@3.3.1"
-}
-[2026-11-18T17:54:42.725Z][INFO] packages:get-packageinfo --> 200 (26 ms)
-[2026-11-18T17:54:42.734Z][INFO] packages:get-packageinfo --> 200 (21 ms)
-[2026-11-18T17:54:43.341Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T17:54:43.344Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T17:54:43.348Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T17:54:43.348Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T17:54:43.357Z][INFO] project:list-packages --> 200 (3662 ms)
-[2026-11-18T17:54:43.358Z][INFO] project:list-packages --> 200 (3751 ms)
-[2026-11-18T17:54:43.359Z][INFO] project:list-packages --> 200 (3704 ms)
-[2026-11-18T17:54:43.360Z][INFO] project:list-packages --> 200 (3653 ms)
-[2026-11-18T17:54:59.077Z][INFO] project:add-remove-dependencies <-- Request received
+[2026-11-30T10:45:42.714Z][INFO] packages:get-packageinfo --> 200 (61 ms)
+[2026-11-30T10:45:42.721Z][INFO] packages:get-packageinfo --> 200 (52 ms)
+[2026-11-30T10:45:42.842Z][INFO] packages:get-packageinfo --> 200 (219 ms)
+[2026-11-30T10:45:42.935Z][INFO] packages:get-packageinfo --> 200 (250 ms)
+[2026-11-30T10:45:43.472Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T17:55:15.974Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T17:55:16.479Z][INFO] project:add-remove-dependencies --> 200 (17402 ms)
-[2026-11-18T17:55:16.551Z][INFO] project:add-remove-dependencies <-- Request received
+[2026-11-30T10:45:43.581Z][INFO] packages:get-packageinfo --> 200 (943 ms)
+[2026-11-30T10:45:45.665Z][INFO] project:list-packages --> 200 (2193 ms)
+[2026-11-30T10:45:45.902Z][INFO] Downloading package [com.unity.microsoft.gdk@1.7.1] from registry 'https://packages.unity.com'
+[2026-11-30T10:45:46.405Z][INFO] Finished downloading package [com.unity.microsoft.gdk@1.7.1] from registry 'https://packages.unity.com' (size: 6.47 MB, time: 502ms)
+[2026-11-30T10:45:49.304Z][INFO] project:add-dependency --> 200 (7403 ms)
+[2026-11-30T10:45:49.983Z][INFO] project:resolve-packages <-- Request received
 params: {}
-[2026-11-18T17:55:16.997Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T17:55:17.018Z][INFO] project:add-remove-dependencies --> 200 (467 ms)
-[2026-11-18T17:55:17.629Z][INFO] project:list-packages <-- Request received
+[2026-11-30T10:45:50.494Z][INFO] project:add-dependency --> 200 (8579 ms)
+[2026-11-30T10:45:50.712Z][WARN] Requested version [2.8.4] for package [com.unity.splines] overridden by minimum version [2.9.1].
+[2026-11-30T10:45:50.712Z][WARN] Requested version [1.0.4] for package [com.unity.services.analytics] overridden by minimum version [6.3.0].
+[2026-11-30T10:45:50.712Z][WARN] Requested version [1.1.2] for package [com.unity.services.deployment.api] overridden by minimum version [1.1.3].
+[2026-11-30T10:45:50.712Z][WARN] Requested version [1.0.3] for package [com.unity.settings-manager] overridden by minimum version [2.1.1].
+[2026-11-30T10:45:50.713Z][INFO] project:resolve-packages --> 200 (730 ms)
+[2026-11-30T10:45:50.823Z][INFO] config:project:get-registries <-- Request received
 params: {}
-[2026-11-18T17:55:17.639Z][INFO] project:list-packages <-- Request received
+[2026-11-30T10:45:50.826Z][INFO] config:project:get-registries --> 200 (3 ms)
+[2026-11-30T10:45:50.837Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T17:55:17.706Z][INFO] project:resolve-packages <-- Request received
+[2026-11-30T10:45:51.254Z][INFO] project:list-packages --> 200 (417 ms)
+[2026-11-30T10:46:42.976Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T17:55:17.994Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T17:55:18.006Z][INFO] project:list-packages --> 200 (377 ms)
-[2026-11-18T17:55:18.009Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T17:55:18.015Z][INFO] project:list-packages --> 200 (376 ms)
-[2026-11-18T17:55:18.099Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T17:55:18.114Z][WARN] Requested version [2.8.4] for package [com.unity.splines] overridden by minimum version [2.9.1].
-[2026-11-18T17:55:18.114Z][WARN] Requested version [1.0.4] for package [com.unity.services.analytics] overridden by minimum version [6.3.0].
-[2026-11-18T17:55:18.114Z][WARN] Requested version [1.1.2] for package [com.unity.services.deployment.api] overridden by minimum version [1.1.3].
-[2026-11-18T17:55:18.114Z][WARN] Requested version [1.0.3] for package [com.unity.settings-manager] overridden by minimum version [2.1.1].
-[2026-11-18T17:55:18.116Z][INFO] project:resolve-packages --> 200 (410 ms)
-[2026-11-18T17:55:18.209Z][INFO] config:project:get-registries <-- Request received
+[2026-11-30T10:46:43.006Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T17:55:18.217Z][INFO] config:project:get-registries --> 200 (8 ms)
-[2026-11-18T17:55:18.224Z][INFO] project:list-packages <-- Request received
+[2026-11-30T10:46:43.268Z][INFO] project:list-packages --> 200 (292 ms)
+[2026-11-30T10:46:43.297Z][INFO] project:list-packages --> 200 (291 ms)
+[2026-11-30T10:46:43.749Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T17:55:18.684Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T17:55:18.693Z][INFO] project:list-packages --> 200 (469 ms)
-[2026-11-18T17:55:42.643Z][INFO] project:list-packages <-- Request received
+[2026-11-30T10:46:43.767Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T17:55:42.672Z][INFO] project:list-packages <-- Request received
+[2026-11-30T10:46:43.851Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T17:55:42.947Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T17:55:42.976Z][INFO] project:list-packages --> 200 (333 ms)
-[2026-11-18T17:55:42.995Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T17:55:42.996Z][INFO] project:list-packages --> 200 (324 ms)
-[2026-11-18T17:55:43.043Z][INFO] project:list-packages <-- Request received
+[2026-11-30T10:46:44.001Z][INFO] project:list-packages --> 200 (253 ms)
+[2026-11-30T10:46:44.025Z][INFO] project:list-packages --> 200 (258 ms)
+[2026-11-30T10:46:44.183Z][INFO] config:project:get-registries <-- Request received
 params: {}
-[2026-11-18T17:55:43.062Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T17:55:43.198Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T17:55:43.394Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T17:55:43.417Z][INFO] project:list-packages --> 200 (374 ms)
-[2026-11-18T17:55:43.435Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T17:55:43.438Z][INFO] project:list-packages --> 200 (376 ms)
-[2026-11-18T17:55:43.483Z][INFO] config:project:get-registries <-- Request received
-params: {}
-[2026-11-18T17:55:43.487Z][INFO] config:project:get-registries --> 200 (4 ms)
-[2026-11-18T17:55:43.700Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T17:55:43.701Z][INFO] project:list-packages --> 200 (503 ms)
-[2026-11-18T17:55:43.822Z][INFO] packages:get-packageinfo <-- Request received
+[2026-11-30T10:46:44.187Z][INFO] config:project:get-registries --> 200 (4 ms)
+[2026-11-30T10:46:44.571Z][INFO] packages:get-packageinfo <-- Request received
 params: {
   "packageId": "com.unity.collab-proxy"
 }
-[2026-11-18T17:55:43.846Z][INFO] packages:get-packageinfo --> 200 (24 ms)
-[2026-11-18T17:56:11.116Z][INFO] project:list-packages <-- Request received
+[2026-11-30T10:46:44.589Z][INFO] packages:get-packageinfo --> 200 (18 ms)
+[2026-11-30T10:46:46.562Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T17:56:11.317Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T17:56:11.323Z][INFO] project:list-packages --> 200 (207 ms)
-[2026-11-18T17:56:11.816Z][INFO] packages:get-packageinfo <-- Request received
+[2026-11-30T10:46:46.761Z][INFO] project:list-packages --> 200 (199 ms)
+[2026-11-30T10:46:47.094Z][INFO] project:list-packages --> 200 (3243 ms)
+[2026-11-30T10:46:48.827Z][INFO] packages:get-packageinfo <-- Request received
 params: {
   "packageId": "com.unity.collab-proxy"
 }
-[2026-11-18T17:56:12.140Z][INFO] packages:get-packageinfo --> 200 (324 ms)
-[2026-11-18T18:00:41.126Z][INFO] project:list-packages <-- Request received
+[2026-11-30T10:46:48.849Z][INFO] packages:get-packageinfo --> 200 (22 ms)
+[2026-11-30T10:46:48.898Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.services.multiplayer"
+}
+[2026-11-30T10:46:48.913Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.netcode.gameobjects"
+}
+[2026-11-30T10:46:48.927Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.multiplayer.playmode"
+}
+[2026-11-30T10:46:48.943Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.transport"
+}
+[2026-11-30T10:46:48.957Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.multiplayer.tools"
+}
+[2026-11-30T10:46:48.964Z][INFO] packages:get-packageinfo --> 200 (37 ms)
+[2026-11-30T10:46:48.964Z][INFO] packages:get-packageinfo --> 200 (21 ms)
+[2026-11-30T10:46:49.094Z][INFO] packages:get-packageinfo --> 200 (196 ms)
+[2026-11-30T10:46:49.130Z][INFO] packages:get-packageinfo --> 200 (217 ms)
+[2026-11-30T10:46:49.155Z][INFO] packages:get-packageinfo --> 200 (198 ms)
+[2026-11-30T10:47:48.304Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T18:00:41.346Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:00:41.351Z][INFO] project:list-packages --> 200 (225 ms)
-[2026-11-18T18:00:41.500Z][INFO] project:list-packages <-- Request received
+[2026-11-30T10:47:48.449Z][INFO] project:list-packages --> 200 (145 ms)
+[2026-11-30T10:47:48.938Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T18:00:41.510Z][INFO] project:list-packages <-- Request received
+[2026-11-30T10:47:48.983Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T18:00:41.676Z][INFO] project:list-packages <-- Request received
+[2026-11-30T10:47:49.077Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T18:00:41.852Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:00:41.852Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:00:41.855Z][INFO] project:list-packages --> 200 (355 ms)
-[2026-11-18T18:00:41.856Z][INFO] project:list-packages --> 200 (346 ms)
-[2026-11-18T18:00:41.991Z][INFO] config:project:get-registries <-- Request received
+[2026-11-30T10:47:49.169Z][INFO] project:list-packages --> 200 (231 ms)
+[2026-11-30T10:47:49.224Z][INFO] project:list-packages --> 200 (241 ms)
+[2026-11-30T10:47:49.479Z][INFO] config:project:get-registries <-- Request received
 params: {}
-[2026-11-18T18:00:41.995Z][INFO] config:project:get-registries --> 200 (4 ms)
-[2026-11-18T18:00:42.117Z][INFO] packages:get-packageinfo <-- Request received
+[2026-11-30T10:47:49.483Z][INFO] config:project:get-registries --> 200 (4 ms)
+[2026-11-30T10:47:50.235Z][INFO] packages:get-packageinfo <-- Request received
 params: {
   "packageId": "com.unity.collab-proxy"
 }
-[2026-11-18T18:00:42.143Z][INFO] packages:get-packageinfo --> 200 (26 ms)
-[2026-11-18T18:00:44.122Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:00:44.124Z][INFO] project:list-packages --> 200 (2448 ms)
-[2026-11-18T18:00:48.789Z][INFO] packages:get-packageinfo <-- Request received
+[2026-11-30T10:47:50.251Z][INFO] packages:get-packageinfo --> 200 (16 ms)
+[2026-11-30T10:47:51.918Z][INFO] project:list-packages --> 200 (2841 ms)
+[2026-11-30T11:29:26.684Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T11:29:27.279Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T11:29:27.317Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T11:29:27.399Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T11:29:27.837Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-30T11:29:27.839Z][INFO] project:list-packages --> 200 (522 ms)
+[2026-11-30T11:29:27.840Z][INFO] project:list-packages --> 200 (561 ms)
+[2026-11-30T11:29:27.841Z][INFO] project:list-packages --> 200 (1157 ms)
+[2026-11-30T11:29:27.843Z][INFO] config:project:get-registries --> 200 (6 ms)
+[2026-11-30T11:29:28.602Z][INFO] packages:get-packageinfo <-- Request received
 params: {
   "packageId": "com.unity.collab-proxy"
 }
-[2026-11-18T18:00:48.811Z][INFO] packages:get-packageinfo --> 200 (22 ms)
-[2026-11-18T18:04:11.153Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T18:04:11.348Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:04:11.353Z][INFO] project:list-packages --> 200 (200 ms)
-[2026-11-18T18:04:11.701Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T18:04:11.732Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T18:04:11.912Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T18:04:12.029Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:04:12.031Z][INFO] project:list-packages --> 200 (330 ms)
-[2026-11-18T18:04:12.072Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:04:12.075Z][INFO] project:list-packages --> 200 (343 ms)
-[2026-11-18T18:04:12.227Z][INFO] config:project:get-registries <-- Request received
-params: {}
-[2026-11-18T18:04:12.232Z][INFO] config:project:get-registries --> 200 (5 ms)
-[2026-11-18T18:04:12.382Z][INFO] packages:get-packageinfo <-- Request received
+[2026-11-30T11:29:28.621Z][INFO] packages:get-packageinfo --> 200 (19 ms)
+[2026-11-30T11:29:30.670Z][INFO] project:list-packages --> 200 (3271 ms)
+[2026-11-30T11:29:31.304Z][INFO] packages:get-packageinfo <-- Request received
 params: {
   "packageId": "com.unity.collab-proxy"
 }
-[2026-11-18T18:04:12.410Z][INFO] packages:get-packageinfo --> 200 (28 ms)
-[2026-11-18T18:04:14.630Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:04:14.633Z][INFO] project:list-packages --> 200 (2722 ms)
-[2026-11-18T18:08:26.631Z][INFO] project:list-packages <-- Request received
+[2026-11-30T11:29:31.323Z][INFO] packages:get-packageinfo --> 200 (19 ms)
+[2026-11-30T11:31:15.738Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T18:08:26.822Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:08:26.825Z][INFO] project:list-packages --> 200 (194 ms)
-[2026-11-18T18:08:27.156Z][INFO] project:list-packages <-- Request received
+[2026-11-30T11:31:15.908Z][INFO] project:list-packages --> 200 (170 ms)
+[2026-11-30T11:31:16.324Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T18:08:27.199Z][INFO] project:list-packages <-- Request received
+[2026-11-30T11:31:16.368Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T18:08:27.417Z][INFO] project:list-packages <-- Request received
+[2026-11-30T11:31:16.476Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T18:08:27.451Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:08:27.456Z][INFO] project:list-packages --> 200 (300 ms)
-[2026-11-18T18:08:27.500Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:08:27.506Z][INFO] project:list-packages --> 200 (307 ms)
-[2026-11-18T18:08:27.701Z][INFO] config:project:get-registries <-- Request received
+[2026-11-30T11:31:16.562Z][INFO] project:list-packages --> 200 (238 ms)
+[2026-11-30T11:31:16.614Z][INFO] project:list-packages --> 200 (246 ms)
+[2026-11-30T11:31:16.882Z][INFO] config:project:get-registries <-- Request received
 params: {}
-[2026-11-18T18:08:27.706Z][INFO] config:project:get-registries --> 200 (5 ms)
-[2026-11-18T18:08:27.854Z][INFO] packages:get-packageinfo <-- Request received
+[2026-11-30T11:31:16.889Z][INFO] config:project:get-registries --> 200 (7 ms)
+[2026-11-30T11:31:17.631Z][INFO] packages:get-packageinfo <-- Request received
 params: {
   "packageId": "com.unity.collab-proxy"
 }
-[2026-11-18T18:08:27.962Z][INFO] packages:get-packageinfo --> 200 (108 ms)
-[2026-11-18T18:08:30.338Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:08:30.340Z][INFO] project:list-packages --> 200 (2924 ms)
-[2026-11-18T18:09:02.494Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T18:09:02.667Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:09:02.671Z][INFO] project:list-packages --> 200 (177 ms)
-[2026-11-18T18:09:03.045Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T18:09:03.065Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T18:09:03.264Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T18:09:03.349Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:09:03.352Z][INFO] project:list-packages --> 200 (307 ms)
-[2026-11-18T18:09:03.366Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:09:03.371Z][INFO] project:list-packages --> 200 (306 ms)
-[2026-11-18T18:09:03.553Z][INFO] config:project:get-registries <-- Request received
-params: {}
-[2026-11-18T18:09:03.557Z][INFO] config:project:get-registries --> 200 (4 ms)
-[2026-11-18T18:09:03.706Z][INFO] packages:get-packageinfo <-- Request received
+[2026-11-30T11:31:17.646Z][INFO] packages:get-packageinfo --> 200 (15 ms)
+[2026-11-30T11:31:19.275Z][INFO] project:list-packages --> 200 (2799 ms)
+[2026-11-30T11:31:19.998Z][INFO] packages:get-packageinfo <-- Request received
 params: {
   "packageId": "com.unity.collab-proxy"
 }
-[2026-11-18T18:09:03.728Z][INFO] packages:get-packageinfo --> 200 (22 ms)
-[2026-11-18T18:09:05.826Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:09:05.828Z][INFO] project:list-packages --> 200 (2564 ms)
-[2026-11-18T18:10:19.666Z][INFO] project:list-packages <-- Request received
+[2026-11-30T11:31:20.021Z][INFO] packages:get-packageinfo --> 200 (23 ms)
+[2026-11-30T11:32:48.601Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T18:10:19.853Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:10:19.856Z][INFO] project:list-packages --> 200 (190 ms)
-[2026-11-18T18:10:20.257Z][INFO] project:list-packages <-- Request received
+[2026-11-30T11:32:48.742Z][INFO] project:list-packages --> 200 (141 ms)
+[2026-11-30T11:32:49.173Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T18:10:20.293Z][INFO] project:list-packages <-- Request received
+[2026-11-30T11:32:49.203Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T18:10:20.524Z][INFO] project:list-packages <-- Request received
+[2026-11-30T11:32:49.293Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T18:10:20.571Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:10:20.575Z][INFO] project:list-packages --> 200 (318 ms)
-[2026-11-18T18:10:20.608Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:10:20.612Z][INFO] project:list-packages --> 200 (319 ms)
-[2026-11-18T18:10:20.811Z][INFO] config:project:get-registries <-- Request received
+[2026-11-30T11:32:49.433Z][INFO] project:list-packages --> 200 (260 ms)
+[2026-11-30T11:32:49.455Z][INFO] project:list-packages --> 200 (252 ms)
+[2026-11-30T11:32:49.722Z][INFO] config:project:get-registries <-- Request received
 params: {}
-[2026-11-18T18:10:20.815Z][INFO] config:project:get-registries --> 200 (4 ms)
-[2026-11-18T18:10:20.961Z][INFO] packages:get-packageinfo <-- Request received
+[2026-11-30T11:32:49.727Z][INFO] config:project:get-registries --> 200 (5 ms)
+[2026-11-30T11:32:50.443Z][INFO] packages:get-packageinfo <-- Request received
 params: {
   "packageId": "com.unity.collab-proxy"
 }
-[2026-11-18T18:10:20.984Z][INFO] packages:get-packageinfo --> 200 (23 ms)
-[2026-11-18T18:10:23.114Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:10:23.116Z][INFO] project:list-packages --> 200 (2592 ms)
-[2026-11-18T18:11:57.433Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T18:11:57.612Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:11:57.614Z][INFO] project:list-packages --> 200 (181 ms)
-[2026-11-18T18:11:57.996Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T18:11:58.026Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T18:11:58.243Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T18:11:58.286Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:11:58.306Z][INFO] project:list-packages --> 200 (310 ms)
-[2026-11-18T18:11:58.323Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:11:58.326Z][INFO] project:list-packages --> 200 (300 ms)
-[2026-11-18T18:11:58.535Z][INFO] config:project:get-registries <-- Request received
-params: {}
-[2026-11-18T18:11:58.539Z][INFO] config:project:get-registries --> 200 (4 ms)
-[2026-11-18T18:11:58.675Z][INFO] packages:get-packageinfo <-- Request received
+[2026-11-30T11:32:50.468Z][INFO] packages:get-packageinfo --> 200 (25 ms)
+[2026-11-30T11:32:52.142Z][INFO] project:list-packages --> 200 (2850 ms)
+[2026-11-30T11:32:52.730Z][INFO] packages:get-packageinfo <-- Request received
 params: {
   "packageId": "com.unity.collab-proxy"
 }
-[2026-11-18T18:11:58.708Z][INFO] packages:get-packageinfo --> 200 (33 ms)
-[2026-11-18T18:12:01.208Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:12:01.212Z][INFO] project:list-packages --> 200 (2969 ms)
-[2026-11-18T18:12:27.041Z][INFO] project:list-packages <-- Request received
+[2026-11-30T11:32:52.755Z][INFO] packages:get-packageinfo --> 200 (25 ms)
+[2026-11-30T11:35:15.315Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T18:12:27.212Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:12:27.215Z][INFO] project:list-packages --> 200 (174 ms)
-[2026-11-18T18:12:27.632Z][INFO] project:list-packages <-- Request received
+[2026-11-30T11:35:15.487Z][INFO] project:list-packages --> 200 (172 ms)
+[2026-11-30T11:35:15.878Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T18:12:27.652Z][INFO] project:list-packages <-- Request received
+[2026-11-30T11:35:15.923Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T18:12:27.877Z][INFO] project:list-packages <-- Request received
+[2026-11-30T11:35:16.036Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T18:12:27.951Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:12:27.965Z][INFO] project:list-packages --> 200 (333 ms)
-[2026-11-18T18:12:27.989Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:12:27.996Z][INFO] project:list-packages --> 200 (344 ms)
-[2026-11-18T18:12:28.122Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:12:28.124Z][INFO] project:list-packages --> 200 (247 ms)
-[2026-11-18T18:12:28.171Z][INFO] config:project:get-registries <-- Request received
+[2026-11-30T11:35:16.119Z][INFO] project:list-packages --> 200 (241 ms)
+[2026-11-30T11:35:16.170Z][INFO] project:list-packages --> 200 (247 ms)
+[2026-11-30T11:35:16.438Z][INFO] config:project:get-registries <-- Request received
 params: {}
-[2026-11-18T18:12:28.175Z][INFO] config:project:get-registries --> 200 (4 ms)
-[2026-11-18T18:12:28.322Z][INFO] packages:get-packageinfo <-- Request received
+[2026-11-30T11:35:16.443Z][INFO] config:project:get-registries --> 200 (5 ms)
+[2026-11-30T11:35:17.185Z][INFO] packages:get-packageinfo <-- Request received
 params: {
   "packageId": "com.unity.collab-proxy"
 }
-[2026-11-18T18:12:28.344Z][INFO] packages:get-packageinfo --> 200 (22 ms)
-[2026-11-18T18:12:42.013Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T18:12:42.194Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:12:42.197Z][INFO] project:list-packages --> 200 (184 ms)
-[2026-11-18T18:12:42.590Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T18:12:42.625Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T18:12:42.843Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T18:12:42.889Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:12:42.892Z][INFO] project:list-packages --> 200 (302 ms)
-[2026-11-18T18:12:42.931Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:12:42.934Z][INFO] project:list-packages --> 200 (308 ms)
-[2026-11-18T18:12:43.126Z][INFO] config:project:get-registries <-- Request received
-params: {}
-[2026-11-18T18:12:43.131Z][INFO] config:project:get-registries --> 200 (5 ms)
-[2026-11-18T18:12:43.286Z][INFO] packages:get-packageinfo <-- Request received
+[2026-11-30T11:35:17.204Z][INFO] packages:get-packageinfo --> 200 (20 ms)
+[2026-11-30T11:35:18.896Z][INFO] project:list-packages --> 200 (2860 ms)
+[2026-11-30T11:35:19.532Z][INFO] packages:get-packageinfo <-- Request received
 params: {
   "packageId": "com.unity.collab-proxy"
 }
-[2026-11-18T18:12:43.625Z][INFO] packages:get-packageinfo --> 200 (339 ms)
-[2026-11-18T18:12:45.910Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:12:45.917Z][INFO] project:list-packages --> 200 (3074 ms)
-[2026-11-18T18:12:53.118Z][INFO] project:list-packages <-- Request received
+[2026-11-30T11:35:19.551Z][INFO] packages:get-packageinfo --> 200 (19 ms)
+[2026-11-30T11:35:37.244Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T18:12:53.306Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:12:53.309Z][INFO] project:list-packages --> 200 (191 ms)
-[2026-11-18T18:12:53.687Z][INFO] project:list-packages <-- Request received
+[2026-11-30T11:35:37.390Z][INFO] project:list-packages --> 200 (146 ms)
+[2026-11-30T11:35:37.823Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T18:12:53.708Z][INFO] project:list-packages <-- Request received
+[2026-11-30T11:35:37.861Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T18:12:53.931Z][INFO] project:list-packages <-- Request received
+[2026-11-30T11:35:37.961Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T18:12:53.978Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:12:53.992Z][INFO] project:list-packages --> 200 (305 ms)
-[2026-11-18T18:12:54.044Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:12:54.050Z][INFO] project:list-packages --> 200 (342 ms)
-[2026-11-18T18:12:54.164Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:12:54.168Z][INFO] project:list-packages --> 200 (237 ms)
-[2026-11-18T18:12:54.225Z][INFO] config:project:get-registries <-- Request received
+[2026-11-30T11:35:38.099Z][INFO] project:list-packages --> 200 (276 ms)
+[2026-11-30T11:35:38.161Z][INFO] project:list-packages --> 200 (299 ms)
+[2026-11-30T11:35:38.233Z][INFO] project:list-packages --> 200 (272 ms)
+[2026-11-30T11:35:38.371Z][INFO] config:project:get-registries <-- Request received
 params: {}
-[2026-11-18T18:12:54.228Z][INFO] config:project:get-registries --> 200 (4 ms)
-[2026-11-18T18:12:54.376Z][INFO] packages:get-packageinfo <-- Request received
+[2026-11-30T11:35:38.374Z][INFO] config:project:get-registries --> 200 (3 ms)
+[2026-11-30T11:35:39.124Z][INFO] packages:get-packageinfo <-- Request received
 params: {
   "packageId": "com.unity.collab-proxy"
 }
-[2026-11-18T18:12:54.398Z][INFO] packages:get-packageinfo --> 200 (22 ms)
-[2026-11-18T18:15:32.609Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T18:15:32.822Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:15:32.824Z][INFO] project:list-packages --> 200 (215 ms)
-[2026-11-18T18:15:33.160Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T18:15:33.185Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T18:15:33.403Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T18:15:33.495Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:15:33.497Z][INFO] project:list-packages --> 200 (337 ms)
-[2026-11-18T18:15:33.540Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:15:33.542Z][INFO] project:list-packages --> 200 (357 ms)
-[2026-11-18T18:15:33.689Z][INFO] config:project:get-registries <-- Request received
-params: {}
-[2026-11-18T18:15:33.714Z][INFO] config:project:get-registries --> 200 (26 ms)
-[2026-11-18T18:15:33.841Z][INFO] packages:get-packageinfo <-- Request received
+[2026-11-30T11:35:39.143Z][INFO] packages:get-packageinfo --> 200 (19 ms)
+[2026-11-30T11:35:41.423Z][INFO] packages:get-packageinfo <-- Request received
 params: {
   "packageId": "com.unity.collab-proxy"
 }
-[2026-11-18T18:15:33.953Z][INFO] packages:get-packageinfo --> 200 (112 ms)
-[2026-11-18T18:15:35.932Z][INFO] packages:get-packageinfo <-- Request received
+[2026-11-30T11:35:41.441Z][INFO] packages:get-packageinfo --> 200 (18 ms)
+[2026-11-30T11:36:41.678Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T11:36:41.821Z][INFO] project:list-packages --> 200 (143 ms)
+[2026-11-30T11:36:42.279Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T11:36:42.321Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T11:36:42.420Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T11:36:42.515Z][INFO] project:list-packages --> 200 (236 ms)
+[2026-11-30T11:36:42.569Z][INFO] project:list-packages --> 200 (248 ms)
+[2026-11-30T11:36:42.846Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-30T11:36:42.849Z][INFO] config:project:get-registries --> 200 (3 ms)
+[2026-11-30T11:36:43.559Z][INFO] packages:get-packageinfo <-- Request received
 params: {
   "packageId": "com.unity.collab-proxy"
 }
-[2026-11-18T18:15:35.954Z][INFO] packages:get-packageinfo --> 200 (22 ms)
-[2026-11-18T18:15:36.044Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:15:36.049Z][INFO] project:list-packages --> 200 (2645 ms)
-[2026-11-18T18:15:39.091Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T18:15:39.267Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:15:39.269Z][INFO] project:list-packages --> 200 (178 ms)
-[2026-11-18T18:15:39.611Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T18:15:39.642Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T18:15:39.865Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T18:15:39.911Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:15:39.946Z][INFO] project:list-packages --> 200 (335 ms)
-[2026-11-18T18:15:39.982Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:15:39.987Z][INFO] project:list-packages --> 200 (345 ms)
-[2026-11-18T18:15:40.103Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:15:40.105Z][INFO] project:list-packages --> 200 (240 ms)
-[2026-11-18T18:15:40.185Z][INFO] config:project:get-registries <-- Request received
-params: {}
-[2026-11-18T18:15:40.189Z][INFO] config:project:get-registries --> 200 (4 ms)
-[2026-11-18T18:15:40.340Z][INFO] packages:get-packageinfo <-- Request received
+[2026-11-30T11:36:43.574Z][INFO] packages:get-packageinfo --> 200 (16 ms)
+[2026-11-30T11:36:45.303Z][INFO] project:list-packages --> 200 (2882 ms)
+[2026-11-30T11:36:45.895Z][INFO] packages:get-packageinfo <-- Request received
 params: {
   "packageId": "com.unity.collab-proxy"
 }
-[2026-11-18T18:15:40.362Z][INFO] packages:get-packageinfo --> 200 (22 ms)
-[2026-11-18T18:15:43.403Z][INFO] packages:get-packageinfo <-- Request received
+[2026-11-30T11:36:45.919Z][INFO] packages:get-packageinfo --> 200 (24 ms)
+[2026-11-30T11:42:11.615Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T11:42:12.488Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T11:42:12.498Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T11:42:12.662Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T11:42:12.732Z][INFO] project:list-packages --> 200 (1117 ms)
+[2026-11-30T11:42:12.921Z][INFO] project:list-packages --> 200 (433 ms)
+[2026-11-30T11:42:12.921Z][INFO] project:list-packages --> 200 (423 ms)
+[2026-11-30T11:42:14.095Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-30T11:42:14.098Z][INFO] config:project:get-registries --> 200 (3 ms)
+[2026-11-30T11:42:14.842Z][INFO] packages:get-packageinfo <-- Request received
 params: {
   "packageId": "com.unity.collab-proxy"
 }
-[2026-11-18T18:15:43.427Z][INFO] packages:get-packageinfo --> 200 (24 ms)
-[2026-11-18T18:16:17.572Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T18:16:17.760Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:16:17.767Z][INFO] project:list-packages --> 200 (195 ms)
-[2026-11-18T18:16:18.121Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T18:16:18.156Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T18:16:18.377Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T18:16:18.401Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:16:18.405Z][INFO] project:list-packages --> 200 (284 ms)
-[2026-11-18T18:16:18.448Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:16:18.450Z][INFO] project:list-packages --> 200 (294 ms)
-[2026-11-18T18:16:18.666Z][INFO] config:project:get-registries <-- Request received
-params: {}
-[2026-11-18T18:16:18.670Z][INFO] config:project:get-registries --> 200 (4 ms)
-[2026-11-18T18:16:18.819Z][INFO] packages:get-packageinfo <-- Request received
+[2026-11-30T11:42:14.860Z][INFO] packages:get-packageinfo --> 200 (18 ms)
+[2026-11-30T11:42:15.559Z][INFO] project:list-packages --> 200 (2897 ms)
+[2026-11-30T11:42:16.502Z][INFO] packages:get-packageinfo <-- Request received
 params: {
   "packageId": "com.unity.collab-proxy"
 }
-[2026-11-18T18:16:19.214Z][INFO] packages:get-packageinfo --> 200 (395 ms)
-[2026-11-18T18:16:20.641Z][INFO] packages:get-packageinfo <-- Request received
+[2026-11-30T11:42:16.519Z][INFO] packages:get-packageinfo --> 200 (17 ms)
+[2026-11-30T11:42:20.080Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T11:42:20.230Z][INFO] project:list-packages --> 200 (150 ms)
+[2026-11-30T11:42:20.677Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T11:42:20.707Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T11:42:20.816Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T11:42:20.932Z][INFO] project:list-packages --> 200 (255 ms)
+[2026-11-30T11:42:20.986Z][INFO] project:list-packages --> 200 (278 ms)
+[2026-11-30T11:42:21.060Z][INFO] project:list-packages --> 200 (243 ms)
+[2026-11-30T11:42:21.239Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-30T11:42:21.242Z][INFO] config:project:get-registries --> 200 (3 ms)
+[2026-11-30T11:42:21.996Z][INFO] packages:get-packageinfo <-- Request received
 params: {
   "packageId": "com.unity.collab-proxy"
 }
-[2026-11-18T18:16:20.666Z][INFO] packages:get-packageinfo --> 200 (25 ms)
-[2026-11-18T18:16:21.454Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:16:21.456Z][INFO] project:list-packages --> 200 (3079 ms)
-[2026-11-18T18:16:31.001Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T18:16:31.170Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:16:31.176Z][INFO] project:list-packages --> 200 (175 ms)
-[2026-11-18T18:16:31.539Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T18:16:31.568Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T18:16:31.784Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T18:16:31.834Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:16:31.862Z][INFO] project:list-packages --> 200 (323 ms)
-[2026-11-18T18:16:31.891Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:16:31.899Z][INFO] project:list-packages --> 200 (331 ms)
-[2026-11-18T18:16:32.015Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:16:32.017Z][INFO] project:list-packages --> 200 (233 ms)
-[2026-11-18T18:16:32.115Z][INFO] config:project:get-registries <-- Request received
-params: {}
-[2026-11-18T18:16:32.119Z][INFO] config:project:get-registries --> 200 (4 ms)
-[2026-11-18T18:16:32.275Z][INFO] packages:get-packageinfo <-- Request received
+[2026-11-30T11:42:22.013Z][INFO] packages:get-packageinfo --> 200 (17 ms)
+[2026-11-30T11:42:24.696Z][INFO] packages:get-packageinfo <-- Request received
 params: {
   "packageId": "com.unity.collab-proxy"
 }
-[2026-11-18T18:16:32.295Z][INFO] packages:get-packageinfo --> 200 (20 ms)
-[2026-11-18T18:16:35.031Z][INFO] packages:get-packageinfo <-- Request received
+[2026-11-30T11:42:24.713Z][INFO] packages:get-packageinfo --> 200 (17 ms)
+[2026-11-30T11:43:49.398Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T11:43:49.597Z][INFO] project:list-packages --> 200 (199 ms)
+[2026-11-30T11:43:49.972Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T11:43:50.006Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T11:43:50.160Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-30T11:43:50.291Z][INFO] project:list-packages --> 200 (319 ms)
+[2026-11-30T11:43:50.331Z][INFO] project:list-packages --> 200 (325 ms)
+[2026-11-30T11:43:50.498Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-30T11:43:50.503Z][INFO] config:project:get-registries --> 200 (5 ms)
+[2026-11-30T11:43:51.244Z][INFO] packages:get-packageinfo <-- Request received
 params: {
   "packageId": "com.unity.collab-proxy"
 }
-[2026-11-18T18:16:35.054Z][INFO] packages:get-packageinfo --> 200 (23 ms)
-[2026-11-18T18:16:55.087Z][INFO] project:list-packages <-- Request received
+[2026-11-30T11:43:51.261Z][INFO] packages:get-packageinfo --> 200 (17 ms)
+[2026-11-30T11:43:53.024Z][INFO] project:list-packages --> 200 (2864 ms)
+[2026-11-30T11:44:22.465Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T18:16:55.256Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:16:55.259Z][INFO] project:list-packages --> 200 (171 ms)
-[2026-11-18T18:16:55.647Z][INFO] project:list-packages <-- Request received
+[2026-11-30T11:44:22.627Z][INFO] project:list-packages --> 200 (162 ms)
+[2026-11-30T11:44:23.089Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T18:16:55.675Z][INFO] project:list-packages <-- Request received
+[2026-11-30T11:44:23.131Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T18:16:55.896Z][INFO] project:list-packages <-- Request received
+[2026-11-30T11:44:23.267Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T18:16:55.937Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:16:55.959Z][INFO] project:list-packages --> 200 (312 ms)
-[2026-11-18T18:16:55.980Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:16:55.982Z][INFO] project:list-packages --> 200 (307 ms)
-[2026-11-18T18:16:56.198Z][INFO] config:project:get-registries <-- Request received
+[2026-11-30T11:44:23.360Z][INFO] project:list-packages --> 200 (271 ms)
+[2026-11-30T11:44:23.421Z][INFO] project:list-packages --> 200 (290 ms)
+[2026-11-30T11:44:23.647Z][INFO] config:project:get-registries <-- Request received
 params: {}
-[2026-11-18T18:16:56.202Z][INFO] config:project:get-registries --> 200 (4 ms)
-[2026-11-18T18:16:56.337Z][INFO] packages:get-packageinfo <-- Request received
+[2026-11-30T11:44:23.651Z][INFO] config:project:get-registries --> 200 (4 ms)
+[2026-11-30T11:44:24.426Z][INFO] packages:get-packageinfo <-- Request received
 params: {
   "packageId": "com.unity.collab-proxy"
 }
-[2026-11-18T18:16:56.401Z][INFO] packages:get-packageinfo --> 200 (64 ms)
-[2026-11-18T18:16:58.893Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:16:58.895Z][INFO] project:list-packages --> 200 (2999 ms)
-[2026-11-18T18:17:03.303Z][INFO] project:list-packages <-- Request received
+[2026-11-30T11:44:24.442Z][INFO] packages:get-packageinfo --> 200 (16 ms)
+[2026-11-30T11:44:26.104Z][INFO] project:list-packages --> 200 (2837 ms)
+[2026-11-30T11:45:13.970Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T18:17:03.474Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:17:03.476Z][INFO] project:list-packages --> 200 (173 ms)
-[2026-11-18T18:17:03.849Z][INFO] project:list-packages <-- Request received
+[2026-11-30T11:45:14.125Z][INFO] project:list-packages --> 200 (155 ms)
+[2026-11-30T11:45:14.618Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T18:17:03.874Z][INFO] project:list-packages <-- Request received
+[2026-11-30T11:45:14.644Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T18:17:04.065Z][INFO] project:list-packages <-- Request received
+[2026-11-30T11:45:14.783Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T18:17:04.181Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:17:04.191Z][INFO] project:list-packages --> 200 (342 ms)
-[2026-11-18T18:17:04.210Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:17:04.213Z][INFO] project:list-packages --> 200 (339 ms)
-[2026-11-18T18:17:04.322Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:17:04.324Z][INFO] project:list-packages --> 200 (259 ms)
-[2026-11-18T18:17:04.397Z][INFO] config:project:get-registries <-- Request received
+[2026-11-30T11:45:14.952Z][INFO] project:list-packages --> 200 (334 ms)
+[2026-11-30T11:45:14.994Z][INFO] project:list-packages --> 200 (350 ms)
+[2026-11-30T11:45:15.188Z][INFO] config:project:get-registries <-- Request received
 params: {}
-[2026-11-18T18:17:04.400Z][INFO] config:project:get-registries --> 200 (3 ms)
-[2026-11-18T18:17:04.547Z][INFO] packages:get-packageinfo <-- Request received
+[2026-11-30T11:45:15.192Z][INFO] config:project:get-registries --> 200 (4 ms)
+[2026-11-30T11:45:15.976Z][INFO] packages:get-packageinfo <-- Request received
 params: {
   "packageId": "com.unity.collab-proxy"
 }
-[2026-11-18T18:17:04.567Z][INFO] packages:get-packageinfo --> 200 (20 ms)
-[2026-11-18T18:17:07.335Z][INFO] packages:get-packageinfo <-- Request received
+[2026-11-30T11:45:15.994Z][INFO] packages:get-packageinfo --> 200 (18 ms)
+[2026-11-30T11:45:17.653Z][INFO] project:list-packages --> 200 (2870 ms)
+[2026-11-30T11:45:18.408Z][INFO] packages:get-packageinfo <-- Request received
 params: {
   "packageId": "com.unity.collab-proxy"
 }
-[2026-11-18T18:17:07.357Z][INFO] packages:get-packageinfo --> 200 (22 ms)
-[2026-11-18T18:35:22.930Z][INFO] project:list-packages <-- Request received
+[2026-11-30T11:45:18.426Z][INFO] packages:get-packageinfo --> 200 (18 ms)
+[2026-11-30T11:45:26.384Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T18:35:23.127Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:35:23.130Z][INFO] project:list-packages --> 200 (200 ms)
-[2026-11-18T18:35:23.461Z][INFO] project:list-packages <-- Request received
+[2026-11-30T11:45:26.535Z][INFO] project:list-packages --> 200 (151 ms)
+[2026-11-30T11:45:26.996Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T18:35:23.483Z][INFO] project:list-packages <-- Request received
+[2026-11-30T11:45:27.042Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T18:35:23.724Z][INFO] project:list-packages <-- Request received
+[2026-11-30T11:45:27.140Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T18:35:23.778Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:35:23.783Z][INFO] project:list-packages --> 200 (322 ms)
-[2026-11-18T18:35:23.803Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:35:23.806Z][INFO] project:list-packages --> 200 (324 ms)
-[2026-11-18T18:35:24.018Z][INFO] config:project:get-registries <-- Request received
+[2026-11-30T11:45:27.250Z][INFO] project:list-packages --> 200 (253 ms)
+[2026-11-30T11:45:27.328Z][INFO] project:list-packages --> 200 (285 ms)
+[2026-11-30T11:45:27.395Z][INFO] project:list-packages --> 200 (255 ms)
+[2026-11-30T11:45:27.550Z][INFO] config:project:get-registries <-- Request received
 params: {}
-[2026-11-18T18:35:24.021Z][INFO] config:project:get-registries --> 200 (3 ms)
-[2026-11-18T18:35:24.175Z][INFO] packages:get-packageinfo <-- Request received
+[2026-11-30T11:45:27.553Z][INFO] config:project:get-registries --> 200 (3 ms)
+[2026-11-30T11:45:28.328Z][INFO] packages:get-packageinfo <-- Request received
 params: {
   "packageId": "com.unity.collab-proxy"
 }
-[2026-11-18T18:35:24.196Z][INFO] packages:get-packageinfo --> 200 (21 ms)
-[2026-11-18T18:35:26.748Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T18:35:26.755Z][INFO] project:list-packages --> 200 (3032 ms)
-[2026-11-18T19:00:47.695Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T19:00:47.879Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T19:00:47.882Z][INFO] project:list-packages --> 200 (187 ms)
-[2026-11-18T19:00:48.295Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T19:00:48.321Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T19:00:48.523Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T19:00:48.591Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T19:00:48.614Z][INFO] project:list-packages --> 200 (319 ms)
-[2026-11-18T19:00:48.637Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T19:00:48.638Z][INFO] project:list-packages --> 200 (317 ms)
-[2026-11-18T19:00:48.890Z][INFO] config:project:get-registries <-- Request received
-params: {}
-[2026-11-18T19:00:48.894Z][INFO] config:project:get-registries --> 200 (5 ms)
-[2026-11-18T19:00:49.033Z][INFO] packages:get-packageinfo <-- Request received
+[2026-11-30T11:45:28.344Z][INFO] packages:get-packageinfo --> 200 (16 ms)
+[2026-11-30T11:45:30.996Z][INFO] packages:get-packageinfo <-- Request received
 params: {
   "packageId": "com.unity.collab-proxy"
 }
-[2026-11-18T19:00:49.056Z][INFO] packages:get-packageinfo --> 200 (23 ms)
-[2026-11-18T19:00:51.492Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T19:00:51.495Z][INFO] project:list-packages --> 200 (2972 ms)
-[2026-11-18T19:03:07.143Z][INFO] project:list-packages <-- Request received
+[2026-11-30T11:45:31.012Z][INFO] packages:get-packageinfo --> 200 (16 ms)
+[2026-11-30T12:04:10.822Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T19:03:07.318Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T19:03:07.324Z][INFO] project:list-packages --> 200 (181 ms)
-[2026-11-18T19:03:07.698Z][INFO] project:list-packages <-- Request received
+[2026-11-30T12:04:11.233Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T19:03:07.713Z][INFO] project:list-packages <-- Request received
+[2026-11-30T12:04:14.833Z][INFO] project:list-packages --> 200 (4011 ms)
+[2026-11-30T12:04:14.834Z][INFO] project:list-packages --> 200 (3601 ms)
+[2026-11-30T12:04:15.336Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T19:03:07.898Z][INFO] project:list-packages <-- Request received
+[2026-11-30T12:04:15.486Z][INFO] project:list-packages --> 200 (150 ms)
+[2026-11-30T12:04:15.736Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T19:03:08.004Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T19:03:08.023Z][INFO] project:list-packages --> 200 (325 ms)
-[2026-11-18T19:03:08.043Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T19:03:08.045Z][INFO] project:list-packages --> 200 (332 ms)
-[2026-11-18T19:03:08.255Z][INFO] config:project:get-registries <-- Request received
+[2026-11-30T12:04:15.881Z][INFO] project:list-packages --> 200 (145 ms)
+[2026-11-30T14:37:31.027Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T19:03:08.259Z][INFO] config:project:get-registries --> 200 (4 ms)
-[2026-11-18T19:03:08.402Z][INFO] packages:get-packageinfo <-- Request received
-params: {
-  "packageId": "com.unity.collab-proxy"
-}
-[2026-11-18T19:03:08.424Z][INFO] packages:get-packageinfo --> 200 (22 ms)
-[2026-11-18T19:03:10.595Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T19:03:10.600Z][INFO] project:list-packages --> 200 (2702 ms)
-[2026-11-18T19:03:11.710Z][INFO] packages:get-packageinfo <-- Request received
-params: {
-  "packageId": "com.unity.collab-proxy"
-}
-[2026-11-18T19:03:11.735Z][INFO] packages:get-packageinfo --> 200 (25 ms)
-[2026-11-18T19:04:11.887Z][INFO] project:list-packages <-- Request received
+[2026-11-30T14:37:31.482Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.600Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.602Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.602Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.603Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.604Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.607Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.608Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.614Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.615Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.617Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.625Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.628Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.635Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T19:04:12.073Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T19:04:12.076Z][INFO] project:list-packages --> 200 (190 ms)
-[2026-11-18T19:04:12.455Z][INFO] project:list-packages <-- Request received
+[2026-11-30T14:37:31.643Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.651Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.680Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.681Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.682Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.683Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.685Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.686Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.686Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.687Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.687Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.688Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.693Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.695Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.697Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.750Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.752Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.755Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.757Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.786Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.789Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.792Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.801Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.865Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.866Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.867Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.869Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.870Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.871Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.876Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.886Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.887Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.888Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.890Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.891Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.895Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.896Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.929Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.932Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.960Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.963Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.990Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:31.993Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.041Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.051Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.077Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.083Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.096Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.100Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.117Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.123Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.149Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.159Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.188Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.191Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.196Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.199Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.213Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.216Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.221Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.225Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.230Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.234Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.295Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.304Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.312Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.324Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.578Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.579Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.580Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.581Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.583Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.583Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.608Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.666Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.668Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.671Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.672Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.673Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.674Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.676Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.677Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.678Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.679Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.684Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.722Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.726Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.733Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.743Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.745Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.752Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.755Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.820Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.831Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.840Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.852Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.868Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.879Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.887Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:32.961Z][INFO] project:list-packages --> 200 (1326 ms)
+[2026-11-30T14:37:32.963Z][INFO] project:list-packages --> 200 (1936 ms)
+[2026-11-30T14:37:35.532Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T19:04:12.510Z][INFO] project:list-packages <-- Request received
+[2026-11-30T14:37:35.541Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.557Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.557Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.558Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.559Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.560Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.560Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.561Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.563Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.564Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.565Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.569Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.570Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.571Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.591Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.592Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.595Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.595Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.600Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.602Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.604Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.606Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.612Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.616Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.617Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.618Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.619Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.620Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.621Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.627Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.627Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.628Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.630Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.632Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.633Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.633Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.642Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.645Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.649Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.652Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.656Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.659Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.664Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.667Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.671Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.673Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.677Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.678Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.680Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.681Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.684Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.687Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.691Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.694Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.698Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.701Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.706Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.709Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.714Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.718Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.723Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.727Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.733Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.735Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.739Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.741Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.788Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.789Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.790Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.791Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.795Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.796Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.798Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.816Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.817Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.818Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.818Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.819Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.821Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.823Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.823Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.824Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.825Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.826Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.826Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.828Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.831Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.832Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.833Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.835Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.836Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.836Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.837Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.838Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.839Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.841Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.842Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.842Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ENOTFOUND). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-30T14:37:35.848Z][INFO] project:list-packages --> 200 (315 ms)
+[2026-11-30T14:37:46.707Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-18T19:04:12.718Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T19:04:12.740Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T19:04:12.745Z][INFO] project:list-packages --> 200 (289 ms)
-[2026-11-18T19:04:12.805Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T19:04:12.807Z][INFO] project:list-packages --> 200 (297 ms)
-[2026-11-18T19:04:13.015Z][INFO] config:project:get-registries <-- Request received
-params: {}
-[2026-11-18T19:04:13.019Z][INFO] config:project:get-registries --> 200 (4 ms)
-[2026-11-18T19:04:13.173Z][INFO] packages:get-packageinfo <-- Request received
-params: {
-  "packageId": "com.unity.collab-proxy"
-}
-[2026-11-18T19:04:13.237Z][INFO] packages:get-packageinfo --> 200 (64 ms)
-[2026-11-18T19:04:15.415Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T19:04:15.418Z][INFO] project:list-packages --> 200 (2700 ms)
-[2026-11-18T19:04:46.537Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T19:04:46.710Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T19:04:46.716Z][INFO] project:list-packages --> 200 (179 ms)
-[2026-11-18T19:04:47.137Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T19:04:47.168Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T19:04:47.352Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T19:04:47.424Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T19:04:47.450Z][INFO] project:list-packages --> 200 (312 ms)
-[2026-11-18T19:04:47.467Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T19:04:47.469Z][INFO] project:list-packages --> 200 (301 ms)
-[2026-11-18T19:04:47.667Z][INFO] config:project:get-registries <-- Request received
-params: {}
-[2026-11-18T19:04:47.671Z][INFO] config:project:get-registries --> 200 (4 ms)
-[2026-11-18T19:04:47.820Z][INFO] packages:get-packageinfo <-- Request received
-params: {
-  "packageId": "com.unity.collab-proxy"
-}
-[2026-11-18T19:04:47.852Z][INFO] packages:get-packageinfo --> 200 (32 ms)
-[2026-11-18T19:04:50.433Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T19:04:50.435Z][INFO] project:list-packages --> 200 (3083 ms)
-[2026-11-18T19:04:58.753Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T19:04:58.939Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T19:04:58.944Z][INFO] project:list-packages --> 200 (192 ms)
-[2026-11-18T19:04:59.358Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T19:04:59.385Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T19:04:59.578Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T19:04:59.682Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T19:04:59.703Z][INFO] project:list-packages --> 200 (345 ms)
-[2026-11-18T19:04:59.722Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T19:04:59.726Z][INFO] project:list-packages --> 200 (341 ms)
-[2026-11-18T19:04:59.835Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T19:04:59.837Z][INFO] project:list-packages --> 200 (259 ms)
-[2026-11-18T19:04:59.913Z][INFO] config:project:get-registries <-- Request received
-params: {}
-[2026-11-18T19:04:59.917Z][INFO] config:project:get-registries --> 200 (4 ms)
-[2026-11-18T19:05:00.073Z][INFO] packages:get-packageinfo <-- Request received
-params: {
-  "packageId": "com.unity.collab-proxy"
-}
-[2026-11-18T19:05:00.094Z][INFO] packages:get-packageinfo --> 200 (21 ms)
-[2026-11-18T19:05:02.225Z][INFO] packages:get-packageinfo <-- Request received
-params: {
-  "packageId": "com.unity.collab-proxy"
-}
-[2026-11-18T19:05:02.247Z][INFO] packages:get-packageinfo --> 200 (22 ms)
-[2026-11-18T19:05:10.170Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T19:05:10.351Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T19:05:10.354Z][INFO] project:list-packages --> 200 (184 ms)
-[2026-11-18T19:05:10.739Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T19:05:10.776Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T19:05:10.947Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T19:05:11.066Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T19:05:11.070Z][INFO] project:list-packages --> 200 (331 ms)
-[2026-11-18T19:05:11.126Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T19:05:11.129Z][INFO] project:list-packages --> 200 (353 ms)
-[2026-11-18T19:05:11.227Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T19:05:11.229Z][INFO] project:list-packages --> 200 (282 ms)
-[2026-11-18T19:05:11.297Z][INFO] config:project:get-registries <-- Request received
-params: {}
-[2026-11-18T19:05:11.301Z][INFO] config:project:get-registries --> 200 (4 ms)
-[2026-11-18T19:05:11.450Z][INFO] packages:get-packageinfo <-- Request received
-params: {
-  "packageId": "com.unity.collab-proxy"
-}
-[2026-11-18T19:05:11.470Z][INFO] packages:get-packageinfo --> 200 (20 ms)
-[2026-11-18T19:05:15.097Z][INFO] packages:get-packageinfo <-- Request received
-params: {
-  "packageId": "com.unity.collab-proxy"
-}
-[2026-11-18T19:05:15.120Z][INFO] packages:get-packageinfo --> 200 (23 ms)
-[2026-11-18T19:06:12.493Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T19:06:12.908Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T19:06:15.058Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T19:06:15.061Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T19:06:15.068Z][INFO] project:list-packages --> 200 (2575 ms)
-[2026-11-18T19:06:15.069Z][INFO] project:list-packages --> 200 (2161 ms)
-[2026-11-18T19:11:25.894Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T19:11:26.085Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T19:11:26.087Z][INFO] project:list-packages --> 200 (193 ms)
-[2026-11-18T19:11:26.459Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T19:11:26.492Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T19:11:26.659Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-11-18T19:11:26.736Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T19:11:26.738Z][INFO] project:list-packages --> 200 (279 ms)
-[2026-11-18T19:11:26.774Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T19:11:26.777Z][INFO] project:list-packages --> 200 (285 ms)
-[2026-11-18T19:11:27.009Z][INFO] config:project:get-registries <-- Request received
-params: {}
-[2026-11-18T19:11:27.012Z][INFO] config:project:get-registries --> 200 (3 ms)
-[2026-11-18T19:11:27.158Z][INFO] packages:get-packageinfo <-- Request received
-params: {
-  "packageId": "com.unity.collab-proxy"
-}
-[2026-11-18T19:11:27.179Z][INFO] packages:get-packageinfo --> 200 (21 ms)
-[2026-11-18T19:11:29.177Z][WARN] Package [com.unity.ide.vscode] has a non-valid signature — status: Unsigned, reason: No attestation file found, errorCode: ERR_ATTESTATION_NOT_FOUND
-[2026-11-18T19:11:29.185Z][INFO] project:list-packages --> 200 (2526 ms)
+[2026-11-30T14:37:49.585Z][INFO] project:list-packages --> 200 (2877 ms)

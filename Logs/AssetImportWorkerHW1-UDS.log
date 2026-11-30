@@ -1,6 +1,6 @@
 Initialising UDS system complete:
   - System type: Client
-  - Resource namespace: d3d3d5f67f0d46ca4d5fd129c1995d4c
+  - Resource namespace: 9e62dda4a1f0eff0db6923fa32a40abe
   - Shared memory size: 1073741824
   - Command buffer id: 1052576
   - Command buffer size: 8192

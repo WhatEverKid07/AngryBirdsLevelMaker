@@ -19,6 +19,7 @@ public class LevelManager : MonoBehaviour
     private Score score;
 
     [Header("Available Objects to Place")]
+    [SerializeField] private float placablePrefabsScale;
     [SerializeField] private GameObject[] placeablePrefabs;
     [SerializeField] private GameObject[] birdPlaceLocation;
 
@@ -166,7 +167,7 @@ public class LevelManager : MonoBehaviour
             spawnPos.z = 0f;
 
             GameObject obj = Instantiate(placeablePrefabs[prefabIndex], spawnPos, Quaternion.identity);
-            obj.transform.localScale = Vector3.one * 0.25f;
+            obj.transform.localScale = Vector3.one * placablePrefabsScale;
             placedObjects.Add(obj);
             GetPlacedObjScripts();
             objectMovRot = obj.GetComponent<ObjectMovRot>();

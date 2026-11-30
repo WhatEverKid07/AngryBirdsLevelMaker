@@ -10162,6 +10162,7 @@ MonoBehaviour:
   worldCamera: {fileID: 4855354791695482876}
   canvas: {fileID: 914330532}
   pathPoints: {fileID: 4855354791459528230}
+  placablePrefabsScale: 0.35
   placeablePrefabs:
   - {fileID: 4540302564538108758, guid: 3dc2c01111fcd0c4892322b9e92520c6, type: 3}
   - {fileID: 4540302564538108758, guid: f9ed2c7f9566f2c48a81ffe2f1cebc23, type: 3}
